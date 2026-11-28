@@ -570,6 +570,7 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 </style>
 <style id="ceo-badge-css">/* 11/29 대표 카드 오른쪽 위 금색 CEO(행정사 마크와 같은 자리·같은 상자) */.pc-ceo{display:flex;align-items:center;justify-content:center;height:58px;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:24px;letter-spacing:.16em;padding-left:.16em;color:#A58F3D;-webkit-text-stroke:.5px #A58F3D;line-height:1}@media (max-width:600px){.pc-ceo{height:50px;font-size:21px}}</style>
 <style id="pc-title-mid-css">/* 11/29 대표·행정사를 이름과 경영학 박사 사이 세로 한가운데로(글자 실측 위 22 / 아래 15.5 → 3.25px 올림, 박사 자리는 그대로) */.pc .pc-t{margin-top:8.75px;gap:11.25px}</style>
+<style id="ft-simple-css">/* 11/29 맨 아래 칸 단순하게(사용자 B): 주소·이메일은 바로 위 상담 칸에 있으니 CEO 이름과 ©만 */.ft-info{font-size:14px;color:#9AA3B2;letter-spacing:.02em}.ft-c{font-size:13px;color:#7D8696}</style>
 </head>
 <body>
 <div class="page">
@@ -695,8 +696,8 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 
 <footer class="ft"><div class="wrap">
 <div class="b lk"><svg role="img" aria-label="이음파트너스 로고" width="34" height="34" viewBox="10 10 100 100"><circle cx="60" cy="60" r="50" fill="#F5F5F3"/><rect x="44" y="44" width="32" height="32" fill="#C7AC78"/></svg><div class="wm"><div class="ko"><span>이</span><span>음</span><span>파</span><span>트</span><span>너</span><span>스</span></div><div class="en"><span>I</span><span>E</span><span>U</span><span>M</span><span style="width:3px"></span><span>P</span><span>A</span><span>R</span><span>T</span><span>N</span><span>E</span><span>R</span><span>S</span></div></div></div>
-<div><span class="nw">CEO Minseong Kang</span> · <span class="nw">567 Songpa-daero, Songpa-gu, Seoul</span> · <span class="nw">kms@ieum-partners.co.kr</span></div>
-<div>© 2026 IEUM PARTNERS</div>
+<div class="ft-info">CEO Minseong Kang</div>
+<div class="ft-c">© 2026 IEUM PARTNERS</div>
 </div></footer>
 </div>
 <script>(function(){var h=document.querySelector(".hd");if(!h)return;var on=false;function f(){var v=window.scrollY>60;if(v!==on){on=v;h.classList.toggle("small",v)}}window.addEventListener("scroll",f,{passive:true});f()})();</script>
