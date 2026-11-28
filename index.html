@@ -555,10 +555,10 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 #insights + .sec{padding-top:0}
 </style>
 <style id="logo-lockup-css">/* 11/29 로고 묶음 고정 비율(사용자 "로고 크기 키워, 한글하고 영어까지, 항상 고정 그래야 비율이 동일해")
-   한글 글자 크기 s 하나로 전부 정함: 원 지름 = 한글 윗끝~영어 아랫끝 = 1.908s(글꼴 실측), 원 위치 -0.046s, 영어 0.5769s, 줄 사이 0.2308s, 글자 폭 6.46s, 원~글자 0.55s */
+   한글 글자 크기 s 하나로 전부 정함: 원 지름 = 한글 윗끝~영어 아랫끝 1.908s(글꼴 실측) × 1.04 눈 보정 = 1.984s, 원 위치 -0.046s, 영어 0.5769s, 줄 사이 0.2308s, 글자 폭 6.46s, 원~글자 0.55s */
 .lk{--s:15px}
 .lk.lk.lk{display:flex;align-items:center;gap:calc(var(--s)*.55)}
-.lk.lk.lk>svg{flex:none;width:calc(var(--s)*1.908);height:calc(var(--s)*1.908);transform:translateY(calc(var(--s)*-.046))}
+.lk.lk.lk>svg{flex:none;width:calc(var(--s)*1.984);height:calc(var(--s)*1.984);transform:translateY(calc(var(--s)*-.046))}
 .lk.lk.lk .wm{display:flex;flex-direction:column;width:calc(var(--s)*6.46);gap:calc(var(--s)*.2308)}
 .lk.lk.lk .wm .ko{font-size:var(--s);line-height:1.2;font-weight:800;letter-spacing:0;margin:0}
 .lk.lk.lk .wm .en{font-size:calc(var(--s)*.5769);line-height:1.2;font-weight:600;letter-spacing:0;margin:0}
