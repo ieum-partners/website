@@ -554,13 +554,27 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 .crgrid{max-width:none}
 #insights + .sec{padding-top:0}
 </style>
+<style id="logo-lockup-css">/* 11/29 로고 묶음 고정 비율(사용자 "로고 크기 키워, 한글하고 영어까지, 항상 고정 그래야 비율이 동일해")
+   한글 글자 크기 s 하나로 전부 정함: 원 지름 = 한글 윗끝~영어 아랫끝 = 1.908s(글꼴 실측), 원 위치 -0.046s, 영어 0.5769s, 줄 사이 0.2308s, 글자 폭 6.46s, 원~글자 0.55s */
+.lk{--s:15px}
+.lk.lk.lk{display:flex;align-items:center;gap:calc(var(--s)*.55)}
+.lk.lk.lk>svg{flex:none;width:calc(var(--s)*1.908);height:calc(var(--s)*1.908);transform:translateY(calc(var(--s)*-.046))}
+.lk.lk.lk .wm{display:flex;flex-direction:column;width:calc(var(--s)*6.46);gap:calc(var(--s)*.2308)}
+.lk.lk.lk .wm .ko{font-size:var(--s);line-height:1.2;font-weight:800;letter-spacing:0;margin:0}
+.lk.lk.lk .wm .en{font-size:calc(var(--s)*.5769);line-height:1.2;font-weight:600;letter-spacing:0;margin:0}
+.hd .lk{--s:26px}.hd.small .lk{--s:18px}
+.mnav .lk{--s:15px}
+.ft .lk{--s:18px}.ft .lk.lk.lk .wm .ko{color:#fff}.ft .lk.lk.lk .wm .en{color:#C7AC78}
+@media (max-width:900px){.hd .lk{--s:13px}.hd.small .lk{--s:11px}}
+.hd .lk.lk.lk,.hd .lk.lk.lk>svg,.hd .lk.lk.lk .wm,.hd .lk.lk.lk .wm .ko,.hd .lk.lk.lk .wm .en{transition:width .3s ease,height .3s ease,transform .3s ease,font-size .3s ease,gap .3s ease}
+</style>
 </head>
 <body>
 <div class="page">
 <input type="checkbox" id="mnav" class="mnav-t" aria-hidden="true">
 <label for="mnav" class="mnav-dim" aria-hidden="true"></label>
 <aside class="mnav" aria-label="전체 메뉴">
-<div class="mn-top"><a href="#top" class="brand" onclick="document.getElementById('mnav').checked=false"><svg role="img" aria-label="이음파트너스 로고" width="30" height="30" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="#122235"/><rect x="44" y="44" width="32" height="32" fill="#C7AC78"/></svg><div class="wm"><div class="ko"><span>이</span><span>음</span><span>파</span><span>트</span><span>너</span><span>스</span></div><div class="en"><span>I</span><span>E</span><span>U</span><span>M</span><span style="width:3px"></span><span>P</span><span>A</span><span>R</span><span>T</span><span>N</span><span>E</span><span>R</span><span>S</span></div></div></a><label for="mnav" class="mnav-x" aria-label="메뉴 닫기"><span></span><span></span></label></div>
+<div class="mn-top"><a href="#top" class="brand lk" onclick="document.getElementById('mnav').checked=false"><svg role="img" aria-label="이음파트너스 로고" width="29" height="29" viewBox="10 10 100 100"><circle cx="60" cy="60" r="50" fill="#122235"/><rect x="44" y="44" width="32" height="32" fill="#C7AC78"/></svg><div class="wm"><div class="ko"><span>이</span><span>음</span><span>파</span><span>트</span><span>너</span><span>스</span></div><div class="en"><span>I</span><span>E</span><span>U</span><span>M</span><span style="width:3px"></span><span>P</span><span>A</span><span>R</span><span>T</span><span>N</span><span>E</span><span>R</span><span>S</span></div></div></a><label for="mnav" class="mnav-x" aria-label="메뉴 닫기"><span></span><span></span></label></div>
 <nav class="mnav-main"><a href="#areas" onclick="document.getElementById('mnav').checked=false"><span class="mn-n latin">01</span><span class="mn-k">우리가 하는 일</span><span class="mn-e latin">PRACTICE</span></a><a href="#cases" onclick="document.getElementById('mnav').checked=false"><span class="mn-n latin">02</span><span class="mn-k">사례</span><span class="mn-e latin">CASES</span></a><a href="#process" onclick="document.getElementById('mnav').checked=false"><span class="mn-n latin">03</span><span class="mn-k">업무 프로세스</span><span class="mn-e latin">PROCESS</span></a><a href="#about" onclick="document.getElementById('mnav').checked=false"><span class="mn-n latin">04</span><span class="mn-k">함께하는 사람들</span><span class="mn-e latin">PEOPLE</span></a><a href="#insights" onclick="document.getElementById('mnav').checked=false"><span class="mn-n latin">05</span><span class="mn-k">소식</span><span class="mn-e latin">INSIGHTS</span></a><a href="#cardnews" onclick="document.getElementById('mnav').checked=false"><span class="mn-n latin">06</span><span class="mn-k">카드뉴스</span><span class="mn-e latin">CARD NEWS</span></a><a href="#channels" onclick="document.getElementById('mnav').checked=false"><span class="mn-n latin">07</span><span class="mn-k">채널</span><span class="mn-e latin">CHANNELS</span></a><a href="#careers" onclick="document.getElementById('mnav').checked=false"><span class="mn-n latin">08</span><span class="mn-k">인재 채용</span><span class="mn-e latin">CAREERS</span></a><a href="#contact" onclick="document.getElementById('mnav').checked=false"><span class="mn-n latin">09</span><span class="mn-k">상담 신청</span><span class="mn-e latin">CONTACT</span></a></nav>
 <div class="mn-cta">
 <div class="mn-lab">상담 문의</div>
@@ -572,7 +586,7 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 </aside>
 <header class="hd"><div class="wrap">
 <div class="hd-l"><label for="mnav" class="burger" aria-label="메뉴 열기"><span></span><span></span><span></span></label><button type="button" class="srch-btn" aria-label="글 검색"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button></div>
-<a href="#top" class="brand"><svg role="img" aria-label="이음파트너스 로고" width="64" height="64" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="#122235"/><rect x="44" y="44" width="32" height="32" fill="#C7AC78"/></svg><div class="wm"><div class="ko"><span>이</span><span>음</span><span>파</span><span>트</span><span>너</span><span>스</span></div><div class="en"><span>I</span><span>E</span><span>U</span><span>M</span><span style="width:3px"></span><span>P</span><span>A</span><span>R</span><span>T</span><span>N</span><span>E</span><span>R</span><span>S</span></div></div></a>
+<a href="#top" class="brand lk"><svg role="img" aria-label="이음파트너스 로고" width="50" height="50" viewBox="10 10 100 100"><circle cx="60" cy="60" r="50" fill="#122235"/><rect x="44" y="44" width="32" height="32" fill="#C7AC78"/></svg><div class="wm"><div class="ko"><span>이</span><span>음</span><span>파</span><span>트</span><span>너</span><span>스</span></div><div class="en"><span>I</span><span>E</span><span>U</span><span>M</span><span style="width:3px"></span><span>P</span><span>A</span><span>R</span><span>T</span><span>N</span><span>E</span><span>R</span><span>S</span></div></div></a>
 <nav class="nav" aria-label="주요 메뉴"><a href="#contact" class="cta">상담 신청</a></nav>
 </div></header>
 
@@ -678,8 +692,8 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 </div></section>
 
 <footer class="ft"><div class="wrap">
-<div class="b"><svg role="img" aria-label="이음파트너스 로고" width="34" height="34" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="#F5F5F3"/><rect x="44" y="44" width="32" height="32" fill="#C7AC78"/></svg><div><div class="ko serif">이음파트너스</div><div class="en latin">IEUM PARTNERS</div></div></div>
-<div><span class="nw">대표 강민성</span> · <span class="nw">567 Songpa-daero, Songpa-gu, Seoul</span> · <span class="nw">kms@ieum-partners.co.kr</span></div>
+<div class="b lk"><svg role="img" aria-label="이음파트너스 로고" width="34" height="34" viewBox="10 10 100 100"><circle cx="60" cy="60" r="50" fill="#F5F5F3"/><rect x="44" y="44" width="32" height="32" fill="#C7AC78"/></svg><div class="wm"><div class="ko"><span>이</span><span>음</span><span>파</span><span>트</span><span>너</span><span>스</span></div><div class="en"><span>I</span><span>E</span><span>U</span><span>M</span><span style="width:3px"></span><span>P</span><span>A</span><span>R</span><span>T</span><span>N</span><span>E</span><span>R</span><span>S</span></div></div></div>
+<div><span class="nw">CEO MINSEONG KANG</span> · <span class="nw">567 Songpa-daero, Songpa-gu, Seoul</span> · <span class="nw">kms@ieum-partners.co.kr</span></div>
 <div>© 2026 IEUM PARTNERS</div>
 </div></footer>
 </div>
