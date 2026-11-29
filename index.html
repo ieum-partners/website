@@ -572,7 +572,15 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 #cnPop.on{display:flex}
 @media (max-width:900px){.cns .cn-grid{grid-auto-columns:72%;gap:12px;margin:24px -20px 0;padding:0 20px 6px;scroll-padding:0 20px}.cn-rail{display:none}.cn-hint{display:block}.cnf{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:32px -20px 0;padding:0 20px;scrollbar-width:none}.cnf::-webkit-scrollbar{display:none}.cnf button{flex-shrink:0;padding:8px 16px;font-size:13px}}
 </style>
-<style id="cases-css">
+<style id="net-align-css">/* 11/29 '좌측 글이랑 우측 표 레이아웃이 안 맞는다' — PC 에서 왼쪽 글 전부(제목·설명·가업승계·협력 문장)를 한 묶음으로 오른쪽 그림 높이 가운데에 */
+@media (min-width:901px){
+.net .wrap{grid-template-rows:1fr auto auto auto auto 1fr;align-items:start}
+.net .h{grid-column:1;grid-row:2;align-self:start}
+.net .nlead{grid-column:1;grid-row:3}
+.net .nlead2{grid-column:1;grid-row:4;margin-top:26px}
+.net .note{grid-column:1;grid-row:5;margin-top:14px}
+.net .nhubw{grid-column:2;grid-row:1/7;align-self:center}
+}</style><style id="cases-css">
 .cf{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start}
 .cf button{font:inherit;font-size:14px;padding:9px 20px;background:#fff;color:#4A5363;border:1px solid #D9D6CE;cursor:pointer;transition:all .2s}
 .cf button:hover{border-color:var(--cc);color:var(--cc)}
@@ -602,6 +610,20 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 .case-btns button:hover{background:#122235;color:#fff}
 @media (max-width:1100px){.case-grid{grid-auto-columns:calc((100% - 18px)/2)}}
 @media (max-width:900px){.case-grid{grid-auto-columns:84%;scroll-padding:0 20px;gap:12px;margin:32px -20px 0;padding:6px 20px 8px}.case-rail{margin-top:10px}.case{padding:26px 22px 20px}.case-h{font-size:17px}.case-num{font-size:36px}.case-btns{display:none}}
+</style>
+<style id="toons-css">
+.toons{background:#fff}
+.toons .lead{max-width:640px}
+.tn-grid{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px}
+.tn{display:block;width:100%;text-align:left;background:none;border:0;padding:0;margin:0;cursor:pointer;font:inherit;color:inherit}
+.tn-img{position:relative;display:block;overflow:hidden;box-shadow:0 10px 26px rgba(18,34,53,.13)}
+.tn-img img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .35s}
+.tn:hover .tn-img img{transform:scale(1.03)}
+.tn-n{position:absolute;right:10px;bottom:10px;background:rgba(18,34,53,.86);color:#fff;font-size:11.5px;letter-spacing:.06em;padding:5px 9px}
+.tn-ep{display:block;margin-top:16px;font-size:13px;letter-spacing:.16em;color:#7A6236}
+.tn-t{display:block;margin-top:6px;font-size:16.5px;line-height:1.45;font-weight:700;color:#122235;word-break:keep-all}
+.tn-c{display:block;margin-top:7px;font-size:12.5px;font-weight:700;color:var(--cc)}
+@media (max-width:900px){.tn-grid{grid-template-columns:repeat(2,1fr);gap:22px 12px;margin-top:30px}.tn-t{font-size:14.5px}.tn-ep{margin-top:12px;font-size:11.5px}.tn-c{font-size:11.5px}}
 </style>
 </head>
 <body>
@@ -699,7 +721,7 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 <div class="eyebrow">CAREERS</div>
 <h2 class="serif">인재 채용</h2>
 <p class="crmsg serif">기업과 가치를 잇는 일,<br class="h4-m"> 이음에서 함께합니다.</p>
-<p class="lead muted">이음파트너스는 깊이 있는 경험을 <span class="nw">갖춘 분과 일합니다.</span><br>경력과 기준을 꼼꼼히 살펴 한 분씩 모십니다.</p>
+<p class="lead muted">이음파트너스는 깊이 있는 경험을 <span class="nw">갖춘 분과 일합니다.</span></p>
 <div class="crgrid">
 <div class="crcard"><h3 class="serif">파트너</h3><div class="crtag"><span class="nw">변호사 ·</span> <span class="nw">회계사 ·</span> <span class="nw">세무사 ·</span> <span class="nw">법무사 ·</span> <span class="nw">노무사 ·</span> <span class="nw">행정사 ·</span> <span class="nw">FC</span></div>
 <dl><dt>하는 일</dt><dd>중소·중견기업 대표님의 경영 과제를 함께 진단하고 해결합니다.</dd>
