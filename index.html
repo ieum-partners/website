@@ -819,7 +819,7 @@ draw()})();</script>
 for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}
 for(var k=1;k<a.length;k++){if(a[k].dataset.g===a[k-1].dataset.g){for(var m=k+1;m<a.length;m++){if(a[m].dataset.g!==a[k-1].dataset.g){a.splice(k,0,a.splice(m,1)[0]);break}}}}
 a.forEach(function(el){grid.appendChild(el)});grid.scrollLeft=0}
-mix(document.querySelector('#cases .case-grid'),'.case');mix(document.querySelector('#cardnews .cn-grid'),'.cn')})();</script><script id="brief-meta-js">(function(){var m=document.getElementById('insMeta');if(!m)return;var c=document.querySelectorAll('#insights .ncard'),d='';
+mix(document.querySelector('#cases .case-grid'),'.case');mix(document.querySelector('#cardnews .cn-grid'),'.cn');var ig=document.querySelector('#insights .ngrid');if(ig){mix(ig,'.ncard');var on=document.querySelector('#insights .nf button.on');if(on)on.click()}})();</script><script id="brief-meta-js">(function(){var m=document.getElementById('insMeta');if(!m)return;var c=document.querySelectorAll('#insights .ncard'),d='';
 [].forEach.call(c,function(x){var t=x.querySelector('.ndt');if(t&&t.textContent>d)d=t.textContent});
 m.innerHTML='글 <b>'+c.length+'편</b> · 최근 업데이트 <b>'+d+'</b>'})();</script></body>
 </html>
