@@ -860,6 +860,26 @@ button.on .fc{opacity:.9}
 #pmap .pm-btn{display:inline-flex;align-items:center;gap:14px;padding:16px 32px;background:#122235;color:#fff;border:1px solid #C7AC78;font-size:15.5px;font-weight:700;letter-spacing:.04em;box-shadow:0 10px 24px rgba(18,34,53,.18);transition:background .3s ease}
 #pmap .pm-btn span{color:#C7AC78;transition:transform .3s ease}
 #pmap .pm-btn:hover{background:#1C3354}#pmap .pm-btn:hover span{transform:translateX(5px)}
+/* 11/30 흐름 칸도 누르면 설명이 펼쳐짐(사용자 '네모 칸 표시 된 것도 누르면 정보가 나오면 좋겠는데') */
+#pmap .pm-fl.pm-x{cursor:pointer;flex-wrap:wrap;align-items:center}
+#pmap .pm-fl-t{display:flex;flex-direction:column;gap:3px}
+#pmap .pm-fl .pm-fl-t small{font-family:'Noto Sans KR',sans-serif;font-weight:400;font-size:13px;color:#5A6270;padding:0;flex-basis:auto}
+#pmap .pm-fx{margin-left:auto;font-style:normal;font-size:13px;color:#A8843F;transition:transform .35s ease}
+#pmap .pm-fl.open .pm-fx{transform:rotate(180deg)}
+#pmap .pm-fl-b{flex-basis:100%;max-height:0;opacity:0;overflow:hidden;font-family:'Noto Sans KR',sans-serif;font-weight:400;font-size:13.5px;line-height:1.7;color:#4A5363;transition:max-height .5s ease,opacity .4s ease,margin .5s ease}
+#pmap .pm-fl.open .pm-fl-b{max-height:420px;opacity:1;margin-top:10px}
+#pmap .pm-fl-b p{margin:0 0 8px;padding-top:10px;border-top:1px solid #EEE8DC;word-break:keep-all}
+#pmap .pm-fl-b ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+#pmap .pm-fl-b li{position:relative;padding-left:12px;word-break:keep-all}
+#pmap .pm-fl-b li:before{content:"";position:absolute;left:0;top:.68em;width:5px;height:5px;background:#C7AC78}
+#pmap .pm-fl-go{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:#122235!important}
+#pmap.lt .pm-fl.key .pm-fl-t small{color:#C9CFD8}
+#pmap .pm-fl.key .pm-fl-b{color:#D6DBE3}
+#pmap .pm-fl.key .pm-fl-b p{border-top-color:rgba(199,172,120,.35)}
+#pmap .pm-fl.key .pm-fl-go{color:#E9D3A0!important}
+#pmap .pm-fl.key .pm-fx{color:#C7AC78}
+#pmap .pm-fl.pm-x:focus-visible{outline:2px solid #C7AC78;outline-offset:2px}
+@media (hover:hover){#pmap .pm-fl.pm-x:not(.key):hover{border-color:#C7AC78}}
 @media (max-width:1000px){#pmap{padding:60px 36px 48px}#pmap .pm-start{grid-template-columns:1fr;gap:12px}#pmap .pm-start .pm-s1{border:0;padding:0}#pmap .pm-start .pa-l{grid-template-columns:1fr 1fr}
  #pmap .pm-more{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){
@@ -879,7 +899,7 @@ button.on .fc{opacity:.9}
  #pmap .pm-no{width:44px;height:44px;font-size:18px;margin-left:3px}
  #pmap .pm-sn{margin:0;font-size:11px}#pmap .pm-hd h4{font-size:18px}
  #pmap .pm-card{grid-column:2;padding:12px 0 4px;gap:10px;border-top:1px solid rgba(199,172,120,.28)}
- #pmap .pm-fl{font-size:14px;padding:8px 12px}#pmap .pm-fl.key{font-size:15px;padding:10px 12px}#pmap .pm-fl small{font-size:12.5px;padding-left:16px}
+ #pmap .pm-fl{font-size:14px;padding:8px 12px}#pmap .pm-fl.key{font-size:15px;padding:10px 12px}#pmap .pm-fl .pm-fl-t small{font-size:12.5px;padding-left:0}#pmap .pm-fl-b{font-size:13px}
  #pmap .pm-card .pa.bx{padding:14px 14px 12px}#pmap .pa.bx:after{font-size:64px;bottom:-10px}
  #pmap .pm-more{grid-template-columns:1fr;margin-top:24px;gap:10px;padding-top:22px}
  #pmap .pm-more .pa.bx{padding:14px 14px 12px}
@@ -904,9 +924,9 @@ button.on .fc{opacity:.9}
   <div class="pm-st"><div class="pm-hd"><span class="pm-no">I</span><div><div class="pm-sn">STEP 1</div><h4>개인사업자</h4></div></div>
    <div class="pm-card">
     <div class="pm-flow">
-     <span class="pm-fl">소득세 절세</span><span class="pm-ar" aria-hidden="true">↓</span>
-     <span class="pm-fl">성실신고확인제도</span><span class="pm-ar" aria-hidden="true">↓</span>
-     <span class="pm-fl key">법인전환<small>시기와 방법 설계</small></span>
+     <div class="pm-fl pm-x" role="button" tabindex="0" aria-expanded="false"><span class="pm-fl-t">소득세 절세</span><i class="pm-fx" aria-hidden="true">⌄</i><div class="pm-fl-b"><p>개인사업자는 소득이 늘수록 6~45%의 누진세율이 붙고, 지방소득세까지 더하면 최고 49.5%입니다.</p><ul><li>놓치고 있는 경비·공제가 없는지 점검</li><li>가족 인건비·감가상각 등 비용 처리 기준 정리</li><li>소득 규모에 맞는 법인전환 시점 판단</li></ul><a class="pm-fl-go" href="#insights" data-f="nts">관련 기사 →</a></div></div><span class="pm-ar" aria-hidden="true">↓</span>
+     <div class="pm-fl pm-x" role="button" tabindex="0" aria-expanded="false"><span class="pm-fl-t">성실신고확인제도</span><i class="pm-fx" aria-hidden="true">⌄</i><div class="pm-fl-b"><p>업종별 수입금액이 기준 이상이면 세무대리인의 확인을 받아 6월 말까지 신고해야 합니다.</p><ul><li>기준: 도·소매 15억원, 제조·음식 7억5천만원, 서비스업 등 5억원 이상</li><li>확인서를 내지 않으면 가산세와 세무조사 대상 선정 위험</li><li>확인 비용과 세 부담을 보고 법인전환 여부 검토</li></ul><a class="pm-fl-go" href="#insights" data-f="nts">관련 기사 →</a></div></div><span class="pm-ar" aria-hidden="true">↓</span>
+     <div class="pm-fl key pm-x" role="button" tabindex="0" aria-expanded="false"><span class="pm-fl-t">법인전환<small>시기와 방법 설계</small></span><i class="pm-fx" aria-hidden="true">⌄</i><div class="pm-fl-b"><p>언제, 어떤 방식으로 전환하느냐에 따라 세금과 비용이 크게 달라집니다.</p><ul><li>현물출자·사업 양수도 등 전환 방식 비교</li><li>양도소득세 이월과세·취득세 감면 요건 검토</li><li>성실신고 대상이었다면 전환 후 3년간 법인도 성실신고 확인</li></ul><a class="pm-fl-go" href="#insights" data-f="nts">관련 기사 →</a></div></div>
     </div>
     <div class="pa bx" data-n="" style="--ac:#6B4A8A;--bg2:#3E2756;--bg:#2E1A40;--lc:#CDB6E8"><span class="pa-n">PLUS<em>상속 대비</em></span><span class="pa-t">상속세 절세</span><span class="pa-q">상속세 낼 재원, 미리 마련돼 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
      <ul class="pa-l"><li>예상 상속세 점검</li><li>납부 재원 설계</li><li>증여 시기 설계</li></ul>
@@ -915,7 +935,7 @@ button.on .fc{opacity:.9}
 
   <div class="pm-st"><div class="pm-hd"><span class="pm-no">II</span><div><div class="pm-sn">STEP 2</div><h4>법인 설계</h4></div></div>
    <div class="pm-card">
-    <div class="pm-flow"><span class="pm-fl">지분 설계<small>과점주주 · 주식 명의신탁</small></span><span class="pm-ar" aria-hidden="true">↓</span><span class="pm-fl key">법인의 소득체계 수립</span></div>
+    <div class="pm-flow"><div class="pm-fl pm-x" role="button" tabindex="0" aria-expanded="false"><span class="pm-fl-t">지분 설계<small>과점주주 · 주식 명의신탁</small></span><i class="pm-fx" aria-hidden="true">⌄</i><div class="pm-fl-b"><p>처음 정한 지분 구조가 세금·승계·경영권을 오래 좌우합니다.</p><ul><li>과점주주(친족 포함 50% 초과)는 회사 체납세금 2차 납세의무·간주취득세 검토</li><li>차명(명의신탁) 주식은 증여세가 부과될 수 있어 미리 정리</li><li>가족 지분 분산과 앞으로의 승계를 함께 설계</li></ul><a class="pm-fl-go" href="#insights" data-f="inherit">관련 기사 →</a></div></div><span class="pm-ar" aria-hidden="true">↓</span><div class="pm-fl key pm-x" role="button" tabindex="0" aria-expanded="false"><span class="pm-fl-t">법인의 소득체계 수립</span><i class="pm-fx" aria-hidden="true">⌄</i><div class="pm-fl-b"><p>대표가 회사에서 돈을 가져가는 방법(급여·상여·배당·퇴직금)마다 세금이 다릅니다.</p><ul><li>급여·배당 비율에 따른 세 부담 비교</li><li>정관·주주총회에 임원 보수·퇴직금 기준 마련</li><li>근거 없는 상여·퇴직금은 비용으로 인정되지 않을 수 있음</li></ul><a class="pm-fl-go" href="#insights" data-f="nts">관련 기사 →</a></div></div></div>
     <div class="pa bx" data-n="03" style="--ac:#C7AC78;--tc:#7A6236;--bg2:#1C3354;--bg:#122235;--lc:#D9C08C"><span class="pa-n">03<em>CEO 컨설팅</em></span><span class="pa-t">CEO 퇴직금</span><span class="pa-q">대표님 퇴직금 규정, 정관에 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
      <ul class="pa-l"><li>정관 진단·정비</li><li>급여·상여·배당 설계</li><li>임원 퇴직금 규정</li></ul>
      <a class="pa-go" href="#insights" data-f="nts">관련 기사<span>→</span></a></div>
@@ -951,6 +971,8 @@ button.on .fc{opacity:.9}
 <script id="pmap-js">(function(){var r=document.getElementById('pmap');if(!r)return;
 r.querySelectorAll('.pa-go[data-f]').forEach(function(a){a.addEventListener('click',function(){var b=document.querySelector('.nf button[data-f='+a.getAttribute('data-f')+']');if(b){setTimeout(function(){b.click();b.parentNode.scrollLeft=Math.max(0,b.offsetLeft-b.parentNode.offsetLeft-20)},0)}})});
 if('IntersectionObserver' in window&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){r.classList.add('anim');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){r.classList.add('in');io.disconnect()}})},{threshold:.08});io.observe(r)}
+r.querySelectorAll('.pm-fl.pm-x').forEach(function(x){function t(e){if(e.target.closest('a'))return;var o=x.classList.toggle('open');x.setAttribute('aria-expanded',o?'true':'false')}x.addEventListener('click',t);x.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t(e)}})});
+r.querySelectorAll('.pm-fl-go[data-f]').forEach(function(a){a.addEventListener('click',function(){var b=document.querySelector('.nf button[data-f='+a.getAttribute('data-f')+']');if(b){setTimeout(function(){b.click()},0)}})});
 var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(function(p){if(!p.querySelector('.pa-l'))return;p.addEventListener('click',function(e){if(!mq.matches||e.target.closest('.pa-go'))return;p.classList.toggle('open')})});})();</script>
 </div></section>
 
