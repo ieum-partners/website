@@ -710,6 +710,92 @@ button.on .fc{opacity:.9}
 @media (max-width:900px){.sy-row{grid-template-columns:1fr;gap:8px}}
 @media (max-width:640px){.sec.sy-band{padding:0 0 80px}.sy-in{padding-top:32px}.sy-in h3{font-size:21px}.sy-in p{font-size:13.5px;margin-bottom:18px}.sy-x{padding:13px 14px;font-size:14.5px}}
 </style>
+<style id="hero-css">
+#top.hc{background:#fff;padding:96px 0 110px;overflow:hidden;overflow:clip}
+#top.hc .eyebrow{color:#C7AC78;letter-spacing:5px}
+#top.hc h1{margin:22px 0 0;font-size:clamp(34px,4.6vw,58px);line-height:1.3;color:#122235;word-break:keep-all}
+#top.hc .hc-brand{margin:14px 0 0;font-size:19px;color:#C7AC78;letter-spacing:.08em}
+#top.hc .hc-c{text-align:center}
+#top.hc .h4-icons{margin-top:44px}
+.q-board{position:relative;max-width:1100px;margin:64px auto 0;padding-top:34px}
+.q-line{position:absolute;top:34px;left:8.3%;right:8.3%;height:1.5px;background:#C7AC78;transform:scaleX(0);transform-origin:left center;transition:transform .9s ease-out 1.5s}
+.q-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;position:relative;z-index:1}
+.q-g{position:relative;padding:28px 10px 20px;text-align:center}
+.q-g:after{content:"";position:absolute;inset:0;background:#fff;border:1px solid #E3E6EB;box-shadow:0 10px 26px rgba(18,34,53,.08);z-index:-1;opacity:0;transition:opacity .6s ease 1.2s}
+.q-g:before{content:"";position:absolute;top:-6px;left:50%;width:10px;height:10px;margin-left:-5px;background:#C7AC78;transform:rotate(45deg);opacity:0;transition:opacity .4s ease 2.2s}
+.q-n{display:block;font-size:15px;letter-spacing:.16em;color:#C7AC78;font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1;opacity:0;transition:opacity .5s ease 1.4s}
+.q-g b{display:block;margin-top:4px;font-size:19px;font-weight:700;color:#122235;opacity:0;transition:opacity .5s ease 1.4s}
+.q-ws{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
+.q-w{position:relative;display:inline-block;padding:4px 10px;font-size:13.5px;line-height:1.4;color:#41506A;white-space:nowrap;z-index:0;
+  transition:transform 1.05s cubic-bezier(.3,.8,.25,1) var(--dl),color .5s ease 1s}
+.q-w:after{content:"";position:absolute;inset:0;border:1px solid #E3E6EB;border-radius:999px;background:#F7F8FA;z-index:-2;opacity:0;transition:opacity .5s ease 1.1s}
+.q-w:before{content:"";position:absolute;z-index:-1;transition:opacity .45s ease .75s,transform .9s ease}
+/* 도형 */
+.q-w.s-c:before,.q-w.s-o:before{left:50%;top:50%;width:calc(100% + 20px);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%)}
+.q-w.s-h:before{inset:-10px -15px;clip-path:polygon(22% 0,78% 0,100% 50%,78% 100%,22% 100%,0 50%)}
+.q-w.s-d:before{left:50%;top:50%;width:calc(100% + 30px);aspect-ratio:1;transform:translate(-50%,-50%);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.q-w.s-t:before{inset:-12px -12px;clip-path:polygon(28% 0,72% 0,100% 28%,100% 72%,72% 100%,28% 100%,0 72%,0 28%)}
+.q-w.s-p:before{inset:-9px -14px;border-radius:999px}
+.q-w.s-b:before,.q-w.s-r:before{inset:-11px -15px;border-radius:58% 42% 55% 45%/48% 60% 40% 52%}
+/* 색 */
+.q-w.t-n:before{background:#122235}.q-w.t-l:before{background:#E9ECF1}.q-w.t-u:before{background:#DCE5F0}
+.q-w.t-g:before{background:#F5EEE2}.q-w.t-w:before{background:#fff;box-shadow:inset 0 0 0 1.5px #122235}
+.q-w.s-o:before,.q-w.s-r:before{background:transparent;box-shadow:inset 0 0 0 1.5px #C7AC78}
+.q-w.t-n{color:#fff}
+
+/* 흰 종이 카드 스타일(시안 3 카드 모양) */
+.q-w.s-s:before{left:50%;top:50%;width:calc(100% + 30px);min-width:68px;height:calc(100% + 30px);transform:translate(-50%,-50%)}
+.q-w.t-q:before{background:#fff}
+.q-w.t-q.s-s:before,.q-w.t-q.s-c:before,.q-w.t-q.s-p:before,.q-w.t-q.s-b:before{border:1px solid #E3E6EB;box-shadow:0 10px 24px rgba(18,34,53,.10)}
+.q-w.t-q.s-o:before,.q-w.t-q.s-r:before{background:#fff!important;border:1px solid #E3E6EB;box-shadow:0 10px 24px rgba(18,34,53,.10)}
+.q-board.mess .q-w.s-h,.q-board.mess .q-w.s-d,.q-board.mess .q-w.s-t{filter:drop-shadow(0 0 .7px rgba(18,34,53,.35)) drop-shadow(0 8px 14px rgba(18,34,53,.11))}
+.q-board.mess .q-w{color:#122235!important;font-family:'Nanum Myeongjo',serif;font-weight:800;letter-spacing:.01em}
+
+.q-tangle{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;z-index:0;pointer-events:none;transition:opacity .6s ease}
+.q-tangle path{fill:none;stroke-width:.85;stroke-linecap:round}
+.q-board.go .q-tangle{opacity:0}
+
+/* 시안 9: A 에서 마름모 빼고, 금색 선 하나가 카드 윗변을 끊김 없이 이음 */
+.q-g:before{display:none!important}
+.q-line{top:33px;left:-28px;right:-28px;height:2.5px;background:linear-gradient(90deg,rgba(199,172,120,0),#C7AC78 28px,#C7AC78 calc(100% - 28px),rgba(199,172,120,0));z-index:2;transition:transform 1.4s cubic-bezier(.6,0,.3,1) 1.6s}
+/* 어지러운 상태 */
+.q-board.pre .q-w{opacity:0}
+.q-board.mess .q-w{transform:translate(var(--tx),var(--ty)) rotate(var(--rot)) scale(var(--sc));transition:none}
+.q-board.mess .q-w.t-n:not(.s-o):not(.s-r){color:#fff}.q-board.mess .q-w:not(.t-n),.q-board.mess .q-w.s-o,.q-board.mess .q-w.s-r{color:#122235}
+.q-board.mess .q-w{animation:qIn .5s ease both;animation-delay:var(--fi)}
+/* 정리 */
+.q-board.go .q-w{transform:none;color:#41506A}
+.q-board.go .q-w:before{opacity:0}
+.q-board.go .q-w:after,.q-board.go .q-g:after,.q-board.go .q-g:before,.q-board.go .q-n,.q-board.go .q-g b{opacity:1}
+.q-board.go .q-line{transform:scaleX(1)}
+.q-cap{position:relative;height:30px;margin:36px auto 0;font-size:17px;letter-spacing:.04em}
+.q-cap>span{position:absolute;left:0;right:0;top:0;transition:opacity .5s ease}
+.q-cap .s1{color:#7C8594}.q-cap .s2{opacity:0;color:#9A7B45;transition-delay:1.6s}
+.q-board.go~.q-cap .s1{opacity:0}.q-board.go~.q-cap .s2{opacity:1}
+.h3-thread{width:1px;height:80px;margin:40px auto -104px;background:linear-gradient(#fff,#C7AC78);position:relative}
+.h3-thread:after{content:"";position:absolute;bottom:-5px;left:-4.5px;width:10px;height:10px;background:#C7AC78;transform:rotate(45deg)}
+@keyframes qIn{from{opacity:0}to{opacity:1}}
+@media (max-width:900px){
+ .q-board{max-width:540px;padding-top:0;margin-top:48px}
+ .q-row{grid-template-columns:1fr;gap:10px;padding-left:30px}
+ .q-line{top:6px;bottom:6px;left:14px;right:auto;width:1.5px;height:auto;transform:scaleY(0);transform-origin:top center}
+ .q-board.go .q-line{transform:scaleY(1)}
+ .q-g{display:grid;grid-template-columns:44px 1fr;align-items:center;text-align:left;padding:14px 14px 14px 16px;column-gap:6px}
+ .q-g:before{top:50%;left:-21px;margin:-5px 0 0}
+ .q-n{grid-row:1/3;font-size:14px;letter-spacing:.1em}
+ .q-g b{margin-top:0;font-size:17px}
+ .q-ws{justify-content:flex-start;gap:5px;margin-top:7px}
+ .q-w{font-size:12.5px;padding:3px 9px}
+
+ .q-cap{height:52px;font-size:15.5px}
+}
+@media (max-width:640px){.q-w.x{display:none}#top.hc{padding:52px 0 70px}#top.hc h1{font-size:30px}#top.hc .hc-brand{font-size:15.5px}}
+@media (max-width:900px){
+ .q-line{top:-20px;bottom:-20px;left:14px;right:auto;width:2.5px;height:auto;background:linear-gradient(180deg,rgba(199,172,120,0),#C7AC78 20px,#C7AC78 calc(100% - 20px),rgba(199,172,120,0));z-index:0}
+ .q-g:after{border-left:2.5px solid #C7AC78}
+ .q-g:before{display:none!important}
+}
+</style>
 </head>
 <body>
 <div class="page">
@@ -732,16 +818,39 @@ button.on .fc{opacity:.9}
 <nav class="nav" aria-label="주요 메뉴"><a href="#contact" class="cta">상담 신청</a></nav>
 </div></header>
 
-<section id="top" class="hero4"><div class="wrap">
-<div class="h4-c">
-<svg class="h4-mark" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="#C7AC78" stroke-width="4"/><rect x="45" y="45" width="30" height="30" fill="#C7AC78"/></svg>
-<div class="eyebrow h4-eb"><span>CORPORATE MANAGEMENT CONSULTING</span></div>
-<h1 class="serif">기업과 가치를 잇는<br>대표님의 파트너</h1>
-<p class="h4-p h4-who">중견기업, 중소기업, 소상공인까지</p><p class="h4-msg serif">이음파트너스가 함께합니다.</p>
-<p class="h4-p h4-team">대표님 혼자 고민하시지 않도록,<br>분야별 전문가가 답을 찾아 드립니다.</p>
+<section id="top" class="hero4 hc"><div class="wrap"><div class="hc-c">
+<div class="eyebrow">CORPORATE MANAGEMENT CONSULTING</div>
+<h1 class="serif">흩어진 고민을 정리해,<br>하나로 잇습니다.</h1>
+<p class="hc-brand serif">기업과 가치를 잇는 대표님의 파트너, <span class="nw">이음파트너스</span></p>
+<div class="q-board pre"><svg class="q-tangle" aria-hidden="true"></svg><div class="q-line"></div><ol class="q-row"><li class="q-g"><span class="q-n latin">01</span><b class="serif">기업진단</b><span class="q-ws"><span class="q-w s-d t-q">매출</span><span class="q-w s-o t-q">이익</span><span class="q-w s-t t-q">거래처</span><span class="q-w s-c t-q x">이자</span><span class="q-w s-p t-q x">재무제표</span></span></li><li class="q-g"><span class="q-n latin">02</span><b class="serif">가지급금</b><span class="q-ws"><span class="q-w s-s t-q">법인 돈</span><span class="q-w s-b t-q">대표 통장</span><span class="q-w s-h t-q">법인카드</span><span class="q-w s-s t-q x">세무조사</span><span class="q-w s-o t-q x">추징</span></span></li><li class="q-g"><span class="q-n latin">03</span><b class="serif">CEO 퇴직금</b><span class="q-ws"><span class="q-w s-s t-q">퇴직금</span><span class="q-w s-c t-q">정관</span><span class="q-w s-s t-q">대표 월급</span><span class="q-w s-s t-q x">상여</span><span class="q-w s-s t-q x">세금</span></span></li><li class="q-g"><span class="q-n latin">04</span><b class="serif">가업승계</b><span class="q-ws"><span class="q-w s-t t-q">상속</span><span class="q-w s-d t-q">자녀</span><span class="q-w s-o t-q">주식</span><span class="q-w s-h t-q x">증여</span><span class="q-w s-c t-q x">지분</span></span></li><li class="q-g"><span class="q-n latin">05</span><b class="serif">정책자금</b><span class="q-ws"><span class="q-w s-s t-q">돈</span><span class="q-w s-s t-q">대출</span><span class="q-w s-s t-q">보증</span><span class="q-w s-t t-q x">지원금</span><span class="q-w s-d t-q x">금리</span></span></li><li class="q-g"><span class="q-n latin">06</span><b class="serif">중대재해</b><span class="q-ws"><span class="q-w s-o t-q">사고</span><span class="q-w s-h t-q">안전</span><span class="q-w s-c t-q">처벌</span><span class="q-w s-s t-q x">현장</span><span class="q-w s-s t-q x">직원</span></span></li></ol></div>
+<p class="q-cap serif"><span class="s1">돈, 세금, 사람, 승계… <span class="nw">문제는 한꺼번에 얽혀 옵니다</span></span><span class="s2">무엇부터 할지 순서를 정해, <span class="nw">하나로 이어 드립니다</span></span></p>
 <div class="picons h4-icons"><a href="mailto:help@ieum-partners.co.kr" aria-label="이메일"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="5.5" width="18" height="13"/><path d="M3 6l9 7 9-7"/></svg></a><a href="tel:01099830153" aria-label="전화"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a1 1 0 01-1 1A16 16 0 014 5a1 1 0 011-1z"/></svg></a><a href="https://pf.kakao.com/_UgIeX/chat" target="_blank" rel="noopener" aria-label="카카오톡"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.4.3.6.6.4l4.3-2.8c.5.1.9.1 1.4.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg></a></div>
-</div>
-</div></section>
+<div class="h3-thread" aria-hidden="true"></div>
+</div></div><noscript><style>.q-board .q-w{opacity:1!important}.q-g:after,.q-n,.q-g b,.q-w:after{opacity:1!important}.q-w:before{opacity:0!important}.q-tangle{display:none}</style></noscript><script id="q-js">(function(){var b=document.querySelector('.q-board');if(!b)return;
+var sd=20261130;function rnd(){sd|=0;sd=sd+0x6D2B79F5|0;var t=Math.imul(sd^sd>>>15,1|sd);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+function tangle(){var svg=b.querySelector('.q-tangle'),NS='http://www.w3.org/2000/svg',B=b.getBoundingClientRect(),
+ ws=[].filter.call(b.querySelectorAll('.q-w'),function(w){return w.offsetParent!==null}),
+ P=ws.map(function(w){var r=w.getBoundingClientRect();return [r.left-B.left+r.width/2,r.top-B.top+r.height/2]}),
+ C=['#22324D','#4E6283','#7F8FA8'],h='<defs>'+C.map(function(c,i){return '<marker id="qa'+i+'" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="'+c+'" stroke="none"/></marker>'}).join('')+'</defs>',n=P.length;
+ for(var k=0;k<Math.round(n*1.25);k++){var i=k%n,j=Math.floor(rnd()*n);if(j===i)j=(j+7)%n;var a=P[i],c=P[j],dx=c[0]-a[0],dy=c[1]-a[1],L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L,
+  s1=(rnd()-.5)*2*(60+rnd()*120),s2=(rnd()-.5)*2*(60+rnd()*120),
+  c1=[a[0]+dx*.25+nx*s1,a[1]+dy*.25+ny*s1],c2=[a[0]+dx*.75+nx*s2,a[1]+dy*.75+ny*s2],ci=k%3,ar=k%3===0?' marker-end="url(#qa'+ci+')"':'';
+  h+='<path pathLength="1" d="M'+a[0].toFixed(0)+','+a[1].toFixed(0)+' C'+c1[0].toFixed(0)+','+c1[1].toFixed(0)+' '+c2[0].toFixed(0)+','+c2[1].toFixed(0)+' '+c[0].toFixed(0)+','+c[1].toFixed(0)+'" stroke="'+C[ci]+'" opacity="'+(.45+rnd()*.4).toFixed(2)+'"'+ar+' style="stroke-dasharray:1;stroke-dashoffset:1"/>'}
+ svg.innerHTML=h;
+ [].forEach.call(svg.querySelectorAll('path[pathLength]'),function(p,k){if(p.animate){var an=p.animate([{strokeDashoffset:1},{strokeDashoffset:0}],{duration:900,delay:200+k*28,easing:'ease-out',fill:'forwards'});}else p.style.strokeDashoffset=0})}
+function go(){b.classList.remove('mess');b.classList.add('go')}
+if(rm){b.classList.remove('pre');go();return}
+function mess(){var R=b.getBoundingClientRect(),ws=[].filter.call(b.querySelectorAll('.q-w'),function(w){return w.offsetParent!==null}),n=ws.length,sm0=innerWidth<=900,rows=sm0?Math.ceil(n/3):4,cols=Math.ceil(n/rows),
+ ord=ws.map(function(w,i){return i}).sort(function(){return rnd()-.5});
+ var sm=innerWidth<=900,H=sm?Math.min(R.height,440):Math.max(R.height+40,250),top=sm?R.top-4:R.top-36,WW=sm?R.width:Math.min(innerWidth-60,1260),LL=R.left-(WW-R.width)/2;
+ ws.forEach(function(w,i){var r=w.getBoundingClientRect(),k=ord[i],cx=k%cols,cy=Math.floor(k/cols);
+  var x=LL+(cx+.5+(cy%2?.22:-.22)+(rnd()-.5)*.22)*WW/(cols+.5)+WW*.25/(cols+.5),y=top+(cy+.5+(rnd()-.5)*.36)*H/rows;
+  w.style.setProperty('--tx',(x-(r.left+r.width/2)).toFixed(0)+'px');w.style.setProperty('--ty',(y-(r.top+r.height/2)).toFixed(0)+'px');
+  w.style.setProperty('--rot',((rnd()-.5)*24).toFixed(0)+'deg');w.style.setProperty('--sc',(1.16+rnd()*.1).toFixed(2));
+  w.style.setProperty('--fi',(rnd()*.6).toFixed(2)+'s');w.style.setProperty('--dl',(rnd()*.45).toFixed(2)+'s')});
+ b.classList.remove('pre');b.classList.add('mess');tangle();setTimeout(go,3200)}
+if(document.readyState==='complete')mess();else window.addEventListener('load',mess)})();</script></section>
 
 <section id="areas" class="sec areas5"><div class="wrap"><!-- 11/30 우리가 하는 일 = 업무 흐름 + 분야 카드 7개(사용자 "합쳐서 고급스러움", "박스를 우리 컬러로", 가독성 보완 뒤 "응 다듬어봐"). apply_pmap.py 가 index.html 의 #areas 칸 전체를 이것으로 바꿈. 옛 시안 = pmap_v1_light / v2_dark / v3_text / v4_boxes.html -->
 <style id="pmap-css">
