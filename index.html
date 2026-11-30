@@ -986,6 +986,8 @@ button.on .fc{opacity:.9}
 #top.hc .v2-lead{text-align:center;margin:0}
 #top.hc .v2-lead b{display:block;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:clamp(22px,2.4vw,30px);color:#212326}
 #top.hc .v2-lead span{display:block;margin-top:10px;font-family:'Cormorant Garamond',serif;font-size:12.5px;letter-spacing:.42em;color:var(--v2g2)}
+/* 11/30 사용자 "선을 좌측 끝에서 우측 끝까지 연결되게" → PC 에서 카드 윗변 금색 선을 화면 양끝까지(끝 흐림 없이) */
+@media (min-width:901px){#top .q-line{left:calc(50% - 50vw)!important;right:calc(50% - 50vw)!important;background:#A27B5A!important}#top{overflow-x:hidden}@supports (overflow-x:clip){#top{overflow-x:clip}}}
 /* 사례: 대건 '주요 사례'처럼 카드 위 사진(분야별 우리 영상 장면, 남색으로 눌러서) */
 .case[data-g="analysis"]{--ph:url(v2/c_analysis.jpg)}.case[data-g="fund"]{--ph:url(v2/c_fund.jpg)}.case[data-g="grant"]{--ph:url(v2/c_grant.jpg)}.case[data-g="inherit"]{--ph:url(v2/c_inherit.jpg)}
 .case[data-g="labor"]{--ph:url(v2/c_labor.jpg)}.case[data-g="nts"]{--ph:url(v2/c_nts.jpg)}.case[data-g="safety"]{--ph:url(v2/c_safety.jpg)}.case[data-g="security"]{--ph:url(v2/c_security.jpg)}
