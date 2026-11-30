@@ -936,6 +936,17 @@ button.on .fc{opacity:.9}
 #pmap.lt.nb .pm-btn{background:#FEE500;border-color:#FEE500;color:#191919;box-shadow:0 10px 24px rgba(0,0,0,.25)}#pmap.lt.nb .pm-btn span{color:#191919}
 #pmap.lt.nb .pm-btn:hover{background:#F5DA00;border-color:#F5DA00}
 @media (max-width:640px){#pmap.lt.nb .pm-cta{margin-top:64px}#pmap.lt.nb .pm-cta:before{top:-38px}}
+/* 11/30 '단계 진단? 이면 누를까? 궁금해서 물어보게' → 우리 회사 이야기 고르기(누르면 상담 칸 분야·첫 줄 채움) */
+#pmap .pm-sys{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:780px;margin:4px auto 26px;text-align:left}
+#pmap .pm-sy{display:flex;align-items:center;gap:12px;padding:15px 18px;border:1px solid rgba(199,172,120,.4);background:rgba(255,255,255,.04);color:#F1EDE3;font-size:15px;font-weight:500;line-height:1.5;text-decoration:none;word-break:keep-all;transition:background .3s ease,border-color .3s ease,transform .3s ease}
+#pmap .pm-sy i{flex:none;width:6px;height:6px;border:1px solid #C7AC78;transform:rotate(45deg);transition:background .3s ease}
+#pmap .pm-sy span{flex:1}
+#pmap .pm-sy b{flex:none;color:#C7AC78;font-weight:400;transition:transform .3s ease}
+#pmap .pm-sy:hover,#pmap .pm-sy.on{background:rgba(199,172,120,.14);border-color:#C7AC78;transform:translateY(-1px)}
+#pmap .pm-sy:hover i,#pmap .pm-sy.on i{background:#C7AC78}
+#pmap .pm-sy:hover b{transform:translateX(4px)}
+#pmap .pm-sy:focus-visible{outline:2px solid #FEE500;outline-offset:2px}
+@media (max-width:640px){#pmap .pm-sys{grid-template-columns:1fr;gap:8px;margin:2px 0 22px}#pmap .pm-sy{padding:13px 14px;font-size:14.5px}}
 </style>
 <div id="pmap" class="lt nb">
  <div class="pm-h"><div class="pm-eb">PRACTICE AREAS</div>
@@ -997,13 +1008,14 @@ button.on .fc{opacity:.9}
    <ul class="pa-l"><li>영업비밀 관리 체계 정비</li><li>개인정보 보호 의무 점검</li><li>입·퇴사 보안 서약·규정</li></ul>
    <a class="pa-go" href="#insights" data-f="security">관련 기사<span>→</span></a></div>
  </div>
- <div class="pm-cta"><p>우리 회사는 지금 어느 단계일까요?</p><small>흩어진 고민을 한 번에 보고, 무엇부터 할지 순서를 함께 정합니다.</small><a class="pm-btn" href="#contact">단계 진단 상담 신청<span>→</span></a></div>
+ <div class="pm-cta"><p>우리 회사는 지금 어느 단계일까요?</p><small>가장 가까운 이야기를 하나 눌러 보세요. 그 단계에서 먼저 볼 것을 알려 드립니다.</small><div class="pm-sys"><a class="pm-sy" href="#contact" data-area="기타"><i aria-hidden="true"></i><span>소득이 늘수록 세금이 무겁다</span><b aria-hidden="true">→</b></a><a class="pm-sy" href="#contact" data-area="CEO 퇴직금·정관·급여"><i aria-hidden="true"></i><span>법인에 돈은 쌓이는데, 꺼내 쓰기가 어렵다</span><b aria-hidden="true">→</b></a><a class="pm-sy" href="#contact" data-area="가업승계·상속·증여"><i aria-hidden="true"></i><span>언젠가 회사를 자녀에게 넘겨야 한다</span><b aria-hidden="true">→</b></a><a class="pm-sy" href="#contact" data-area="노무(근로계약·퇴직금)"><i aria-hidden="true"></i><span>직원이 늘면서 노무·안전이 걱정된다</span><b aria-hidden="true">→</b></a></div><a class="pm-btn" href="#contact">우리 회사 다음 단계 알아보기<span>→</span></a></div>
 </div>
 <script id="pmap-js">(function(){var r=document.getElementById('pmap');if(!r)return;
 r.querySelectorAll('.pa-go[data-f]').forEach(function(a){a.addEventListener('click',function(){var b=document.querySelector('.nf button[data-f='+a.getAttribute('data-f')+']');if(b){setTimeout(function(){b.click();b.parentNode.scrollLeft=Math.max(0,b.offsetLeft-b.parentNode.offsetLeft-20)},0)}})});
 if('IntersectionObserver' in window&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){r.classList.add('anim');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){r.classList.add('in');io.disconnect()}})},{threshold:.08});io.observe(r)}
 r.querySelectorAll('.pm-fl.pm-x').forEach(function(x){function t(e){if(e.target.closest('a'))return;var o=x.classList.toggle('open');x.setAttribute('aria-expanded',o?'true':'false')}x.addEventListener('click',t);x.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t(e)}})});
 r.querySelectorAll('.pm-fl-go[data-f]').forEach(function(a){a.addEventListener('click',function(){var b=document.querySelector('.nf button[data-f='+a.getAttribute('data-f')+']');if(b){setTimeout(function(){b.click()},0)}})});
+r.querySelectorAll('.pm-sy').forEach(function(a){a.addEventListener('click',function(){var t=a.querySelector('span').textContent,ar=document.getElementById('cfArea'),q=document.getElementById('cfQ');r.querySelectorAll('.pm-sy').forEach(function(x){x.classList.toggle('on',x===a)});if(ar){ar.value=a.getAttribute('data-area');ar.dispatchEvent(new Event('change',{bubbles:true}))}if(q&&(!q.value.trim()||q.getAttribute('data-sy')===q.value)){q.value='['+t+']\n우리 회사는 무엇부터 보면 좋을지 궁금합니다.\n';q.setAttribute('data-sy',q.value);q.dispatchEvent(new Event('input',{bubbles:true}))}})});
 var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(function(p){if(!p.querySelector('.pa-l'))return;p.addEventListener('click',function(e){if(!mq.matches||e.target.closest('.pa-go'))return;p.classList.toggle('open')})});})();</script>
 </div></section>
 
