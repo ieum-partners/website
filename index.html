@@ -905,6 +905,20 @@ button.on .fc{opacity:.9}
  #pmap .pm-more .pa.bx{padding:14px 14px 12px}
 }
 @media (min-width:641px){#pmap .pa-x{display:none}}
+/* 11/30 '약간 밋밋한 느낌' 시안 v8: ① ↓ 대신 마름모를 잇는 금색 세로선 ② 칸 제목 명조 ③ 핵심 두 칸 이중 금테 ④ 올리면·펼치면 왼쪽 금띠 + 살짝 떠오름 ⑤ 흐름 묶음 옅은 회색 판 */
+#pmap.lt .pm-flow{--dx:20px;background:#F7F8FA;border:1px solid #EEF0F3;padding:14px}
+#pmap.lt .pm-ar{position:relative;height:16px;margin:0;font-size:0;color:transparent;line-height:0}
+#pmap.lt .pm-ar:before{content:"";position:absolute;left:calc(var(--dx) - .5px);top:0;bottom:0;width:1px;background:linear-gradient(180deg,#C7AC78,#E2D3B0)}
+#pmap.lt .pm-fl{transition:box-shadow .35s ease,transform .35s ease,border-color .35s ease}
+#pmap.lt .pm-fl .pm-fl-t{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:16.5px;letter-spacing:-.01em}
+#pmap.lt .pm-fl .pm-fl-t small{font-family:'Noto Sans KR',sans-serif;font-weight:400;letter-spacing:0}
+#pmap.lt .pm-fl:before{transition:background .3s ease}
+#pmap.lt .pm-fl.pm-x:hover,#pmap.lt .pm-fl.open{border-color:#C7AC78;box-shadow:inset 3px 0 0 #C7AC78,0 12px 24px rgba(18,34,53,.09);transform:translateY(-1px)}
+#pmap.lt .pm-fl.pm-x:hover:before,#pmap.lt .pm-fl.open:before{background:#C7AC78}
+#pmap.lt .pm-fl.key{box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 5px rgba(199,172,120,.55),0 8px 20px rgba(18,34,53,.08)}
+#pmap.lt .pm-fl.key:before{box-shadow:0 0 0 3px rgba(199,172,120,.18)}
+#pmap.lt .pm-fl.key.pm-x:hover,#pmap.lt .pm-fl.key.open{box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 5px rgba(199,172,120,.75),0 14px 28px rgba(18,34,53,.12)}
+@media (max-width:640px){#pmap.lt .pm-flow{--dx:16px;padding:10px}#pmap.lt .pm-fl .pm-fl-t{font-size:15px}}
 </style>
 <div id="pmap" class="lt">
  <div class="pm-h"><div class="pm-eb">PRACTICE AREAS</div>
