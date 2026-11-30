@@ -945,6 +945,12 @@ button.on .fc{opacity:.9}
 /* ===== v2 (대건 느낌 + 이음) ===== */
 :root{--v2n:#232220;--v2n2:#151412;--v2g:#B08A66;--v2g2:#8B6A4E}
 .v2h{position:relative;min-height:calc(100vh - 62px - var(--hdh,88px));min-height:calc(100svh - 62px - var(--hdh,88px));display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden;background:#151412}
+/* 11/30 사용자 "사례랑 만화로 보는 사례가 너무 차이가 많이 나서 여백이 많은데" → 이어지는 두 칸이라 붙여 보이게(280 → 약 120px) */
+#cases{padding-bottom:64px!important}#toons{padding-top:56px!important}
+@media (max-width:900px){#cases{padding-bottom:40px!important}#toons{padding-top:36px!important}}
+/* 11/30 사용자 "다른 곳도 줄여" → 흰 칸끼리 이어지는 곳은 모두 약 120px(휴대폰 약 76px)로 같은 리듬 */
+@media (min-width:901px){#cases{padding-top:72px!important}#toons{padding-bottom:64px!important}#check{padding-top:56px!important}#about{padding-bottom:64px!important}#net{padding-top:56px!important;padding-bottom:64px!important}#insights{padding-top:56px!important}#faq{padding-bottom:96px!important}}
+@media (max-width:900px){#cases{padding-top:48px!important}#toons{padding-bottom:40px!important}#check{padding-top:36px!important}#about{padding-bottom:40px!important}#net{padding-top:36px!important;padding-bottom:40px!important}#insights{padding-top:36px!important}#faq{padding-bottom:64px!important}}
 /* 11/30 사용자 "첫 페이지 화면 꽉 차게" → 첫 화면(사진+숫자 띠)이 아래 고정 상담 띠 바로 위까지 화면을 꽉 채움 */
 @media (min-width:1100px){.v2h{min-height:calc(100vh - 62px);min-height:calc(100svh - 62px)}}
 .v2h-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
@@ -1136,6 +1142,8 @@ body{color:#2A2A2A}
 .eyebrow.ow-eb{display:flex;align-items:center}
 .eyebrow.ow-eb:after{content:"";flex:1;height:1px;background:currentColor;opacity:.45;margin-left:18px;margin-right:calc((100% - 100vw) / 2)}
 #about,#net,#process{overflow-x:hidden}@supports (overflow-x:clip){#about,#net,#process{overflow-x:clip}}
+/* 11/30 사용자 "여기도 선이 가려지네" → 네트워크 칸은 오른쪽에 그림이 있어 PC 에서는 선이 왼쪽 글 칸 안에서 끝남 */
+@media (min-width:901px){#net .eyebrow.ow-eb:after{margin-right:0}}
 </style>
 <style id="rebrand-css">
 /* 11/30 새 로고: 한 줄 SVG(높이 = 옛 원 크기), 색은 놓이는 곳마다 */
