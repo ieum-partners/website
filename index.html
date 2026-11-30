@@ -681,6 +681,11 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
  .q-g:before{display:none!important}
 }
 
+
+/* 11/30 사용자 "애니메이션은 계속 반복" → 흩어짐·정리를 계속 되풀이 */
+#top.hc .q-board,#top.hc .q-cap{transition:opacity .7s ease}
+#top.hc.hc-fade .q-board,#top.hc.hc-fade .q-cap{opacity:0}
+#top.hc.hc-reset .q-board *,#top.hc.hc-reset .q-board *:before,#top.hc.hc-reset .q-board *:after,#top.hc.hc-reset .q-cap *{transition:none!important}
 </style>
 <style id="cases-css">
 .cf{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start}
@@ -842,7 +847,11 @@ function tangle(){var svg=b.querySelector('.q-tangle'),NS='http://www.w3.org/200
   h+='<path pathLength="1" d="M'+a[0].toFixed(0)+','+a[1].toFixed(0)+' C'+c1[0].toFixed(0)+','+c1[1].toFixed(0)+' '+c2[0].toFixed(0)+','+c2[1].toFixed(0)+' '+c[0].toFixed(0)+','+c[1].toFixed(0)+'" stroke="'+C[ci]+'" opacity="'+(.45+rnd()*.4).toFixed(2)+'"'+ar+' style="stroke-dasharray:1;stroke-dashoffset:1"/>'}
  svg.innerHTML=h;
  [].forEach.call(svg.querySelectorAll('path[pathLength]'),function(p,k){if(p.animate){var an=p.animate([{strokeDashoffset:1},{strokeDashoffset:0}],{duration:900,delay:200+k*28,easing:'ease-out',fill:'forwards'});}else p.style.strokeDashoffset=0})}
-function go(){b.classList.remove('mess');b.classList.add('go')}
+var sec=b.closest('section')||b.parentNode,HOLD=4600;
+function go(){b.classList.remove('mess');b.classList.add('go');if(!rm)setTimeout(out,3200+HOLD)}
+function out(){if(document.hidden){setTimeout(out,1500);return}sec.classList.add('hc-fade');setTimeout(again,760)}
+function again(){sec.classList.add('hc-reset');b.classList.remove('go');void b.offsetWidth;mess();void b.offsetWidth;sec.classList.remove('hc-reset');
+ requestAnimationFrame(function(){requestAnimationFrame(function(){sec.classList.remove('hc-fade')})})}
 if(rm){b.classList.remove('pre');go();return}
 function mess(){var R=b.getBoundingClientRect(),ws=[].filter.call(b.querySelectorAll('.q-w'),function(w){return w.offsetParent!==null}),n=ws.length,sm0=innerWidth<=900,rows=sm0?Math.ceil(n/3):4,cols=Math.ceil(n/rows),
  ord=ws.map(function(w,i){return i}).sort(function(){return rnd()-.5});
