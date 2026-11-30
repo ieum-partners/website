@@ -595,11 +595,6 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 .ins-cta-b{flex:none;background:#FEE500;color:#191600;font-weight:700;font-size:15px;padding:14px 22px;text-decoration:none;white-space:nowrap}
 @media (max-width:900px){.ins-cta{flex-direction:column;align-items:stretch;padding:22px 20px;gap:16px}.ins-cta-t b{font-size:16px}.ins-cta-t span{font-size:13.5px}.ins-cta-b{text-align:center}}
 </style>
-<style id="net-anim-css">
-/* 11/30 네트워크 움직임 시안 B: 그림 아래 사안 글줄 */
-.nhubw .nh-scn{min-height:50px;margin:10px 0 0;text-align:center;font-size:14.5px;line-height:1.5;color:#2A2A2A;transition:opacity .4s ease}
-.nhubw .nh-scn b{display:block;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:16.5px;color:#8B6A4E}
-</style>
 <style id="cases-css">
 .cf{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start}
 .cf button{font:inherit;font-size:14px;padding:9px 20px;background:#fff;color:#5B5752;border:1px solid #D9D6CE;cursor:pointer;transition:all .2s}
@@ -941,6 +936,11 @@ button.on .fc{opacity:.9}
 .mnav-main{background:#fff!important}
 #contact .cf-pv{background:#fff}
 </style>
+<style id="net-anim-css">
+/* 11/30 네트워크 움직임 시안 B: 그림 아래 사안 글줄 */
+.nhubw .nh-scn{min-height:50px;margin:10px 0 0;text-align:center;font-size:14.5px;line-height:1.5;color:#2A2A2A;transition:opacity .4s ease}
+.nhubw .nh-scn b{display:block;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:16.5px;color:#8B6A4E}
+</style>
 <style id="v2-css">
 /* ===== v2 (대건 느낌 + 이음) ===== */
 :root{--v2n:#232220;--v2n2:#151412;--v2g:#B08A66;--v2g2:#8B6A4E}
@@ -1115,6 +1115,18 @@ body{color:#2A2A2A}
  .hd.mega .v2gnb ul{height:250px;opacity:1;padding:22px 14px 30px;border-color:#EEEEEE}
  .hd.mega .v2gnb .g:hover,.hd.mega .v2gnb .g:hover ul{background:#F9F9F9}
  .hd.mega .v2gnb .g:hover .t:after{transform:scaleX(1)}
+ /* 11/30 사용자 "여기도 이런식으로 투명하게(대건)": 첫 화면 위에서 펼치면 반투명 어두운 판 + 흰 글씨 */
+ .hd.mega.trm{background:rgba(28,27,25,.62)!important;backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important;border-bottom-color:rgba(255,255,255,.12)!important;box-shadow:none!important}
+ .hd.mega.trm:after{background:rgba(28,27,25,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:none}
+ .hd.mega.trm .v2gnb .g,.hd.mega.trm .v2gnb ul{border-color:rgba(255,255,255,.12)}
+ .hd.mega.trm .v2gnb .t{color:#fff}
+ .hd.mega.trm .v2gnb li a{color:rgba(255,255,255,.82)}
+ .hd.mega.trm .v2gnb li a:hover{color:#C9A988}
+ .hd.mega.trm .v2gnb .g:hover,.hd.mega.trm .v2gnb .g:hover ul{background:rgba(255,255,255,.06)}
+ .hd.mega.trm .brand{color:#B08A66}
+ .hd.mega.trm .burger span{background:#fff!important}
+ .hd.mega.trm .srch-btn{color:#fff!important}
+ .hd.mega.trm .srch-btn svg{stroke:#fff}
  /* 첫 화면 위에서는 상단이 투명(글자 흰색), 내리면 흰색 */
  .v2h{margin-top:calc(-1 * var(--hdh,88px))}
  .v2h-in{padding-top:calc(var(--hdh,88px) + 110px)}
@@ -1147,7 +1159,13 @@ body{color:#2A2A2A}
 /* 11/30 사용자 "여기도 선이 가려지네" → 네트워크 칸은 오른쪽에 그림이 있어 PC 에서는 선이 왼쪽 글 칸 안에서 끝남 */
 @media (min-width:901px){#net .eyebrow.ow-eb:after{margin-right:0}}
 </style>
-<style id="rebrand-css">
+<style id="net-dark-css">/* 11/30 사용자 "함께하는 사람들·네트워크·경영 브리핑 전부 화이트라 지루" → 가운데 네트워크 칸을 차콜(흰-차콜-흰 리듬) */
+#net{background:radial-gradient(120% 90% at 75% 0%,#2E2C29 0%,#232220 55%,#1B1A18 100%)!important;color:#fff}
+#net h2{color:#fff!important}#net .eyebrow{color:#C9A988!important}
+#net p,#net li{color:rgba(255,255,255,.74)!important}#net .nlead{color:rgba(255,255,255,.88)!important}#net b,#net strong{color:#fff}
+#net .nhubw .nh-scn{color:rgba(255,255,255,.82)!important}#net .nhubw .nh-scn b{color:#C9A988!important}
+@media (min-width:901px){#net{padding-top:96px!important;padding-bottom:96px!important}}@media (max-width:900px){#net{padding-top:64px!important;padding-bottom:64px!important}}
+</style><style id="rebrand-css">
 /* 11/30 새 로고: 한 줄 SVG(높이 = 옛 원 크기), 색은 놓이는 곳마다 */
 .lk.lk.lk>svg.nlogo{width:auto!important;height:calc(var(--s)*1.984);transform:none;overflow:visible}
 .hd .brand svg.nlogo,.hd.small .brand svg.nlogo{width:auto!important}
@@ -1747,9 +1765,36 @@ pop.querySelector('.cn-next').addEventListener('click',function(){tr.scrollBy({l
 document.addEventListener('keydown',function(e){if(!pop.classList.contains('on'))return;if(e.key==='Escape')close();
 if(e.key==='ArrowRight')tr.scrollBy({left:tr.clientWidth,behavior:'smooth'});if(e.key==='ArrowLeft')tr.scrollBy({left:-tr.clientWidth,behavior:'smooth'})});
 draw()})();</script>
+<script id="count-js">(function(){var C=[['#cases','.case','.cf button','.case-sub','사례','건','.case-f'],['#insights','.ncard','.nf button',null,null,null,null],['#cardnews','.cn','.cnf button','.ch-lead','카드뉴스','세트','.cn-d,.cn-m,small,span'],['#toons','.tn-it',null,'.lead','만화','화',null]];var R=/20\d\d\.\d\d\.\d\d/g;C.forEach(function(c){var s=document.querySelector(c[0]);if(!s)return;var it=s.querySelectorAll(c[1]),n=it.length;if(c[3]&&!s.querySelector('.cnt-meta')){var a=s.querySelector(c[3]);if(a){var d='';it.forEach(function(x){(x.textContent.match(R)||[]).forEach(function(t){if(t>d)d=t})});var m=document.createElement('p');m.className='ins-meta cnt-meta';if(c[0]==='#toons'){var k=0;s.querySelectorAll('.tn').forEach(function(b){k+=+(b.getAttribute('data-n')||0)});m.innerHTML=c[4]+' <b>'+n+c[5]+'</b>'}else m.innerHTML=c[4]+' <b>'+n+c[5]+'</b>'+(d?' · 최근 업데이트 <b>'+d+'</b>':'');a.parentNode.insertBefore(m,a.nextSibling)}}if(c[2])s.querySelectorAll(c[2]).forEach(function(b){if(b.querySelector('.fc'))return;var f=b.getAttribute('data-f'),k=0;if(f==='all')k=n;else it.forEach(function(x){if(x.getAttribute('data-g')===f)k++});var i=document.createElement('i');i.className='fc';i.textContent=k;b.appendChild(i)})})})();</script>
+<script id="check-js">(function(){var s=document.getElementById('check');if(!s)return;var D=JSON.parse(document.getElementById('ck-data').textContent),box=s.querySelector('.ck-res'),ins=[].slice.call(s.querySelectorAll('.ck-list input'));
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function render(){var on=ins.filter(function(i){return i.checked}).map(function(i){return D[+i.value]});
+ if(!on.length){box.innerHTML='<p class="ck-empty">해당되는 항목을 고르면, 여기에서 바로 알려 드립니다.</p>';return}
+ var n=on.length,fs=[],rs=[],seen={};on.forEach(function(d){if(fs.indexOf(d.f)<0)fs.push(d.f)});[0,1].forEach(function(j){on.forEach(function(d){var r=d.r[j];if(r&&!seen[r.h]&&rs.length<4){seen[r.h]=1;rs.push(r)}})});
+ var msg=n<=2?'이 분야부터 가볍게 확인해 보시길 권합니다.':(fs.length>=3?'고민이 여러 분야에 걸쳐 있습니다. 무엇부터 할지 순서를 먼저 정하는 것이 좋습니다.':'서로 이어진 고민일 수 있습니다. 함께 놓고 보시길 권합니다.');
+ box.innerHTML='<div class="ck-top"><span class="ck-n"><b>'+n+'</b>개 해당</span><span class="ck-msg">'+msg+'</span></div>'+
+  '<ul class="ck-f">'+fs.map(function(f){return '<li>'+esc(f)+'</li>'}).join('')+'</ul>'+
+  '<ul class="ck-rl">'+rs.map(function(r){return '<li><a href="'+r.h+'">'+esc(r.t)+'<small>경영 브리핑 · '+r.d+'</small></a></li>'}).join('')+'</ul>'+
+  '<div class="ck-cta"><span>더 정확히 보고 싶으시면, 고른 내용이 상담 신청에 함께 담깁니다.</span><a class="ck-go" href="#contact">체크한 내용으로 상담 신청 <span aria-hidden="true">→</span></a></div>';
+ box.querySelector('.ck-go').addEventListener('click',function(){var ar=document.getElementById('cfArea'),q=document.getElementById('cfQ'),areas=[];on.forEach(function(d){if(areas.indexOf(d.a)<0)areas.push(d.a)});
+  if(ar){ar.value=areas.length===1?areas[0]:(areas[0]||'기타');ar.dispatchEvent(new Event('change',{bubbles:true}))}
+  if(q&&(!q.value.trim()||q.getAttribute('data-sy')===q.value)){q.value='자가진단에서 고른 내용과 관련해, 우리 회사는 무엇부터 보면 좋을지 궁금합니다.\n';q.setAttribute('data-sy',q.value);q.dispatchEvent(new Event('input',{bubbles:true}))}})}
+var fb=document.getElementById('cfCheck'),excl=false;
+function picked(){return ins.filter(function(i){return i.checked}).map(function(i){return D[+i.value]})}
+function syncForm(){if(!fb)return;var on=picked();fb.hidden=!on.length;fb.classList.toggle('off',excl);document.getElementById('cfCkN').textContent=on.length;document.getElementById('cfCkL').innerHTML=on.map(function(d){return '<li>'+esc(d.q)+'</li>'}).join('');document.getElementById('cfCkX').textContent=excl?'다시 넣기':'빼기'}
+if(fb)document.getElementById('cfCkX').addEventListener('click',function(){excl=!excl;syncForm()});
+window.ieumCheckText=function(){var on=picked();if(!on.length||excl)return '';return '\n[자가진단 '+on.length+'개 해당]\n'+on.map(function(d){return '- '+d.q+' ('+d.f+')'}).join('\n')};
+ins.forEach(function(i){i.addEventListener('change',function(){excl=false;render();syncForm()})});
+var lastPick=[];window.ieumCheckPick=function(ks){lastPick.forEach(function(k){if(ins[k]&&ks.indexOf(k)<0)ins[k].checked=false});ks.forEach(function(k){if(ins[k])ins[k].checked=true});lastPick=ks;excl=false;render();syncForm()}})();</script>
+<script id="cardmerge-js">(function(){
+function open(el){var h=el.getAttribute('data-h');var b=document.querySelector('#cardnews .cn-open[data-h="'+h+'"]');if(b)b.click()}
+function openT(el){var h=el.getAttribute('data-h');var b=document.querySelector('#toons .tn[data-h="'+h+'"]');if(b)b.click()}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.n-toon');if(t){e.preventDefault();e.stopPropagation();openT(t);return}var el=e.target.closest&&e.target.closest('.n-cards');if(!el)return;e.preventDefault();e.stopPropagation();open(el)},true);
+document.addEventListener('keydown',function(e){var t=e.target.closest&&e.target.closest('.n-toon');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();openT(t);return}var el=e.target.closest&&e.target.closest('.n-cards');if(!el||(e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();e.stopPropagation();open(el)},true);
+})();</script>
 <script id="net-anim-js">(function(){
 var w=document.querySelector('.net .nhubw'),svg=w&&w.querySelector('svg');if(!svg)return;
-if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var RM=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var NS='http://www.w3.org/2000/svg',GOLD='#B08A66',NAVY='#232220',HAIR='#E6E1D6',C=220,R=160,NR=47,CR=74;
 var NODES=[['세무사','세금·신고'],['회계사','재무·가치평가'],['노무사','사람·근로'],['변호사','법률·계약'],['행정사','인허가'],['변리사','특허·인증']];
 var BASE=[-90,-30,30,90,150,210].map(function(d){return d*Math.PI/180});
@@ -1765,11 +1810,12 @@ var nd=NODES.map(function(n){var g=el('g',{},svg),c=el('circle',{cx:0,cy:0,r:NR,
 var pt=NODES.map(function(){return el('circle',{r:3.6,fill:GOLD,opacity:0},svg)});
 var pulse=el('circle',{cx:C,cy:C,r:CR,fill:'none',stroke:GOLD,'stroke-width':1.4,opacity:0},svg);
 var halo=el('circle',{cx:C,cy:C,r:CR+11,fill:'none',stroke:GOLD,'stroke-width':1.1,'stroke-dasharray':'14 10',opacity:.75},svg);
-el('circle',{cx:C,cy:C,r:CR,fill:NAVY},svg);
-el('circle',{cx:C,cy:189,r:10,fill:'none',stroke:GOLD,'stroke-width':1.6},svg);
-el('rect',{x:216.4,y:185.4,width:7.2,height:7.2,fill:GOLD},svg);
+el('circle',{cx:C,cy:C,r:CR,fill:GOLD},svg);   /* 11/30 차콜 바탕 칸: 가운데 원 = 브론즈 */
+var em=el('g',{transform:'translate('+(C-12)+' 176) scale(.24)'},svg);   /* 11/30 새 엠블럼(옛 원+네모 대신) */
+el('circle',{cx:50,cy:50,r:50,fill:'#fff'},em);
+el('path',{d:'M55 36a11 11 0 1 0 22 0a11 11 0 1 0-22 0M12 72a10 10 0 1 0 20 0a10 10 0 1 0-20 0M42 54H99.8M42 14V88M54 66H82V86H54Z',fill:'none',stroke:GOLD,'stroke-width':4.5},em);
 el('text',{x:C,y:227,'text-anchor':'middle','class':'nh-t','font-size':18,fill:'#fff'},svg).textContent='이음파트너스';
-el('text',{x:C,y:249,'text-anchor':'middle','font-size':12,fill:GOLD,'letter-spacing':1},svg).textContent='총괄 설계';
+el('text',{x:C,y:249,'text-anchor':'middle','font-size':12,fill:'#fff','fill-opacity':.85,'letter-spacing':1},svg).textContent='총괄 설계';
 var cap=document.createElement('p');cap.className='nh-scn';cap.setAttribute('aria-hidden','true');w.appendChild(cap);
 function spoke(a,rad,bend){var dx=Math.cos(a),dy=Math.sin(a),x0=C+(CR+2)*dx,y0=C+(CR+2)*dy,x1=C+(rad-NR-1)*dx,y1=C+(rad-NR-1)*dy,mx=(x0+x1)/2-dy*bend,my=(y0+y1)/2+dx*bend;
   return {d:'M'+x0.toFixed(1)+' '+y0.toFixed(1)+' Q'+mx.toFixed(1)+' '+my.toFixed(1)+' '+x1.toFixed(1)+' '+y1.toFixed(1),p:[x0,y0,mx,my,x1,y1]}}
@@ -1800,35 +1846,9 @@ var t=0,last=null,vis=true,run=false;
 function frame(now){if(!vis||document.hidden){run=false;last=null;return}if(last!==null)t+=Math.min(0.05,(now-last)/1000);last=now;draw(t);requestAnimationFrame(frame)}
 function go(){if(!run&&vis&&!document.hidden){run=true;requestAnimationFrame(frame)}}
 draw(0);
+if(RM)return;
 if('IntersectionObserver' in window){new IntersectionObserver(function(es){vis=es[0].isIntersecting;go()},{rootMargin:'120px'}).observe(w)}
 document.addEventListener('visibilitychange',go);go();
-})();</script>
-<script id="count-js">(function(){var C=[['#cases','.case','.cf button','.case-sub','사례','건','.case-f'],['#insights','.ncard','.nf button',null,null,null,null],['#cardnews','.cn','.cnf button','.ch-lead','카드뉴스','세트','.cn-d,.cn-m,small,span'],['#toons','.tn-it',null,'.lead','만화','화',null]];var R=/20\d\d\.\d\d\.\d\d/g;C.forEach(function(c){var s=document.querySelector(c[0]);if(!s)return;var it=s.querySelectorAll(c[1]),n=it.length;if(c[3]&&!s.querySelector('.cnt-meta')){var a=s.querySelector(c[3]);if(a){var d='';it.forEach(function(x){(x.textContent.match(R)||[]).forEach(function(t){if(t>d)d=t})});var m=document.createElement('p');m.className='ins-meta cnt-meta';if(c[0]==='#toons'){var k=0;s.querySelectorAll('.tn').forEach(function(b){k+=+(b.getAttribute('data-n')||0)});m.innerHTML=c[4]+' <b>'+n+c[5]+'</b>'}else m.innerHTML=c[4]+' <b>'+n+c[5]+'</b>'+(d?' · 최근 업데이트 <b>'+d+'</b>':'');a.parentNode.insertBefore(m,a.nextSibling)}}if(c[2])s.querySelectorAll(c[2]).forEach(function(b){if(b.querySelector('.fc'))return;var f=b.getAttribute('data-f'),k=0;if(f==='all')k=n;else it.forEach(function(x){if(x.getAttribute('data-g')===f)k++});var i=document.createElement('i');i.className='fc';i.textContent=k;b.appendChild(i)})})})();</script>
-<script id="check-js">(function(){var s=document.getElementById('check');if(!s)return;var D=JSON.parse(document.getElementById('ck-data').textContent),box=s.querySelector('.ck-res'),ins=[].slice.call(s.querySelectorAll('.ck-list input'));
-function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function render(){var on=ins.filter(function(i){return i.checked}).map(function(i){return D[+i.value]});
- if(!on.length){box.innerHTML='<p class="ck-empty">해당되는 항목을 고르면, 여기에서 바로 알려 드립니다.</p>';return}
- var n=on.length,fs=[],rs=[],seen={};on.forEach(function(d){if(fs.indexOf(d.f)<0)fs.push(d.f)});[0,1].forEach(function(j){on.forEach(function(d){var r=d.r[j];if(r&&!seen[r.h]&&rs.length<4){seen[r.h]=1;rs.push(r)}})});
- var msg=n<=2?'이 분야부터 가볍게 확인해 보시길 권합니다.':(fs.length>=3?'고민이 여러 분야에 걸쳐 있습니다. 무엇부터 할지 순서를 먼저 정하는 것이 좋습니다.':'서로 이어진 고민일 수 있습니다. 함께 놓고 보시길 권합니다.');
- box.innerHTML='<div class="ck-top"><span class="ck-n"><b>'+n+'</b>개 해당</span><span class="ck-msg">'+msg+'</span></div>'+
-  '<ul class="ck-f">'+fs.map(function(f){return '<li>'+esc(f)+'</li>'}).join('')+'</ul>'+
-  '<ul class="ck-rl">'+rs.map(function(r){return '<li><a href="'+r.h+'">'+esc(r.t)+'<small>경영 브리핑 · '+r.d+'</small></a></li>'}).join('')+'</ul>'+
-  '<div class="ck-cta"><span>더 정확히 보고 싶으시면, 고른 내용이 상담 신청에 함께 담깁니다.</span><a class="ck-go" href="#contact">체크한 내용으로 상담 신청 <span aria-hidden="true">→</span></a></div>';
- box.querySelector('.ck-go').addEventListener('click',function(){var ar=document.getElementById('cfArea'),q=document.getElementById('cfQ'),areas=[];on.forEach(function(d){if(areas.indexOf(d.a)<0)areas.push(d.a)});
-  if(ar){ar.value=areas.length===1?areas[0]:(areas[0]||'기타');ar.dispatchEvent(new Event('change',{bubbles:true}))}
-  if(q&&(!q.value.trim()||q.getAttribute('data-sy')===q.value)){q.value='자가진단에서 고른 내용과 관련해, 우리 회사는 무엇부터 보면 좋을지 궁금합니다.\n';q.setAttribute('data-sy',q.value);q.dispatchEvent(new Event('input',{bubbles:true}))}})}
-var fb=document.getElementById('cfCheck'),excl=false;
-function picked(){return ins.filter(function(i){return i.checked}).map(function(i){return D[+i.value]})}
-function syncForm(){if(!fb)return;var on=picked();fb.hidden=!on.length;fb.classList.toggle('off',excl);document.getElementById('cfCkN').textContent=on.length;document.getElementById('cfCkL').innerHTML=on.map(function(d){return '<li>'+esc(d.q)+'</li>'}).join('');document.getElementById('cfCkX').textContent=excl?'다시 넣기':'빼기'}
-if(fb)document.getElementById('cfCkX').addEventListener('click',function(){excl=!excl;syncForm()});
-window.ieumCheckText=function(){var on=picked();if(!on.length||excl)return '';return '\n[자가진단 '+on.length+'개 해당]\n'+on.map(function(d){return '- '+d.q+' ('+d.f+')'}).join('\n')};
-ins.forEach(function(i){i.addEventListener('change',function(){excl=false;render();syncForm()})});
-var lastPick=[];window.ieumCheckPick=function(ks){lastPick.forEach(function(k){if(ins[k]&&ks.indexOf(k)<0)ins[k].checked=false});ks.forEach(function(k){if(ins[k])ins[k].checked=true});lastPick=ks;excl=false;render();syncForm()}})();</script>
-<script id="cardmerge-js">(function(){
-function open(el){var h=el.getAttribute('data-h');var b=document.querySelector('#cardnews .cn-open[data-h="'+h+'"]');if(b)b.click()}
-function openT(el){var h=el.getAttribute('data-h');var b=document.querySelector('#toons .tn[data-h="'+h+'"]');if(b)b.click()}
-document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.n-toon');if(t){e.preventDefault();e.stopPropagation();openT(t);return}var el=e.target.closest&&e.target.closest('.n-cards');if(!el)return;e.preventDefault();e.stopPropagation();open(el)},true);
-document.addEventListener('keydown',function(e){var t=e.target.closest&&e.target.closest('.n-toon');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();openT(t);return}var el=e.target.closest&&e.target.closest('.n-cards');if(!el||(e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();e.stopPropagation();open(el)},true);
 })();</script>
 <nav class="v2bar" aria-label="빠른 상담"><a class="l" href="tel:05052560505"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><b>전화상담 0505-256-0505</b><small>(평일 09:00 ~ 18:00)</small></a><a class="r" href="#contact"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><b>상담신청</b><small>회사 상황을 남겨 주시면 연락드립니다</small></a></nav>
 <script id="v2-js">(function(){
@@ -1872,7 +1892,7 @@ if(rm){draw(5,7)}else requestAnimationFrame(frame);
 <script id="v2d-js">(function(){
 var hd=document.querySelector('header.hd'),hero=document.getElementById('v2hero'),g=hd&&hd.querySelector('.v2gnb');if(!hd||!g)return;
 function setH(){document.documentElement.style.setProperty('--hdh',hd.offsetHeight+'px')}
-function tr(){var on=innerWidth>=1100&&hero&&!hd.classList.contains('mega')&&scrollY<hero.offsetHeight-hd.offsetHeight-8;hd.classList.toggle('tr',on)}
+function tr(){var z=innerWidth>=1100&&hero&&scrollY<hero.offsetHeight-hd.offsetHeight-8,m=hd.classList.contains('mega');hd.classList.toggle('tr',!!(z&&!m));hd.classList.toggle('trm',!!(z&&m))}
 g.addEventListener('mouseenter',function(){hd.classList.add('mega');tr()});
 hd.addEventListener('mouseleave',function(){hd.classList.remove('mega');tr()});
 g.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('mega');setTimeout(tr,50)})});
