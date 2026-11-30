@@ -995,18 +995,7 @@ button.on .fc{opacity:.9}
 /* 우리가 하는 일 위 띠 · 업무 프로세스: 옅은 사진 */
 #pmap.lt.nb .pm-h:before{background:linear-gradient(180deg,rgba(7,20,44,.93),rgba(7,20,44,.96)),url(v2/areas.jpg) center/cover no-repeat!important}
 #process{background:linear-gradient(rgba(10,28,58,.93),rgba(10,28,58,.95)),url(v2/process.jpg) center/cover no-repeat!important}
-/* 함께하는 사람들: 대건처럼 짙은 사진 카드(사람만 오려 낸 사진 v2/p_*.png), 사진 뒤 금빛 없음(11/30) */
-#about .pc{position:relative;background:linear-gradient(175deg,#1E3149 0%,#132338 55%,#0D1828 100%);border:1px solid rgba(162,123,90,.28);padding:0 0 40px;overflow:hidden;color:#fff;box-shadow:0 18px 40px rgba(8,28,60,.18)}
-#about .pc-ph{width:100%!important;height:300px!important;border-radius:0;box-shadow:none;background:none;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid rgba(162,123,90,.4)}
-#about .pc-ph img{width:auto;height:94%;object-fit:contain;object-position:bottom}
-#about .pc-n{color:#fff;margin-top:28px}
-#about .pc-t{color:#A27B5A}
-#about .pc-rule{background:#A27B5A}
-#about .pc-b{color:rgba(255,255,255,.74);padding:0 28px}
-#about .pc-mark{top:18px!important;right:18px!important}
-#about .pc-ceo{color:#A27B5A;-webkit-text-stroke:0}
-#about img.pc-mark{background:#fff;border-radius:50%;padding:5px;width:50px!important;height:50px;object-fit:contain}
-@media (max-width:900px){#about .pc-ph{height:260px!important}}
+/* 함께하는 사람들: 11/30 사용자 "이건 원래 우리 꺼 화이트로 하자" → 짙은 사진 카드 뺌, 원래 흰 카드·둥근 사진 그대로 */
 /* 11/30 사용자 "기본 배경을 베이지 톤으로 하지말고 화이트로" → 옅은 베이지·회색 바탕을 모두 흰색으로, 칸 사이는 가는 선 */
 #cases,#about,.sec.soft{background:#fff!important;border-top:1px solid #EEF0F3}
 #cases .case{border:1px solid #E7EAEF;border-top:3px solid var(--cc);box-shadow:0 10px 26px rgba(10,28,58,.06)}
@@ -1078,8 +1067,7 @@ body{color:#212326}
 .v2bar .l{background:linear-gradient(90deg,#4A3828 0%,#8E6B4C 100%)!important}
 .v2bar .r{background:#041F2F!important}
 .v2bar{background:#041F2F}
-/* 함께하는 사람들 카드: 대건 변호사 카드처럼 차콜 */
-#about .pc{background:linear-gradient(175deg,#2C2F33 0%,#212326 60%,#1A1C1F 100%)!important;border-color:rgba(162,123,90,.3)!important}
+/* 함께하는 사람들 카드: 11/30 원래 흰 카드로 되돌림(차콜 뺌) */
 /* 맨 아래 */
 .v2ft{background:radial-gradient(120% 140% at 50% 0%,#0A1F44 0%,#050E22 70%)!important;border-top:0!important;color:rgba(255,255,255,.72)}
 .v2ft .wrap{display:block!important;max-width:1360px;padding-top:56px!important;padding-bottom:56px!important}
@@ -1541,7 +1529,7 @@ var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(
 <h2 class="serif pp-h">함께하는 사람들</h2>
 <p class="muted pp-lead">대표와 분야별 전문가가 한 팀으로 일합니다.</p>
 <!-- 사람 카드: 받는 대로 article.pc 를 하나씩 더함(사진 = 정사각 640, 바탕 #F1EFEA). 원본 02_홈페이지/사람들_원본 -->
-<div class="pc-car"><div class="pc-all"><article class="pc pc-has-mark"><span class="pc-mark pc-ceo latin" aria-label="CEO">CEO</span><div class="pc-ph"><img src="v2/p_ceo.png" alt="이음파트너스 대표 강민성" width="640" height="640" loading="lazy"></div><h3 class="pc-n serif">강민성</h3><div class="pc-t"><span>대표</span><span>경영학 박사(Ph.D.)</span></div><div class="pc-rule"></div><p class="pc-b"><span>회사와 가족을 지키는 일, 그 사이를 잇습니다.</span><span>마케팅을 연구한 경영학 박사로서</span><span>회사 전체를 보고 순서와 우선순위를 설계합니다.</span></p></article><article class="pc pc-has-mark"><img class="pc-mark" src="haengjeongsa-mark.svg" alt="행정사 마크" width="60" height="58"><div class="pc-ph"><img src="v2/p_kang-taekyung.png" alt="강태경 행정사" width="640" height="640" loading="lazy"></div><h3 class="pc-n serif">강태경</h3><div class="pc-t"><span>행정사</span><span>경영학 박사(Ph.D.)</span></div><div class="pc-rule"></div><p class="pc-b"><span>기업 보안 컨설팅 전문</span><span>現) (유)아소르 대표</span><span>前) 한미연합사 정보처 25년 복무</span><span>前) 성결대 객원교수</span></p></article></div><button type="button" class="pc-arr pc-prev" aria-label="이전 사람" disabled><svg viewBox="0 0 24 40" aria-hidden="true"><polygon points="19,5 5,20 19,35"/></svg></button><span class="pc-cnt" aria-hidden="true">1 / 2</span><button type="button" class="pc-arr pc-next" aria-label="다음 사람"><svg viewBox="0 0 24 40" aria-hidden="true"><polygon points="5,5 19,20 5,35"/></svg></button></div>
+<div class="pc-car"><div class="pc-all"><article class="pc pc-has-mark"><span class="pc-mark pc-ceo latin" aria-label="CEO">CEO</span><div class="pc-ph"><img src="people-ceo-c.jpg?v=1129g" alt="이음파트너스 대표 강민성" width="640" height="640" loading="lazy"></div><h3 class="pc-n serif">강민성</h3><div class="pc-t"><span>대표</span><span>경영학 박사(Ph.D.)</span></div><div class="pc-rule"></div><p class="pc-b"><span>회사와 가족을 지키는 일, 그 사이를 잇습니다.</span><span>마케팅을 연구한 경영학 박사로서</span><span>회사 전체를 보고 순서와 우선순위를 설계합니다.</span></p></article><article class="pc pc-has-mark"><img class="pc-mark" src="haengjeongsa-mark.svg" alt="행정사 마크" width="60" height="58"><div class="pc-ph"><img src="people-kang-taekyung-c.jpg?v=1129j" alt="강태경 행정사" width="640" height="640" loading="lazy"></div><h3 class="pc-n serif">강태경</h3><div class="pc-t"><span>행정사</span><span>경영학 박사(Ph.D.)</span></div><div class="pc-rule"></div><p class="pc-b"><span>기업 보안 컨설팅 전문</span><span>現) (유)아소르 대표</span><span>前) 한미연합사 정보처 25년 복무</span><span>前) 성결대 객원교수</span></p></article></div><button type="button" class="pc-arr pc-prev" aria-label="이전 사람" disabled><svg viewBox="0 0 24 40" aria-hidden="true"><polygon points="19,5 5,20 19,35"/></svg></button><span class="pc-cnt" aria-hidden="true">1 / 2</span><button type="button" class="pc-arr pc-next" aria-label="다음 사람"><svg viewBox="0 0 24 40" aria-hidden="true"><polygon points="5,5 19,20 5,35"/></svg></button></div>
 </div><script id="people-car-js">(function(){var c=document.querySelector('#about .pc-car');if(!c)return;var g=c.querySelector('.pc-all'),p=c.querySelector('.pc-prev'),n=c.querySelector('.pc-next');function step(){var k=g.children;return k.length>1?k[1].offsetLeft-k[0].offsetLeft:g.clientWidth}var ct=c.querySelector('.pc-cnt');function upd(){var m=g.scrollWidth-g.clientWidth;p.disabled=g.scrollLeft<=4;n.disabled=g.scrollLeft>=m-4;if(ct)ct.textContent=(Math.round(g.scrollLeft/step())+1)+' / '+g.children.length}p.addEventListener('click',function(){g.scrollBy({left:-step(),behavior:'smooth'})});n.addEventListener('click',function(){g.scrollBy({left:step(),behavior:'smooth'})});g.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd()})();</script></section>
 
 <section id="net" class="sec soft net" style="padding:90px 0"><div class="wrap">
