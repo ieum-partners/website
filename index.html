@@ -679,6 +679,15 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 #top.hc.hc-fade .q-board,#top.hc.hc-fade .q-cap{opacity:0}
 #top.hc.hc-reset .q-board *,#top.hc.hc-reset .q-board *:before,#top.hc.hc-reset .q-board *:after,#top.hc.hc-reset .q-cap *{transition:none!important}
 </style>
+<style id="brief-css">/* 11/29 '소식' → '경영 브리핑': 편수·최근 업데이트 표시 + 목록 아래 상담 띠(우리에게 맡기면 좋겠다는 느낌) */
+.ins-meta{margin:10px 0 0;font-size:13px;color:#8A93A0;letter-spacing:.02em}
+.ins-meta b{color:#122235;font-weight:700}
+.ins-cta{margin-top:34px;display:flex;align-items:center;justify-content:space-between;gap:24px;background:#122235;color:#fff;padding:26px 30px}
+.ins-cta-t b{display:block;font-size:18px;line-height:1.5;font-weight:700}
+.ins-cta-t span{display:block;margin-top:6px;font-size:14.5px;line-height:1.6;color:rgba(255,255,255,.75)}
+.ins-cta-b{flex:none;background:#FEE500;color:#191600;font-weight:700;font-size:15px;padding:14px 22px;text-decoration:none;white-space:nowrap}
+@media (max-width:900px){.ins-cta{flex-direction:column;align-items:stretch;padding:22px 20px;gap:16px}.ins-cta-t b{font-size:16px}.ins-cta-t span{font-size:13.5px}.ins-cta-b{text-align:center}}
+</style>
 <style id="cases-css">
 .cf{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start}
 .cf button{font:inherit;font-size:14px;padding:9px 20px;background:#fff;color:#4A5363;border:1px solid #D9D6CE;cursor:pointer;transition:all .2s}
@@ -823,7 +832,7 @@ button.on .fc{opacity:.9}
 .cf-ck ul{margin:8px 0 0;padding:0 0 0 18px;font-size:13.5px;line-height:1.7;color:#41506A}
 .cf-ck.off{opacity:.45}.cf-ck.off ul{text-decoration:line-through}
 </style>
-<style id="brief-css">
+<style id="cardmerge-css">
 /* 11/30 카드뉴스 칸은 숨기고 팝업만 남김 */
 #cardnews{padding:0!important;margin:0!important;min-height:0!important;height:0;overflow:visible;border:0!important;background:none!important}
 #cardnews>.wrap>*:not(#cnPop){display:none!important}
@@ -1287,6 +1296,7 @@ var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(
 
 
 
+
 <div class="cf-ck" id="cfCheck" hidden><div class="cf-ck-h"><span>자가진단에서 고른 <b id="cfCkN">0</b>가지가 함께 전달됩니다</span><button type="button" id="cfCkX">빼기</button></div><ul id="cfCkL"></ul></div>
 <label class="cf-l" for="cfRoute">상담 신청 경로 / 검색어 <b>*</b></label>
 <textarea id="cfRoute" class="cf-in" data-k="route" rows="3" required placeholder="예: 네이버 검색(검색어: ), 구글 검색(검색어: ), 지인 소개, 인스타그램, 유튜브, 티스토리 등"></textarea>
@@ -1416,7 +1426,7 @@ if(fb)document.getElementById('cfCkX').addEventListener('click',function(){excl=
 window.ieumCheckText=function(){var on=picked();if(!on.length||excl)return '';return '\n[자가진단 '+on.length+'개 해당]\n'+on.map(function(d){return '- '+d.q+' ('+d.f+')'}).join('\n')};
 ins.forEach(function(i){i.addEventListener('change',function(){excl=false;render();syncForm()})});
 var lastPick=[];window.ieumCheckPick=function(ks){lastPick.forEach(function(k){if(ins[k]&&ks.indexOf(k)<0)ins[k].checked=false});ks.forEach(function(k){if(ins[k])ins[k].checked=true});lastPick=ks;excl=false;render();syncForm()}})();</script>
-<script id="brief-js">(function(){
+<script id="cardmerge-js">(function(){
 function open(el){var h=el.getAttribute('data-h');var b=document.querySelector('#cardnews .cn-open[data-h="'+h+'"]');if(b)b.click()}
 document.addEventListener('click',function(e){var el=e.target.closest&&e.target.closest('.n-cards');if(!el)return;e.preventDefault();e.stopPropagation();open(el)},true);
 document.addEventListener('keydown',function(e){var el=e.target.closest&&e.target.closest('.n-cards');if(!el||(e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();e.stopPropagation();open(el)},true);
