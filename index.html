@@ -11,7 +11,7 @@
 <meta property="og:description" content="이음파트너스 · 법인 대표님을 위한 기업경영컨설팅. 가지급금 정리, CEO 퇴직금, 중대재해 대비, 가업승계, 정책자금까지 대표님이 내려야 할 중요한 결정을 함께 준비합니다.">
 <meta property="og:url" content="http://ieum-partners.co.kr/">
 <meta property="og:site_name" content="이음파트너스">
-<meta property="og:image" content="https://ieum-partners.co.kr/og-image-v2.png">
+<meta property="og:image" content="https://ieum-partners.co.kr/og-image-v3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="이음파트너스 IEUM PARTNERS 로고">
@@ -944,7 +944,9 @@ button.on .fc{opacity:.9}
 <style id="v2-css">
 /* ===== v2 (대건 느낌 + 이음) ===== */
 :root{--v2n:#232220;--v2n2:#151412;--v2g:#B08A66;--v2g2:#8B6A4E}
-.v2h{position:relative;min-height:clamp(560px,calc(100vh - 175px),820px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden;background:#151412}
+.v2h{position:relative;min-height:calc(100vh - 62px - var(--hdh,88px));min-height:calc(100svh - 62px - var(--hdh,88px));display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden;background:#151412}
+/* 11/30 사용자 "첫 페이지 화면 꽉 차게" → 첫 화면(사진+숫자 띠)이 아래 고정 상담 띠 바로 위까지 화면을 꽉 채움 */
+@media (min-width:1100px){.v2h{min-height:calc(100vh - 62px);min-height:calc(100svh - 62px)}}
 .v2h-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
 .v2h-ov{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(21,20,18,.92) 0%,rgba(35,34,32,.78) 42%,rgba(35,34,32,.35) 100%),linear-gradient(0deg,rgba(21,20,18,.85) 0%,rgba(21,20,18,0) 38%)}
 .v2h-in{position:relative;z-index:2;width:100%;padding-top:140px;padding-bottom:56px}
@@ -1042,7 +1044,7 @@ button.on .fc{opacity:.9}
 .v2bar a:hover b{text-decoration:underline;text-underline-offset:4px}
 body{padding-bottom:62px}
 @media (max-width:900px){
- .v2h{min-height:auto}
+ .v2h{min-height:calc(100vh - 56px - var(--hdh,64px));min-height:calc(100svh - 56px - var(--hdh,64px))}
  .v2h-in{padding-top:64px;padding-bottom:32px}
  .v2h-ov{background:linear-gradient(180deg,rgba(21,20,18,.55) 0%,rgba(21,20,18,.82) 55%,rgba(21,20,18,.95) 100%)}
  .v2h-txt{font-size:15px}
