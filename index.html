@@ -1127,6 +1127,9 @@ body{color:#2A2A2A}
  .hd.mega.trm .burger span{background:#fff!important}
  .hd.mega.trm .srch-btn{color:#fff!important}
  .hd.mega.trm .srch-btn svg{stroke:#fff}
+ /* 11/30 사용자 "여기 닫을때 흰색으로 바뀐다": 첫 화면 위에서 접히는 동안에도 어두운 판 유지 */
+ .hd.tr:after{background:rgba(28,27,25,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:none}
+ .hd.tr .v2gnb li a{color:rgba(255,255,255,.82)}
  /* 첫 화면 위에서는 상단이 투명(글자 흰색), 내리면 흰색 */
  .v2h{margin-top:calc(-1 * var(--hdh,88px))}
  .v2h-in{padding-top:calc(var(--hdh,88px) + 110px)}
@@ -1158,6 +1161,41 @@ body{color:#2A2A2A}
 #about,#net,#process{overflow-x:hidden}@supports (overflow-x:clip){#about,#net,#process{overflow-x:clip}}
 /* 11/30 사용자 "여기도 선이 가려지네" → 네트워크 칸은 오른쪽에 그림이 있어 PC 에서는 선이 왼쪽 글 칸 안에서 끝남 */
 @media (min-width:901px){#net .eyebrow.ow-eb:after{margin-right:0}}
+</style>
+<style id="areas-simple-css">
+/* 11/30 '우리가 하는 일' 단순판: 기업진단 한 줄 + 단계 4줄 목록(카드·펼침·색 띠 없음) */
+#pmap .as{max-width:1160px;margin:0 auto;padding:56px 0 8px}
+#pmap:before{display:none}   /* 단순판: 옛 상자 테두리 선 뺌 */
+#pmap.anim:not(.in) .pm-cta{opacity:1}#pmap .pm-cta{animation:none!important}   /* 단순판: 아래 '어느 단계일까요?'는 바로 보이게 */
+#pmap .as-h span.pl{font-family:'Pretendard','Apple SD Gothic Neo',sans-serif;font-weight:400;font-size:18px}
+#pmap .as-start{display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:0 22px;padding:22px 28px;border:1px solid #E7E4DF;color:#2A2A2A;text-decoration:none;transition:border-color .25s,background .25s}
+#pmap .as-start:hover{border-color:#B08A66}
+#pmap .as-k{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:13px;letter-spacing:.3em;color:#B08A66}
+#pmap .as-start b{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:21px}
+#pmap .as-start .as-q{font-size:15px;color:#63605A}
+#pmap .as-start i,#pmap .as-it i{font-style:normal;color:#B08A66;transition:transform .25s}
+#pmap .as-start:hover i,#pmap .as-it:hover i{transform:translateX(4px)}
+#pmap .as-cols{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 34px;margin-top:52px}
+#pmap .as-cols:before{content:"";position:absolute;left:calc(50% - 50vw);right:calc(50% - 50vw);top:17px;height:1px;background:#B08A66;opacity:.55}
+#pmap .as-h{position:relative;display:flex;align-items:center;gap:12px;padding-bottom:18px;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:20px;color:#2A2A2A;background:transparent}
+#pmap .as-h span{flex:none;display:flex;align-items:center;justify-content:center;width:35px;height:35px;border-radius:50%;border:1px solid #B08A66;background:#fff;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:15px;color:#B08A66}
+#pmap .as-it{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 10px;padding:16px 2px;border-top:1px solid #ECEAE6;color:#2A2A2A;text-decoration:none}
+#pmap .as-it b{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:17px;letter-spacing:.01em}
+#pmap .as-it span{grid-column:1;font-size:13.5px;line-height:1.55;color:#63605A;word-break:keep-all}
+#pmap .as-it i{grid-column:2;grid-row:1/3}
+#pmap .as-it:hover b{color:#B08A66}
+#pmap .as-col .as-it:last-child{border-bottom:1px solid #ECEAE6}
+@media (max-width:900px){
+ #pmap .as{padding:36px 20px 4px}
+ #pmap .as-start{grid-template-columns:auto 1fr auto;padding:18px 18px;gap:4px 14px}
+ #pmap .as-start .as-k{grid-column:1/3}
+ #pmap .as-start b{grid-column:1/2;font-size:19px}
+ #pmap .as-start .as-q{grid-column:1/3;font-size:14px}
+ #pmap .as-start i{grid-column:3;grid-row:1/4}
+ #pmap .as-cols{grid-template-columns:1fr;gap:30px;margin-top:34px}
+ #pmap .as-cols:before{display:none}
+ #pmap .as-h{padding-bottom:12px;font-size:19px}
+}
 </style>
 <style id="net-dark-css">/* 11/30 사용자 "함께하는 사람들·네트워크·경영 브리핑 전부 화이트라 지루" → 가운데 네트워크 칸을 차콜(흰-차콜-흰 리듬) */
 #net{background:radial-gradient(120% 90% at 75% 0%,#2E2C29 0%,#232220 55%,#1B1A18 100%)!important;color:#fff}
@@ -1499,60 +1537,7 @@ if(document.readyState==='complete')mess();else window.addEventListener('load',m
   <p>개인사업자에서 법인으로, 법인에서 다음 세대로.<br>흩어진 세금·노무·법률의 답을, 회사의 순서대로 잇습니다.</p>
   <div class="pm-orn" aria-hidden="true"><i></i></div></div>
 
- <div class="pm-start pa bx" data-n="01" style="--ac:#5E7A8A;--bg2:#2B3E4A;--bg:#1E2D37;--lc:#B3CBD8">
-  <div class="pm-s1">START<br>기업진단</div>
-  <div><span class="pa-n">01<em>기업분석 및 전략계획</em></span><span class="pa-q">우리 회사, 지금 어디에 서 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
-   <ul class="pa-l"><li>기업진단보고서(재무·경영)</li><li>업종 평균 비교 분석</li><li>매출·고객·브랜드 전략</li></ul></div>
-  <a class="pa-go" href="#insights" data-f="analysis">관련 기사<span>→</span></a>
- </div>
-
- <div class="pm-steps">
-  <div class="pm-st"><div class="pm-hd"><span class="pm-no">I</span><div><div class="pm-sn">STEP 1</div><h4>개인사업자</h4></div></div>
-   <div class="pm-card">
-    <div class="pm-flow">
-     <div class="pm-fl pm-x" role="button" tabindex="0" aria-expanded="false"><span class="pm-fl-t">소득세 절세</span><i class="pm-fx" aria-hidden="true">⌄</i><div class="pm-fl-b"><p>개인사업자는 소득이 늘수록 6~45%의 누진세율이 붙고, 지방소득세까지 더하면 최고 49.5%입니다.</p><ul><li>놓치고 있는 경비·공제가 없는지 점검</li><li>가족 인건비·감가상각 등 비용 처리 기준 정리</li><li>소득 규모에 맞는 법인전환 시점 판단</li></ul><a class="pm-fl-go" href="#insights" data-f="nts">관련 기사 →</a></div></div><span class="pm-ar" aria-hidden="true">↓</span>
-     <div class="pm-fl pm-x" role="button" tabindex="0" aria-expanded="false"><span class="pm-fl-t">성실신고확인제도</span><i class="pm-fx" aria-hidden="true">⌄</i><div class="pm-fl-b"><p>업종별 수입금액이 기준 이상이면 세무대리인의 확인을 받아 6월 말까지 신고해야 합니다.</p><ul><li>기준: 도·소매 15억원, 제조·음식 7억5천만원, 서비스업 등 5억원 이상</li><li>확인서를 내지 않으면 가산세와 세무조사 대상 선정 위험</li><li>확인 비용과 세 부담을 보고 법인전환 여부 검토</li></ul><a class="pm-fl-go" href="#insights" data-f="nts">관련 기사 →</a></div></div><span class="pm-ar" aria-hidden="true">↓</span>
-     <div class="pm-fl key pm-x" role="button" tabindex="0" aria-expanded="false"><span class="pm-fl-t">법인전환<small>시기와 방법 설계</small></span><i class="pm-fx" aria-hidden="true">⌄</i><div class="pm-fl-b"><p>언제, 어떤 방식으로 전환하느냐에 따라 세금과 비용이 크게 달라집니다.</p><ul><li>현물출자·사업 양수도 등 전환 방식 비교</li><li>양도소득세 이월과세·취득세 감면 요건 검토</li><li>성실신고 대상이었다면 전환 후 3년간 법인도 성실신고 확인</li></ul><a class="pm-fl-go" href="#insights" data-f="nts">관련 기사 →</a></div></div>
-    </div>
-    <div class="pa bx" data-n="" style="--ac:#6B4A8A;--bg2:#3E2756;--bg:#2E1A40;--lc:#CDB6E8"><span class="pa-n">PLUS<em>상속 대비</em></span><span class="pa-t">상속세 절세</span><span class="pa-q">상속세 낼 재원, 미리 마련돼 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
-     <ul class="pa-l"><li>예상 상속세 점검</li><li>납부 재원 설계</li><li>증여 시기 설계</li></ul>
-     <a class="pa-go" href="#insights" data-f="inherit">관련 기사<span>→</span></a></div>
-   </div></div>
-
-  <div class="pm-st"><div class="pm-hd"><span class="pm-no">II</span><div><div class="pm-sn">STEP 2</div><h4>법인 설계</h4></div></div>
-   <div class="pm-card">
-    <div class="pm-flow"><div class="pm-fl pm-x" role="button" tabindex="0" aria-expanded="false"><span class="pm-fl-t">지분 설계<small>과점주주 · 주식 명의신탁</small></span><i class="pm-fx" aria-hidden="true">⌄</i><div class="pm-fl-b"><p>처음 정한 지분 구조가 세금·승계·경영권을 오래 좌우합니다.</p><ul><li>과점주주(친족 포함 50% 초과)는 회사 체납세금 2차 납세의무·간주취득세 검토</li><li>차명(명의신탁) 주식은 증여세가 부과될 수 있어 미리 정리</li><li>가족 지분 분산과 앞으로의 승계를 함께 설계</li></ul><a class="pm-fl-go" href="#insights" data-f="inherit">관련 기사 →</a></div></div><span class="pm-ar" aria-hidden="true">↓</span><div class="pm-fl key pm-x" role="button" tabindex="0" aria-expanded="false"><span class="pm-fl-t">법인의 소득체계 수립</span><i class="pm-fx" aria-hidden="true">⌄</i><div class="pm-fl-b"><p>대표가 회사에서 돈을 가져가는 방법(급여·상여·배당·퇴직금)마다 세금이 다릅니다.</p><ul><li>급여·배당 비율에 따른 세 부담 비교</li><li>정관·주주총회에 임원 보수·퇴직금 기준 마련</li><li>근거 없는 상여·퇴직금은 비용으로 인정되지 않을 수 있음</li></ul><a class="pm-fl-go" href="#insights" data-f="nts">관련 기사 →</a></div></div></div>
-    <div class="pa bx" data-n="03" style="--ac:#B08A66;--tc:#7E5F45;--bg2:#34312D;--bg:#232220;--lc:#E6C7A6"><span class="pa-n">03<em>CEO 컨설팅</em></span><span class="pa-t">CEO 퇴직금</span><span class="pa-q">대표님 퇴직금 규정, 정관에 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
-     <ul class="pa-l"><li>정관 진단·정비</li><li>급여·상여·배당 설계</li><li>임원 퇴직금 규정</li></ul>
-     <a class="pa-go" href="#insights" data-f="nts">관련 기사<span>→</span></a></div>
-   </div></div>
-
-  <div class="pm-st"><div class="pm-hd"><span class="pm-no">III</span><div><div class="pm-sn">STEP 3</div><h4>정리와 승계</h4></div></div>
-   <div class="pm-card">
-    <div class="pa bx" data-n="02" style="--ac:#5B6E3A;--bg2:#38461F;--bg:#2C3818;--lc:#C3D597"><span class="pa-n">02<em>법인재무</em></span><span class="pa-t">가지급금 정리</span><span class="pa-q">법인에 쌓인 돈, 그대로 두고 계신가요?</span><span class="pa-x" aria-hidden="true">⌄</span>
-     <ul class="pa-l"><li>비상장주식 가치평가</li><li>가지급금·가수금 정리</li><li>자기주식 매입·이익소각</li></ul>
-     <a class="pa-go" href="#insights" data-f="nts">관련 기사<span>→</span></a></div>
-    <div class="pa bx" data-n="04" style="--ac:#6B4A8A;--bg2:#3E2756;--bg:#2E1A40;--lc:#CDB6E8"><span class="pa-n">04<em>상속·증여</em></span><span class="pa-t">가업승계</span><span class="pa-q">자녀에게 넘길 지분, 언제가 좋을까요?</span><span class="pa-x" aria-hidden="true">⌄</span>
-     <ul class="pa-l"><li>가업상속공제</li><li>증여·창업자금 특례</li><li>차명주식 환원</li></ul>
-     <a class="pa-go" href="#insights" data-f="inherit">관련 기사<span>→</span></a></div>
-   </div></div>
- </div>
-
- <div class="pm-more">
-  <div class="pa bx" data-n="05" style="--ac:#9A5B2C;--bg2:#563319;--bg:#452812;--lc:#E9B78C"><span class="pa-n">05<em>정부지원</em></span><span class="pa-t">정책자금</span><span class="pa-q">우리 회사에 맞는 자금이 있을까요?</span><span class="pa-x" aria-hidden="true">⌄</span>
-   <ul class="pa-l"><li>정책자금·R&amp;D 자금</li><li>고용지원금</li><li>연구소·특허·벤처 인증</li></ul>
-   <a class="pa-go" href="#insights" data-f="fund">관련 기사<span>→</span></a></div>
-  <div class="pa bx" data-n="06" style="--ac:#9A3B32;--bg2:#5C2620;--bg:#4A1D19;--lc:#EBA59C"><span class="pa-n">06<em>기업보장분석</em></span><span class="pa-t">중대재해 대비</span><span class="pa-q">산재보험 밖 배상까지 준비되어 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
-   <ul class="pa-l"><li>산재보험을 넘는 손해배상</li><li>중대재해처벌법 대응</li><li>위험성평가 준비</li></ul>
-   <a class="pa-go" href="#insights" data-f="safety">관련 기사<span>→</span></a></div>
-  <div class="pa bx" data-n="" style="--ac:#5B5752;--bg2:#2A3242;--bg:#1C2330;--lc:#B08A66"><span class="pa-n">HR<em>모든 회사 공통</em></span><span class="pa-t">인사노무 설계</span><span class="pa-q">근로계약·규정, 지금 기준에 맞나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
-   <ul class="pa-l"><li>인사노무 제도 설계</li><li>4대보험료 절감 플랜</li><li>근로계약서·취업규칙 점검</li></ul>
-   <a class="pa-go" href="#insights" data-f="labor">관련 기사<span>→</span></a></div>
-  <div class="pa bx" data-n="" style="--ac:#3C7A8C;--bg2:#183640;--bg:#10252C;--lc:#A3D0DC"><span class="pa-n">SECURITY<em>정보보안</em></span><span class="pa-t">기업 보안 컨설팅</span><span class="pa-q">퇴사한 직원이 기술·고객 정보를 가져간다면?</span><span class="pa-x" aria-hidden="true">⌄</span>
-   <ul class="pa-l"><li>영업비밀 관리 체계 정비</li><li>개인정보 보호 의무 점검</li><li>입·퇴사 보안 서약·규정</li></ul>
-   <a class="pa-go" href="#insights" data-f="security">관련 기사<span>→</span></a></div>
- </div>
- <div class="pm-cta"><p>우리 회사는 지금 어느 단계일까요?</p><small>가장 가까운 이야기를 하나 눌러 보세요. 그 단계에서 먼저 볼 것을 알려 드립니다.</small><div class="pm-sys"><a class="pm-sy" href="#check" data-ck="12"><i aria-hidden="true"></i><span>소득이 늘수록 세금이 무겁다</span><b aria-hidden="true">→</b></a><a class="pm-sy" href="#check" data-ck="2,3"><i aria-hidden="true"></i><span>법인에 돈은 쌓이는데, 꺼내 쓰기가 어렵다</span><b aria-hidden="true">→</b></a><a class="pm-sy" href="#check" data-ck="6"><i aria-hidden="true"></i><span>언젠가 회사를 자녀에게 넘겨야 한다</span><b aria-hidden="true">→</b></a><a class="pm-sy" href="#check" data-ck="0,1,9"><i aria-hidden="true"></i><span>직원이 늘면서 노무·안전이 걱정된다</span><b aria-hidden="true">→</b></a></div><a class="pm-btn" href="#check">우리 회사 다음 단계 알아보기<span>→</span></a></div>
+ <div class="as"><a class="as-start as-go" href="#insights" data-f="analysis"><span class="as-k">START</span><b>기업진단</b><span class="as-q">우리 회사, 지금 어디에 서 있나요? 재무·경영을 먼저 봅니다.</span><i aria-hidden="true">→</i></a><div class="as-cols"><div class="as-col"><div class="as-h"><span>I</span>개인사업자</div><a class="as-it as-go" href="#insights" data-f="nts"><b>소득세 절세</b><span>누진세율, 놓친 공제는 없나요?</span><i aria-hidden="true">→</i></a><a class="as-it as-go" href="#insights" data-f="nts"><b>성실신고확인제도</b><span>수입금액이 기준을 넘었나요?</span><i aria-hidden="true">→</i></a><a class="as-it as-go" href="#insights" data-f="nts"><b>법인전환</b><span>언제, 어떤 방식이 유리할까요?</span><i aria-hidden="true">→</i></a></div><div class="as-col"><div class="as-h"><span>II</span>법인 설계</div><a class="as-it as-go" href="#insights" data-f="inherit"><b>지분 설계</b><span>과점주주·차명 주식, 정리돼 있나요?</span><i aria-hidden="true">→</i></a><a class="as-it as-go" href="#insights" data-f="nts"><b>소득체계 수립</b><span>급여·상여·배당, 어떻게 나눌까요?</span><i aria-hidden="true">→</i></a><a class="as-it as-go" href="#insights" data-f="nts"><b>CEO 퇴직금</b><span>대표님 퇴직금 규정, 정관에 있나요?</span><i aria-hidden="true">→</i></a></div><div class="as-col"><div class="as-h"><span>III</span>정리와 승계</div><a class="as-it as-go" href="#insights" data-f="nts"><b>가지급금 정리</b><span>법인에 쌓인 돈, 그대로 두고 계신가요?</span><i aria-hidden="true">→</i></a><a class="as-it as-go" href="#insights" data-f="inherit"><b>가업승계</b><span>자녀에게 넘길 지분, 언제가 좋을까요?</span><i aria-hidden="true">→</i></a><a class="as-it as-go" href="#insights" data-f="inherit"><b>상속세 대비</b><span>상속세 낼 재원, 미리 마련돼 있나요?</span><i aria-hidden="true">→</i></a></div><div class="as-col"><div class="as-h"><span class=pl>+</span>모든 회사</div><a class="as-it as-go" href="#insights" data-f="fund"><b>정책자금</b><span>우리 회사에 맞는 자금이 있을까요?</span><i aria-hidden="true">→</i></a><a class="as-it as-go" href="#insights" data-f="safety"><b>중대재해 대비</b><span>산재보험 밖 배상까지 준비되어 있나요?</span><i aria-hidden="true">→</i></a><a class="as-it as-go" href="#insights" data-f="labor"><b>인사노무</b><span>근로계약·규정, 지금 기준에 맞나요?</span><i aria-hidden="true">→</i></a><a class="as-it as-go" href="#insights" data-f="security"><b>기업 보안</b><span>퇴사한 직원이 기술·고객 정보를 가져간다면?</span><i aria-hidden="true">→</i></a></div></div></div><div class="pm-cta"><p>우리 회사는 지금 어느 단계일까요?</p><small>가장 가까운 이야기를 하나 눌러 보세요. 그 단계에서 먼저 볼 것을 알려 드립니다.</small><div class="pm-sys"><a class="pm-sy" href="#check" data-ck="12"><i aria-hidden="true"></i><span>소득이 늘수록 세금이 무겁다</span><b aria-hidden="true">→</b></a><a class="pm-sy" href="#check" data-ck="2,3"><i aria-hidden="true"></i><span>법인에 돈은 쌓이는데, 꺼내 쓰기가 어렵다</span><b aria-hidden="true">→</b></a><a class="pm-sy" href="#check" data-ck="6"><i aria-hidden="true"></i><span>언젠가 회사를 자녀에게 넘겨야 한다</span><b aria-hidden="true">→</b></a><a class="pm-sy" href="#check" data-ck="0,1,9"><i aria-hidden="true"></i><span>직원이 늘면서 노무·안전이 걱정된다</span><b aria-hidden="true">→</b></a></div><a class="pm-btn" href="#check">우리 회사 다음 단계 알아보기<span>→</span></a></div>
 </div>
 <script id="pmap-js">(function(){var r=document.getElementById('pmap');if(!r)return;
 r.querySelectorAll('.pa-go[data-f]').forEach(function(a){a.addEventListener('click',function(){var b=document.querySelector('.nf button[data-f='+a.getAttribute('data-f')+']');if(b){setTimeout(function(){b.click();b.parentNode.scrollLeft=Math.max(0,b.offsetLeft-b.parentNode.offsetLeft-20)},0)}})});
@@ -1898,5 +1883,5 @@ hd.addEventListener('mouseleave',function(){hd.classList.remove('mega');tr()});
 g.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('mega');setTimeout(tr,50)})});
 addEventListener('scroll',tr,{passive:true});addEventListener('resize',function(){setH();tr()});setH();tr();
 })();</script>
-</body>
+<script id="areas-simple-js">document.querySelectorAll("#pmap .as-go[data-f]").forEach(function(a){a.addEventListener("click",function(){var b=document.querySelector(".nf button[data-f="+a.getAttribute("data-f")+"]");if(b){setTimeout(function(){b.click();b.parentNode.scrollLeft=Math.max(0,b.offsetLeft-b.parentNode.offsetLeft-20)},0)}})});</script></body>
 </html>
