@@ -963,7 +963,7 @@ button.on .fc{opacity:.9}
  #top.hc .hc-c{flex:1;display:flex;flex-direction:column}
  #top.hc .q-board{margin-top:clamp(56px,7vh,80px)}
  #top.hc .q-cap{margin-top:clamp(52px,7vh,78px);align-self:stretch;margin-left:0;margin-right:0}
- #top.hc .hc-team{margin-top:clamp(8px,1.2vh,14px)}  /* 11/30 사용자 "위에 글을 아래로 조금 더 낮춰" → 위 글줄을 아래 글줄 쪽으로 */
+ #top.hc .hc-team{margin-top:12px}  /* 11/30 사용자 "위에 글을 아래로 조금 더 낮춰" → 위 글줄을 아래 글줄 쪽으로 */
  #top.hc .h4-icons{margin-top:auto;padding-top:48px}
  #top.hc .h3-thread{margin:clamp(28px,4vh,44px) auto 0;height:clamp(48px,7vh,80px)}
  #top.hc .h3-thread:after{bottom:-4px}
@@ -985,14 +985,18 @@ button.on .fc{opacity:.9}
  #process .ow-strip{margin-top:clamp(40px,7vh,88px)!important}
 }
 @media (min-width:1100px) and (max-height:860px){#process{padding-top:32px!important;padding-bottom:32px!important}}
+/* 11/30 사용자 "체크한 부분(금색 세로선) 삭제하고 버튼 3개 약간 더 내려, 글자는 이 위치로 고정 — 화면 바뀌어도 동일하게"
+   → 세로선 없앰, 버튼은 칸 아래쪽(아래 여백만 남김), 두 글줄 사이는 어느 화면에서나 12px 고정 */
+#top.hc .h3-thread{display:none!important}
+@media (min-width:1100px){#top.hc{padding-bottom:clamp(28px,5vh,60px)!important}#top.hc .h4-icons{padding-top:40px}}
 /* 중간 높이 화면(861~960, 예: 1440×900): 여백은 살리되 한 화면에 */
 @media (min-width:1100px) and (min-height:861px) and (max-height:960px){
  #top.hc{padding-top:40px!important}
  #top.hc .q-board{margin-top:50px}
  #top.hc .q-cap{margin-top:50px}
- #top.hc .hc-team{margin-top:8px}
+ #top.hc .hc-team{margin-top:12px}
  #top.hc .h4-icons{padding-top:26px}
- #top.hc .h3-thread{margin-top:24px;height:40px}
+ #top.hc{padding-bottom:40px!important}
 }
 /* 노트북처럼 화면 높이가 낮으면(≤860) 간격을 줄여 한 화면에 */
 @media (min-width:1100px) and (max-height:860px){
@@ -1002,10 +1006,10 @@ button.on .fc{opacity:.9}
  #top.hc .q-g{padding-bottom:18px}
  #top.hc .q-ws{row-gap:8px}
  #top.hc .q-w{padding:4px 11px}
- #top.hc .q-cap{margin-top:28px}
- #top.hc .hc-team{margin-top:6px}
+ #top.hc .q-cap{margin-top:24px}
+ #top.hc .hc-team{margin-top:12px}
  #top.hc .h4-icons{padding-top:14px}
- #top.hc .h3-thread{margin-top:14px;height:26px}
+ #top.hc{padding-bottom:26px!important}
 }
 /* 11/30 사용자 "첫 페이지 화면 꽉 차게" → 첫 화면(사진+숫자 띠)이 아래 고정 상담 띠 바로 위까지 화면을 꽉 채움 */
 @media (min-width:1100px){.v2h{min-height:calc(100vh - 62px);min-height:calc(100svh - 62px)}}
@@ -1420,7 +1424,7 @@ body{color:#2A2A2A}
 .ieum-fab svg{display:block;width:100%;height:100%;border-radius:50%}
 .ieum-fab:before{content:"";position:absolute;inset:-7px;border-radius:50%;border:1.5px solid #B08A66;animation:fabp 2.6s ease-out infinite;pointer-events:none}
 @keyframes fabp{0%{transform:scale(.88);opacity:.95}100%{transform:scale(1.32);opacity:0}}
-.ieum-fab .fab-tip{position:absolute;right:calc(100% + 14px);top:50%;transform:translateY(-50%);white-space:nowrap;background:#232220;color:#fff;font-size:13.5px;font-weight:700;letter-spacing:.02em;padding:9px 13px;opacity:0;pointer-events:none;transition:opacity .2s}
+.ieum-fab .fab-tip{position:absolute;right:calc(100% + 14px);top:50%;transform:translateY(-50%);white-space:nowrap;background:#232220;color:#fff;font-size:13.5px;font-weight:700;letter-spacing:.02em;padding:9px 13px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s}
 .ieum-fab:hover{transform:translateY(-3px);box-shadow:0 0 0 2px #B08A66,0 14px 30px rgba(20,19,17,.36)}
 .ieum-fab:hover .fab-tip,.ieum-fab:focus-visible .fab-tip{opacity:1}
 .ieum-fab:focus-visible{outline:2px solid #B08A66;outline-offset:4px}
