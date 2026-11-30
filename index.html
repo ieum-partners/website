@@ -1114,6 +1114,12 @@ if(document.readyState==='complete')mess();else window.addEventListener('load',m
 #pmap .pm-sy:hover b{transform:translateX(4px)}
 #pmap .pm-sy:focus-visible{outline:2px solid #FEE500;outline-offset:2px}
 @media (max-width:640px){#pmap .pm-sys{grid-template-columns:1fr;gap:8px;margin:2px 0 22px}#pmap .pm-sy{padding:13px 14px;font-size:14.5px}}
+
+/* 11/30 사용자 "ㅁ 누르면 ㅁ에 체크 표시" → 우리 회사 이야기 앞을 네모 칸으로, 누르면 체크 */
+#pmap .pm-sy i{width:18px;height:18px;flex:0 0 18px;border:1.5px solid #C7AC78;transform:none;position:relative;background:transparent!important}
+#pmap .pm-sy i:after{content:"";position:absolute;left:5px;top:1.5px;width:5px;height:10px;border:solid #122235;border-width:0 2.2px 2.2px 0;transform:rotate(45deg) scale(0);transition:transform .18s ease}
+#pmap .pm-sy.on i{background:#C7AC78!important}
+#pmap .pm-sy.on i:after{transform:rotate(45deg) scale(1)}
 </style>
 <div id="pmap" class="lt nb">
  <div class="pm-h"><div class="pm-eb">PRACTICE AREAS</div>
@@ -1182,7 +1188,7 @@ r.querySelectorAll('.pa-go[data-f]').forEach(function(a){a.addEventListener('cli
 if('IntersectionObserver' in window&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){r.classList.add('anim');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){r.classList.add('in');io.disconnect()}})},{threshold:.08});io.observe(r)}
 r.querySelectorAll('.pm-fl.pm-x').forEach(function(x){function t(e){if(e.target.closest('a'))return;var o=x.classList.toggle('open');x.setAttribute('aria-expanded',o?'true':'false')}x.addEventListener('click',t);x.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t(e)}})});
 r.querySelectorAll('.pm-fl-go[data-f]').forEach(function(a){a.addEventListener('click',function(){var b=document.querySelector('.nf button[data-f='+a.getAttribute('data-f')+']');if(b){setTimeout(function(){b.click()},0)}})});
-/* 11/30 '우리 회사 이야기' → 문의 대신 자가진단 칸으로: 관련 고민을 미리 체크(selfcheck.py ITEMS 번호) */r.querySelectorAll('.pm-sy').forEach(function(a){a.addEventListener('click',function(e){r.querySelectorAll('.pm-sy').forEach(function(x){x.classList.toggle('on',x===a)});var ks=(a.getAttribute('data-ck')||'').split(',').filter(Boolean).map(Number);if(!window.ieumCheckPick)return;e.preventDefault();window.ieumCheckPick(ks);var c=document.getElementById('check'),t=innerWidth<=900?c.querySelector('.ck-res'):c,h=(document.querySelector('.hd')||{offsetHeight:0}).offsetHeight;window.scrollTo({top:t.getBoundingClientRect().top+(window.scrollY||0)-h-(innerWidth<=900?16:0),behavior:'smooth'})})});
+/* 11/30 '우리 회사 이야기' → 문의 대신 자가진단 칸으로: 관련 고민을 미리 체크(selfcheck.py ITEMS 번호) */r.querySelectorAll('.pm-sy').forEach(function(a){a.addEventListener('click',function(e){if(!window.ieumCheckPick)return;e.preventDefault();if(a.classList.contains('on')){a.classList.remove('on');window.ieumCheckPick([]);return}r.querySelectorAll('.pm-sy').forEach(function(x){x.classList.toggle('on',x===a)});var ks=(a.getAttribute('data-ck')||'').split(',').filter(Boolean).map(Number);window.ieumCheckPick(ks);var c=document.getElementById('check'),t=innerWidth<=900?c.querySelector('.ck-res'):c,h=(document.querySelector('.hd')||{offsetHeight:0}).offsetHeight;window.scrollTo({top:t.getBoundingClientRect().top+(window.scrollY||0)-h-(innerWidth<=900?16:0),behavior:'smooth'})})});
 var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(function(p){if(!p.querySelector('.pa-l'))return;p.addEventListener('click',function(e){if(!mq.matches||e.target.closest('.pa-go'))return;p.classList.toggle('open')})});})();</script>
 </div></section>
 
@@ -1279,6 +1285,7 @@ var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(
 <select id="cfArea" class="cf-in" data-k="area" required><option value="">선택</option><option value="기업분석·전략계획" data-g="기타">기업분석·전략계획</option><option value="가업승계·상속·증여" data-g="가업승계·상속·증여">가업승계·상속·증여</option><option value="CEO 퇴직금·정관·급여" data-g="CEO 컨설팅 (정관·급여·퇴직금)">CEO 퇴직금·정관·급여</option><option value="가지급금·법인재무" data-g="법인재무 (가지급금·잉여금·주식평가)">가지급금·법인재무</option><option value="중대재해·기업보장" data-g="기업보장·중대재해">중대재해·기업보장</option><option value="정책자금·정부지원" data-g="정부지원·정책자금">정책자금·정부지원</option><option value="기업 보안(영업비밀·개인정보)" data-g="기타">기업 보안(영업비밀·개인정보)</option><option value="노무(근로계약·퇴직금)" data-g="기타">노무(근로계약·퇴직금)</option><option value="기타" data-g="기타">기타</option></select>
 <label class="cf-l" for="cfQ">상담 내용 <b>*</b></label>
 <textarea id="cfQ" class="cf-in" data-k="q" rows="6" required placeholder="작성 예시)&#10;2015년 법인 설립, 직원 23명, 대표 지분 70%&#10;정관에 임원 퇴직금 규정이 있는지 모르겠습니다&#10;가지급금이 2억원 정도 쌓여 있어 정리 방법이 궁금합니다"></textarea>
+
 
 
 
