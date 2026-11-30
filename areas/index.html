@@ -64,26 +64,27 @@ footer{border-top:1px solid #eee;margin-top:64px;padding:36px 24px;text-align:ce
 .ap-idx{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 0;padding:0;list-style:none}
 .ap-idx a{display:block;font-size:13.5px;font-weight:700;color:#55524D;text-decoration:none;border:1px solid #E3DFD8;padding:7px 13px;border-radius:18px}
 .ap-idx a:hover{border-color:#B08A66;color:#8E6B4C}
-.ap-bg{margin-top:48px;background:linear-gradient(rgba(255,255,255,.91),rgba(255,255,255,.95)),url(/v2/areas.jpg) center/cover no-repeat}
+/* 11/30 사용자 "여기도 어두운 배경으로 전환" → 홈 어두운 칸처럼 차콜 + 옅은 사진, 큰 둥근 판 */
+.ap-bg{margin:48px 28px 0;border-radius:40px;overflow:hidden;background:linear-gradient(rgba(28,27,25,.90),rgba(28,27,25,.95)),url(/v2/areas.jpg) center/cover no-repeat}
 .ap-grid{max-width:1160px;margin:0 auto;padding:72px 24px 80px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:64px 44px}
 .ap-it{scroll-margin-top:110px}
-.ap-it h2{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:24px;color:#2A2A2A;letter-spacing:-.01em}
+.ap-it h2{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:24px;color:#fff;letter-spacing:-.01em}
 .ap-it .rl{display:block;width:40px;height:1.5px;background:#B08A66;margin:18px 0;transition:width .4s}
 .ap-it:target .rl{width:72px}
-.ap-it:target h2{color:#8E6B4C}
-.ap-it p{margin:0;font-size:15px;line-height:1.75;color:#55524D;word-break:keep-all}
+.ap-it:target h2{color:#D6BC9C}
+.ap-it p{margin:0;font-size:15px;line-height:1.75;color:rgba(255,255,255,.72);word-break:keep-all}
 .ap-it ul{list-style:none;margin:16px 0 0;padding:0}
-.ap-it li{position:relative;padding-left:14px;font-size:14.5px;line-height:1.95;color:#4E4B46;word-break:keep-all}
+.ap-it li{position:relative;padding-left:14px;font-size:14.5px;line-height:1.95;color:rgba(255,255,255,.8);word-break:keep-all}
 .ap-it li:before{content:"";position:absolute;left:2px;top:.85em;width:4px;height:4px;border-radius:50%;background:#B08A66}
-.ap-go{display:inline-flex;margin-top:14px;font-size:13.5px;color:#8E6B4C;text-decoration:none;border-bottom:1px solid rgba(176,138,102,.4);padding-bottom:2px}
-.ap-go:hover{color:#B08A66;border-color:#B08A66}
+.ap-go{display:inline-flex;margin-top:14px;font-size:13.5px;color:#D6BC9C;text-decoration:none;border-bottom:1px solid rgba(214,188,156,.45);padding-bottom:2px}
+.ap-go:hover{color:#fff;border-color:#fff}
 .ap-end{max-width:760px;margin:0 auto;padding:56px 24px 72px;text-align:center}
 .ap-end .back{display:inline-block;margin-top:22px;color:#55524D;font-size:14px}
 .ap-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
 .ap-links a{font-size:14px;font-weight:700;color:#2A2A2A;text-decoration:none;border:1px solid #D9D4CB;padding:10px 16px}
 .ap-links a:hover{border-color:#B08A66;color:#8E6B4C}
 @media (max-width:1100px){.ap-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:52px 36px}}
-@media (max-width:640px){.ap-top{padding:48px 20px 4px}.ap-grid{grid-template-columns:1fr;gap:44px;padding:52px 20px 60px}.ap-it h2{font-size:22px}.ap-bg{margin-top:36px}}
+@media (max-width:640px){.ap-top{padding:48px 20px 4px}.ap-grid{grid-template-columns:1fr;gap:44px;padding:52px 20px 60px}.ap-it h2{font-size:22px}.ap-bg{margin:36px 10px 0;border-radius:22px}}
 </style><style id="rebrand-sub-css">
 /* 11/30 새 로고(한 줄 SVG, 흰 머리 = 먹색) */
 .lk>svg.nlogo,.lk.lk.lk>svg.nlogo{width:auto!important;height:calc(var(--s)*1.984)!important;transform:none!important;flex:none}
