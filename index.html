@@ -1175,9 +1175,9 @@ body{color:#2A2A2A}
  .v2gnb li a:hover{color:#B08A66}
  .hd:after{content:"";position:absolute;left:0;right:0;top:100%;height:0;background:#fff;box-shadow:0 18px 30px rgba(21,20,18,.08);transition:height .35s ease;z-index:1;pointer-events:none}
  .hd.mega{background:#fff!important;backdrop-filter:none}
- .hd.mega:after{height:250px;border-bottom:1px solid #EEEEEE}
+ .hd.mega:after{height:280px;border-bottom:1px solid #EEEEEE}  /* 12/1 사용자 "홈페이지 오류": 이음 소개 다섯 줄이 판 밖으로 → 판·칸 높이 같게(테두리 포함) */
  .hd.mega .v2gnb .g{border-color:#EEEEEE}
- .hd.mega .v2gnb ul{height:250px;opacity:1;padding:22px 14px 30px;border-color:#EEEEEE}
+ .hd.mega .v2gnb ul{height:280px;box-sizing:border-box;opacity:1;padding:22px 14px 30px;border-color:#EEEEEE}
  .hd.mega .v2gnb .g:hover,.hd.mega .v2gnb .g:hover ul{background:#F9F9F9}
  .hd.mega .v2gnb .g:hover .t:after{transform:scaleX(1)}
  /* 11/30 사용자 "여기도 이런식으로 투명하게(대건)": 첫 화면 위에서 펼치면 반투명 어두운 판 + 흰 글씨 */
@@ -1497,7 +1497,7 @@ section#areas,section#process,section#net,section#contact{border-radius:22px;ove
  #process .steps{margin-top:36px!important}
  #process .ow-strip{margin-top:30px!important}
 }
-</style><style id="net-eb-css">section#net .wrap>.h{grid-column:1/-1}section#net .eyebrow.ow-eb,section#net .eyebrow.ow-eb b{color:#B08A66!important}@media (min-width:901px){section#net .eyebrow.ow-eb:after{margin-right:calc((100% - 100vw) / 2)}}</style></head>
+</style><style id="sr-k-round">.sr-k button{border-radius:999px!important;padding:7px 15px!important}</style><style id="net-eb-css">section#net .wrap>.h{grid-column:1/-1}section#net .eyebrow.ow-eb,section#net .eyebrow.ow-eb b{color:#B08A66!important}@media (min-width:901px){section#net .eyebrow.ow-eb:after{margin-right:calc((100% - 100vw) / 2)}}</style></head>
 <body>
 <div class="page">
 <input type="checkbox" id="mnav" class="mnav-t" aria-hidden="true">
@@ -1930,7 +1930,7 @@ var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(
 </div>
 <script>(function(){var h=document.querySelector(".hd");if(!h)return;var on=false;function f(){var v=window.scrollY>60;if(v!==on){on=v;h.classList.toggle("small",v)}}window.addEventListener("scroll",f,{passive:true});f()})();</script>
 <script id="ins-js">(function(){var g=document.querySelector('#insights .ngrid');if(!g)return;function go(d){g.style.scrollSnapType='none';var x=Math.max(0,Math.min(g.scrollWidth-g.clientWidth,g.scrollLeft+d*g.clientWidth));g.scrollTo({left:x,behavior:'smooth'});clearTimeout(g._t);g._t=setTimeout(function(){g.style.scrollSnapType=''},800)}document.querySelector('.ins-pv').addEventListener('click',function(){go(-1)});document.querySelector('.ins-nx').addEventListener('click',function(){go(1)});})();</script>
-<div id="srch" class="srch" role="dialog" aria-modal="true" aria-label="글 검색"><div class="sr-in"><form class="sr-bar" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input type="search" enterkeyhint="search" placeholder="키워드로 글 찾기 (예: 퇴직금, 가지급금)" aria-label="검색어" autocomplete="off"><button type="button" class="sr-x" aria-label="검색 닫기">닫기 ✕</button></form><div class="sr-k"><span>자주 찾는 낱말</span><button type="button">퇴직금</button><button type="button">가지급금</button><button type="button">중대재해</button><button type="button">가업승계</button><button type="button">세무조사</button><button type="button">정책자금</button><button type="button">근로계약서</button><button type="button">상속세</button></div><p class="sr-info" aria-live="polite"></p><div class="sr-list"></div></div></div>
+<div id="srch" class="srch" role="dialog" aria-modal="true" aria-label="글 검색"><div class="sr-in"><form class="sr-bar" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input type="search" enterkeyhint="search" placeholder="키워드로 글 찾기 (예: 퇴직금, 가지급금)" aria-label="검색어" autocomplete="off"><button type="button" class="sr-x" aria-label="검색 닫기">닫기 ✕</button></form><div class="sr-k"><span>자주 찾는 낱말</span><button type="button">퇴직금</button><button type="button">가지급금</button><button type="button">중대재해</button><button type="button">가업승계</button><button type="button">세무조사</button><button type="button">정책자금</button><button type="button">근로계약서</button><button type="button">상속세</button><button type="button">가업상속공제</button><button type="button">증여세</button><button type="button">고용지원금</button><button type="button">위험성평가</button><button type="button">개인정보</button><button type="button">영업비밀</button><button type="button">비상장주식</button><button type="button">취업규칙</button><button type="button">과징금</button><button type="button">벤처</button><button type="button">연차</button><button type="button">법인카드</button><button type="button">산재</button><button type="button">정관</button></div><p class="sr-info" aria-live="polite"></p><div class="sr-list"></div></div></div>
 <script id="srch-js">(function(){
 var btn=document.querySelector('.srch-btn'),ov=document.getElementById('srch');if(!btn||!ov)return;
 var inp=ov.querySelector('input'),list=ov.querySelector('.sr-list'),info=ov.querySelector('.sr-info'),data=null,tm;

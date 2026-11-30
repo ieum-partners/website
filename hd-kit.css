@@ -178,9 +178,9 @@
 .v2gnb li a:hover{color:#B08A66}
 .hd:after{content:"";position:absolute;left:0;right:0;top:100%;height:0;background:#fff;box-shadow:0 18px 30px rgba(21,20,18,.08);transition:height .35s ease;z-index:1;pointer-events:none}
 .hd.mega{background:#fff!important;backdrop-filter:none}
-.hd.mega:after{height:250px;border-bottom:1px solid #EEEEEE}
+.hd.mega:after{height:280px;border-bottom:1px solid #EEEEEE}
 .hd.mega .v2gnb .g{border-color:#EEEEEE}
-.hd.mega .v2gnb ul{height:250px;opacity:1;padding:22px 14px 30px;border-color:#EEEEEE}
+.hd.mega .v2gnb ul{height:280px;box-sizing:border-box;opacity:1;padding:22px 14px 30px;border-color:#EEEEEE}
 .hd.mega .v2gnb .g:hover,.hd.mega .v2gnb .g:hover ul{background:#F9F9F9}
 .hd.mega .v2gnb .g:hover .t:after{transform:scaleX(1)}
 .hd.mega.trm{background:rgba(28,27,25,.62)!important;backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important;border-bottom-color:rgba(255,255,255,.12)!important;box-shadow:none!important}
@@ -211,4 +211,5 @@
 .mnav .brand{color:#B08A66}
 @media (max-width:640px){.hd .brand svg.nlogo{height:23px!important}}
 @media (max-width:360px){.hd .brand svg.nlogo{height:20px!important}}
+.sr-k button{border-radius:999px!important;padding:7px 15px!important}
 .hd.tr,.hd.trm{background:#fff!important}
