@@ -771,6 +771,79 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 /* 아래 넷 */
 #pmap .pm-more{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-top:36px;border-top:1px solid rgba(199,172,120,.3)}
 #pmap .pm-more .pa-l{grid-template-columns:1fr}
+/* 흰 바탕판(#pmap.lt) — 11/30 사용자 "처음부터 네이비 배경이면 무겁지 않나, 화이트 배경으로도" */
+#pmap.lt{background:linear-gradient(180deg,#FFFFFF 0%,#FAF8F3 100%);color:#122235}
+#pmap.lt:before{border-color:rgba(199,172,120,.5)}#pmap.lt:after{border-color:rgba(199,172,120,.2)}
+#pmap.lt .pm-eb{color:#7A6236}
+#pmap.lt .pm-h h2{color:#122235}
+#pmap.lt .pm-h h3{color:#7A6236}
+#pmap.lt .pm-h p{color:#5A6270}
+#pmap.lt .pm-no{background:#fff;box-shadow:0 0 0 5px #fff,0 0 0 6px rgba(199,172,120,.35);color:#7A6236}
+#pmap.lt .pm-sn{color:#8A93A0}
+#pmap.lt .pm-hd h4{color:#122235}
+#pmap.lt .pm-card{border-top-color:rgba(199,172,120,.55)}
+#pmap.lt .pm-fl{color:#122235;border-color:#E6E1D6;background:#fff;box-shadow:0 4px 12px rgba(18,34,53,.05)}
+#pmap.lt .pm-fl small{color:#5A6270}
+#pmap.lt .pm-fl.key{background:linear-gradient(160deg,#1C3354,#122235);color:#F0DDB0;border-color:#C7AC78;box-shadow:0 10px 24px rgba(18,34,53,.18)}
+#pmap.lt .pm-fl.key small{color:#C9CFD8}
+#pmap.lt .pm-ar{color:#A8843F}
+#pmap.lt .pm-more{border-top-color:rgba(199,172,120,.55)}
+#pmap.lt:after{display:none}
+#pmap.lt:before{border-color:rgba(199,172,120,.45)}
+
+/* v6(11/30 "더 고급스럽게"): 흰 상자 + 분야 색은 포인트(위 선·번호·점), 마우스를 올리면(휴대폰은 펼치면) 분야 색이 차오름 */
+#pmap.lt .pa.bx{background:#fff;border:1px solid #ECE6DA;border-top:2px solid var(--ac);box-shadow:0 8px 22px rgba(18,34,53,.06);transition:box-shadow .45s ease,transform .45s ease,border-color .45s ease}
+#pmap.lt .pa.bx:before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,var(--bg2,#1C3354) 0%,var(--bg,#122235) 100%);opacity:0;transition:opacity .45s ease;z-index:0}
+#pmap.lt .pa.bx:after{color:color-mix(in srgb,var(--ac) 13%,transparent);transition:color .45s ease;z-index:0}
+#pmap.lt .pa.bx .pa-n{color:var(--tc,var(--ac))}
+#pmap.lt .pa.bx .pa-t{color:#122235}
+#pmap.lt .pa.bx .pa-q{color:#7A6236}
+#pmap.lt .pa.bx .pa-l{border-top-color:#EEE8DC}
+#pmap.lt .pa.bx .pa-l li{color:#4A5363}
+#pmap.lt .pa.bx .pa-l li:before{background:var(--ac)}
+#pmap.lt .pa.bx .pa-go{color:#122235}
+#pmap.lt .pa.bx .pa-go span{border-color:#C7AC78;color:#A8843F}
+#pmap.lt .pa.bx .pa-x{color:#A8843F}
+#pmap.lt .pa.bx .pa-n,#pmap.lt .pa.bx .pa-t,#pmap.lt .pa.bx .pa-q,#pmap.lt .pa.bx .pa-l li,#pmap.lt .pa.bx .pa-go{transition:color .35s ease}
+#pmap.lt .pm-start .pm-s1{color:#7A6236;border-right-color:rgba(199,172,120,.45)}
+#pmap.lt .pm-start .pa-q{font-weight:700}
+@media (hover:hover){
+ #pmap.lt .pa.bx:hover{border-color:rgba(199,172,120,.35);box-shadow:0 18px 38px rgba(18,34,53,.2);transform:translateY(-3px)}
+ #pmap.lt .pa.bx:hover:before{opacity:1}
+ #pmap.lt .pa.bx:hover:after{color:rgba(255,255,255,.07)}
+ #pmap.lt .pa.bx:hover .pa-n{color:var(--lc)}#pmap.lt .pa.bx:hover .pa-t{color:#fff}#pmap.lt .pa.bx:hover .pa-q{color:#E2CB98}
+ #pmap.lt .pa.bx:hover .pa-l{border-top-color:rgba(255,255,255,.14)}#pmap.lt .pa.bx:hover .pa-l li{color:#CBD3DE}#pmap.lt .pa.bx:hover .pa-l li:before{background:var(--lc)}
+ #pmap.lt .pa.bx:hover .pa-go{color:#F1EDE3}#pmap.lt .pa.bx:hover .pa-x{color:#C7AC78}
+ #pmap.lt .pm-start.bx:hover .pm-s1{color:#D9C08C;border-right-color:rgba(199,172,120,.4)}
+}
+#pmap.lt .pa.bx.open{border-color:rgba(199,172,120,.35);box-shadow:0 14px 30px rgba(18,34,53,.18)}
+#pmap.lt .pa.bx.open:before{opacity:1}
+#pmap.lt .pa.bx.open:after{color:rgba(255,255,255,.07)}
+#pmap.lt .pa.bx.open .pa-n{color:var(--lc)}#pmap.lt .pa.bx.open .pa-t{color:#fff}#pmap.lt .pa.bx.open .pa-q{color:#E2CB98}
+#pmap.lt .pa.bx.open .pa-l{border-top-color:rgba(255,255,255,.14)}#pmap.lt .pa.bx.open .pa-l li{color:#CBD3DE}#pmap.lt .pa.bx.open .pa-l li:before{background:var(--lc)}
+#pmap.lt .pa.bx.open .pa-go{color:#F1EDE3}#pmap.lt .pa.bx.open .pa-x{color:#C7AC78}
+#pmap.lt .pm-start.bx.open .pm-s1{color:#D9C08C}
+/* 움직임: 금선이 그려지고 단계·상자가 차례로 떠오름(한 번만) */
+@keyframes pmUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+#pmap.anim:not(.in) .pm-start,#pmap.anim:not(.in) .pm-st,#pmap.anim:not(.in) .pm-more>.pa,#pmap.anim:not(.in) .pm-cta{opacity:0}
+#pmap.anim .pm-steps:before{transform:scaleX(0);transform-origin:left center;transition:transform 1.8s cubic-bezier(.2,.7,.2,1) .35s}
+#pmap.anim.in .pm-steps:before{transform:none}
+#pmap.anim.in .pm-start{animation:pmUp .9s ease backwards}
+#pmap.anim.in .pm-st{animation:pmUp .9s ease backwards}
+#pmap.anim.in .pm-st:nth-child(1){animation-delay:.35s}#pmap.anim.in .pm-st:nth-child(2){animation-delay:.75s}#pmap.anim.in .pm-st:nth-child(3){animation-delay:1.15s}
+#pmap.anim.in .pm-more>.pa{animation:pmUp .9s ease backwards}
+#pmap.anim.in .pm-more>.pa:nth-child(1){animation-delay:1.45s}#pmap.anim.in .pm-more>.pa:nth-child(2){animation-delay:1.6s}#pmap.anim.in .pm-more>.pa:nth-child(3){animation-delay:1.75s}#pmap.anim.in .pm-more>.pa:nth-child(4){animation-delay:1.9s}
+#pmap.anim.in .pm-cta{animation:pmUp .9s ease 2.1s backwards}
+@media (prefers-reduced-motion:reduce){#pmap.anim .pm-steps:before{transform:none;transition:none}#pmap.anim *{animation:none!important}#pmap.anim:not(.in) *{opacity:1}}
+/* 끝맺음 + 상담 단추 */
+#pmap .pm-cta{position:relative;text-align:center;margin-top:52px}
+#pmap .pm-cta p{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:23px;line-height:1.5;color:#fff;margin:0 0 18px;word-break:keep-all}
+#pmap.lt .pm-cta p{color:#122235}
+#pmap .pm-cta small{display:block;font-size:14px;color:#AEB8C6;margin:-8px 0 20px}
+#pmap.lt .pm-cta small{color:#5A6270}
+#pmap .pm-btn{display:inline-flex;align-items:center;gap:14px;padding:16px 32px;background:#122235;color:#fff;border:1px solid #C7AC78;font-size:15.5px;font-weight:700;letter-spacing:.04em;box-shadow:0 10px 24px rgba(18,34,53,.18);transition:background .3s ease}
+#pmap .pm-btn span{color:#C7AC78;transition:transform .3s ease}
+#pmap .pm-btn:hover{background:#1C3354}#pmap .pm-btn:hover span{transform:translateX(5px)}
 @media (max-width:1000px){#pmap{padding:60px 36px 48px}#pmap .pm-start{grid-template-columns:1fr;gap:12px}#pmap .pm-start .pm-s1{border:0;padding:0}#pmap .pm-start .pa-l{grid-template-columns:1fr 1fr}
  #pmap .pm-more{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){
@@ -783,7 +856,7 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
  #pmap .pa-x{position:absolute;right:0;top:2px;width:22px;height:22px;display:flex;align-items:center;justify-content:center;color:#C7AC78;font-size:13px;transition:transform .2s}
  #pmap .pa.open .pa-x{transform:rotate(180deg)}
  #pmap .pa-go{margin-top:10px;display:none}#pmap .pa.open .pa-go{display:inline-flex}#pmap .pa{cursor:pointer}
- #pmap .pm-steps{grid-template-columns:1fr;gap:14px}
+ #pmap .pm-steps{grid-template-columns:1fr;gap:14px}#pmap.anim .pm-steps:before{transform:scaleY(0);transform-origin:center top}#pmap.anim.in .pm-steps:before{transform:none}#pmap .pm-cta{margin-top:30px}#pmap .pm-cta p{font-size:19px}#pmap .pm-btn{padding:14px 22px;font-size:14.5px}
  #pmap .pm-steps:before{left:25px;right:auto;top:12px;bottom:12px;width:1px;height:auto;background:linear-gradient(180deg,rgba(199,172,120,0),rgba(199,172,120,.6) 6%,rgba(199,172,120,.6) 94%,rgba(199,172,120,0))}
  #pmap .pm-st{display:grid;grid-template-columns:50px 1fr;column-gap:12px}
  #pmap .pm-hd{grid-column:1/3;flex-direction:row;align-items:center;text-align:left;gap:12px;margin-bottom:10px}
@@ -797,14 +870,14 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 }
 @media (min-width:641px){#pmap .pa-x{display:none}}
 </style>
-<div id="pmap">
+<div id="pmap" class="lt">
  <div class="pm-h"><div class="pm-eb">PRACTICE AREAS</div>
   <h2>우리가 하는 일</h2>
   <h3>회사의 단계마다, 필요한 설계가 다릅니다</h3>
   <p>개인사업자에서 법인으로, 법인에서 다음 세대로.<br>흩어진 세금·노무·법률의 답을, 회사의 순서대로 잇습니다.</p>
   <div class="pm-orn" aria-hidden="true"><i></i></div></div>
 
- <div class="pm-start pa bx" data-n="01" style="--bg2:#2B3E4A;--bg:#1E2D37;--lc:#B3CBD8">
+ <div class="pm-start pa bx" data-n="01" style="--ac:#5E7A8A;--bg2:#2B3E4A;--bg:#1E2D37;--lc:#B3CBD8">
   <div class="pm-s1">START<br>기업진단</div>
   <div><span class="pa-n">01<em>기업분석 및 전략계획</em></span><span class="pa-q">우리 회사, 지금 어디에 서 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
    <ul class="pa-l"><li>기업진단보고서(재무·경영)</li><li>업종 평균 비교 분석</li><li>매출·고객·브랜드 전략</li></ul></div>
@@ -819,7 +892,7 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
      <span class="pm-fl">성실신고확인제도</span><span class="pm-ar" aria-hidden="true">↓</span>
      <span class="pm-fl key">법인전환<small>시기와 방법 설계</small></span>
     </div>
-    <div class="pa bx" data-n="" style="--bg2:#3E2756;--bg:#2E1A40;--lc:#CDB6E8"><span class="pa-n">PLUS<em>상속 대비</em></span><span class="pa-t">상속세 절세</span><span class="pa-q">상속세 낼 재원, 미리 마련돼 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
+    <div class="pa bx" data-n="" style="--ac:#6B4A8A;--bg2:#3E2756;--bg:#2E1A40;--lc:#CDB6E8"><span class="pa-n">PLUS<em>상속 대비</em></span><span class="pa-t">상속세 절세</span><span class="pa-q">상속세 낼 재원, 미리 마련돼 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
      <ul class="pa-l"><li>예상 상속세 점검</li><li>납부 재원 설계</li><li>증여 시기 설계</li></ul>
      <a class="pa-go" href="#insights" data-f="inherit">관련 기사<span>→</span></a></div>
    </div></div>
@@ -827,39 +900,41 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
   <div class="pm-st"><div class="pm-hd"><span class="pm-no">II</span><div><div class="pm-sn">STEP 2</div><h4>법인 설계</h4></div></div>
    <div class="pm-card">
     <div class="pm-flow"><span class="pm-fl">지분 설계<small>과점주주 · 주식 명의신탁</small></span><span class="pm-ar" aria-hidden="true">↓</span><span class="pm-fl key">법인의 소득체계 수립</span></div>
-    <div class="pa bx" data-n="03" style="--bg2:#1C3354;--bg:#122235;--lc:#D9C08C"><span class="pa-n">03<em>CEO 컨설팅</em></span><span class="pa-t">CEO 퇴직금</span><span class="pa-q">대표님 퇴직금 규정, 정관에 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
+    <div class="pa bx" data-n="03" style="--ac:#C7AC78;--tc:#7A6236;--bg2:#1C3354;--bg:#122235;--lc:#D9C08C"><span class="pa-n">03<em>CEO 컨설팅</em></span><span class="pa-t">CEO 퇴직금</span><span class="pa-q">대표님 퇴직금 규정, 정관에 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
      <ul class="pa-l"><li>정관 진단·정비</li><li>급여·상여·배당 설계</li><li>임원 퇴직금 규정</li></ul>
      <a class="pa-go" href="#insights" data-f="nts">관련 기사<span>→</span></a></div>
    </div></div>
 
   <div class="pm-st"><div class="pm-hd"><span class="pm-no">III</span><div><div class="pm-sn">STEP 3</div><h4>정리와 승계</h4></div></div>
    <div class="pm-card">
-    <div class="pa bx" data-n="04" style="--bg2:#38461F;--bg:#2C3818;--lc:#C3D597"><span class="pa-n">04<em>법인재무</em></span><span class="pa-t">가지급금 정리</span><span class="pa-q">법인에 쌓인 돈, 그대로 두고 계신가요?</span><span class="pa-x" aria-hidden="true">⌄</span>
+    <div class="pa bx" data-n="04" style="--ac:#5B6E3A;--bg2:#38461F;--bg:#2C3818;--lc:#C3D597"><span class="pa-n">04<em>법인재무</em></span><span class="pa-t">가지급금 정리</span><span class="pa-q">법인에 쌓인 돈, 그대로 두고 계신가요?</span><span class="pa-x" aria-hidden="true">⌄</span>
      <ul class="pa-l"><li>비상장주식 가치평가</li><li>가지급금·가수금 정리</li><li>자기주식 매입·이익소각</li></ul>
      <a class="pa-go" href="#insights" data-f="nts">관련 기사<span>→</span></a></div>
-    <div class="pa bx" data-n="02" style="--bg2:#3E2756;--bg:#2E1A40;--lc:#CDB6E8"><span class="pa-n">02<em>상속·증여</em></span><span class="pa-t">가업승계</span><span class="pa-q">자녀에게 넘길 지분, 언제가 좋을까요?</span><span class="pa-x" aria-hidden="true">⌄</span>
+    <div class="pa bx" data-n="02" style="--ac:#6B4A8A;--bg2:#3E2756;--bg:#2E1A40;--lc:#CDB6E8"><span class="pa-n">02<em>상속·증여</em></span><span class="pa-t">가업승계</span><span class="pa-q">자녀에게 넘길 지분, 언제가 좋을까요?</span><span class="pa-x" aria-hidden="true">⌄</span>
      <ul class="pa-l"><li>가업상속공제</li><li>증여·창업자금 특례</li><li>차명주식 환원</li></ul>
      <a class="pa-go" href="#insights" data-f="inherit">관련 기사<span>→</span></a></div>
    </div></div>
  </div>
 
  <div class="pm-more">
-  <div class="pa bx" data-n="06" style="--bg2:#563319;--bg:#452812;--lc:#E9B78C"><span class="pa-n">06<em>정부지원</em></span><span class="pa-t">정책자금</span><span class="pa-q">우리 회사에 맞는 자금이 있을까요?</span><span class="pa-x" aria-hidden="true">⌄</span>
+  <div class="pa bx" data-n="06" style="--ac:#9A5B2C;--bg2:#563319;--bg:#452812;--lc:#E9B78C"><span class="pa-n">06<em>정부지원</em></span><span class="pa-t">정책자금</span><span class="pa-q">우리 회사에 맞는 자금이 있을까요?</span><span class="pa-x" aria-hidden="true">⌄</span>
    <ul class="pa-l"><li>정책자금·R&amp;D 자금</li><li>고용지원금</li><li>연구소·특허·벤처 인증</li></ul>
    <a class="pa-go" href="#insights" data-f="fund">관련 기사<span>→</span></a></div>
-  <div class="pa bx" data-n="05" style="--bg2:#5C2620;--bg:#4A1D19;--lc:#EBA59C"><span class="pa-n">05<em>기업보장분석</em></span><span class="pa-t">중대재해 대비</span><span class="pa-q">산재보험 밖 배상까지 준비되어 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
+  <div class="pa bx" data-n="05" style="--ac:#9A3B32;--bg2:#5C2620;--bg:#4A1D19;--lc:#EBA59C"><span class="pa-n">05<em>기업보장분석</em></span><span class="pa-t">중대재해 대비</span><span class="pa-q">산재보험 밖 배상까지 준비되어 있나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
    <ul class="pa-l"><li>산재보험을 넘는 손해배상</li><li>중대재해처벌법 대응</li><li>위험성평가 준비</li></ul>
    <a class="pa-go" href="#insights" data-f="safety">관련 기사<span>→</span></a></div>
-  <div class="pa bx" data-n="" style="--bg2:#2A3242;--bg:#1C2330;--lc:#C7AC78"><span class="pa-n">HR<em>모든 회사 공통</em></span><span class="pa-t">인사노무 설계</span><span class="pa-q">근로계약·규정, 지금 기준에 맞나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
+  <div class="pa bx" data-n="" style="--ac:#4A5363;--bg2:#2A3242;--bg:#1C2330;--lc:#C7AC78"><span class="pa-n">HR<em>모든 회사 공통</em></span><span class="pa-t">인사노무 설계</span><span class="pa-q">근로계약·규정, 지금 기준에 맞나요?</span><span class="pa-x" aria-hidden="true">⌄</span>
    <ul class="pa-l"><li>인사노무 제도 설계</li><li>4대보험료 절감 플랜</li><li>근로계약서·취업규칙 점검</li></ul>
    <a class="pa-go" href="#insights" data-f="labor">관련 기사<span>→</span></a></div>
-  <div class="pa bx" data-n="" style="--bg2:#183640;--bg:#10252C;--lc:#A3D0DC"><span class="pa-n">SECURITY<em>정보보안</em></span><span class="pa-t">기업 보안 컨설팅</span><span class="pa-q">퇴사한 직원이 기술·고객 정보를 가져간다면?</span><span class="pa-x" aria-hidden="true">⌄</span>
+  <div class="pa bx" data-n="" style="--ac:#3C7A8C;--bg2:#183640;--bg:#10252C;--lc:#A3D0DC"><span class="pa-n">SECURITY<em>정보보안</em></span><span class="pa-t">기업 보안 컨설팅</span><span class="pa-q">퇴사한 직원이 기술·고객 정보를 가져간다면?</span><span class="pa-x" aria-hidden="true">⌄</span>
    <ul class="pa-l"><li>영업비밀 관리 체계 정비</li><li>개인정보 보호 의무 점검</li><li>입·퇴사 보안 서약·규정</li></ul>
    <a class="pa-go" href="#insights" data-f="security">관련 기사<span>→</span></a></div>
  </div>
+ <div class="pm-cta"><p>우리 회사는 지금 어느 단계일까요?</p><small>흩어진 고민을 한 번에 보고, 무엇부터 할지 순서를 함께 정합니다.</small><a class="pm-btn" href="#contact">단계 진단 상담 신청<span>→</span></a></div>
 </div>
 <script id="pmap-js">(function(){var r=document.getElementById('pmap');if(!r)return;
 r.querySelectorAll('.pa-go[data-f]').forEach(function(a){a.addEventListener('click',function(){var b=document.querySelector('.nf button[data-f='+a.getAttribute('data-f')+']');if(b){setTimeout(function(){b.click();b.parentNode.scrollLeft=Math.max(0,b.offsetLeft-b.parentNode.offsetLeft-20)},0)}})});
+if('IntersectionObserver' in window&&!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)){r.classList.add('anim');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){r.classList.add('in');io.disconnect()}})},{threshold:.08});io.observe(r)}
 var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(function(p){if(!p.querySelector('.pa-l'))return;p.addEventListener('click',function(e){if(!mq.matches||e.target.closest('.pa-go'))return;p.classList.toggle('open')})});})();</script>
 </div></section>
 
