@@ -571,21 +571,6 @@ p,dd,.nd,.chd,.pc-b span{text-wrap:pretty}
 <style id="cform-css">/* 11/30 상담 신청 칸 = 법무법인 근본식 상담 양식(성함·연락처·이메일·분야·내용·경로·희망 일시·개인정보 안내), 구글 폼으로 전송 */#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"head form" "info form";grid-template-rows:auto 1fr;column-gap:72px;row-gap:40px;align-items:start}#contact .c-head{grid-area:head}#contact .c-info{grid-area:info;align-self:start}#contact .cform{grid-area:form}#contact .c-info .btns{margin-top:0;margin-bottom:34px}#contact .cinfo a{color:inherit;text-decoration:none}.cform{display:flex;flex-direction:column}.cf-l{display:block;margin:24px 0 10px;font-size:16px;font-weight:700;color:#fff}.cform>.cf-l:first-child{margin-top:0}.cf-l b,.cf-agree b{color:#E0604F;font-weight:700}.cf-l small{font-size:12.5px;font-weight:400;color:#A8A49E;margin-left:6px}.cf-in{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:#2A2A2A;background:#fff;border:1px solid #E0DEDC;border-radius:0;padding:14px 16px;outline:none;-webkit-appearance:none;appearance:none}.cf-in::placeholder{color:#98948E}.cf-in:focus{border-color:#B08A66;box-shadow:0 0 0 2px rgba(176,138,102,.5)}textarea.cf-in{resize:vertical;line-height:1.65}select.cf-in{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23122235' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:42px}select.cf-in:invalid{color:#98948E}.cf-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cf-pvh{margin-top:30px}.cf-pv{background:#F7F7F5;color:#6B6760;font-size:13.5px;line-height:1.75;padding:16px 18px;max-height:132px;overflow:auto;border:1px solid #E0DEDC;word-break:keep-all}.cf-pv.open{max-height:none}.cf-agree{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:16px}.cf-agree label{display:flex;align-items:center;gap:12px;font-size:15px;color:#fff;cursor:pointer}.cf-agree input{width:22px;height:22px;accent-color:#B08A66;flex-shrink:0;margin:0}.cf-full{background:none;border:0;padding:0;font:inherit;font-size:14px;color:#B08A66;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.cf-go{margin-top:26px;width:100%;text-align:center;font-weight:700;font-size:16px;cursor:pointer;font-family:inherit;padding:18px}.cf-go:disabled{opacity:.7;cursor:default}.cf-msg{margin:14px 0 0;font-size:14.5px;line-height:1.6}.cf-msg.ok{color:#E5CF9F}.cf-msg.err{color:#F1B4AA}@media (max-width:900px){#contact .wrap{display:grid;grid-template-columns:1fr;grid-template-areas:"head" "info" "form";grid-template-rows:auto;row-gap:34px}#contact .c-info .btns{margin-bottom:26px}}@media (max-width:640px){.cf-l{font-size:15.5px;margin:22px 0 9px}.cf-agree label{font-size:14.5px}}</style>
 <style id="faq-m-css">/* 11/30 휴대폰만: 자주 묻는 질문 9개가 한 화면에 들어오게 촘촘히. PC·태블릿 그대로 */@media (max-width:640px){section.sec:has(> .wrap > .faq){padding:52px 0 48px}.faq{margin-top:22px}.faq>details{padding:12px 0}.faq .q{font-size:15px;line-height:1.45;align-items:center}.faq summary:after{font-size:19px}.faq p{margin:8px 0 2px;font-size:14px;line-height:1.65}}</style>
 <style id="people-car-css">/* 11/30 휴대폰만: 함께하는 사람들 카드를 좌우로 넘기기 + 카드 아래 가운데 세모 화살표(◀ 1 / 2 ▶). PC·태블릿 그대로 */.pc-arr,.pc-cnt{display:none}@media (max-width:640px){#about .pc-car{margin-top:30px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:22px}#about .pc-all{width:calc(100% + 40px);flex:0 0 auto;margin:0 -20px;padding:2px 20px 6px;flex-wrap:nowrap;justify-content:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}#about .pc-all::-webkit-scrollbar{display:none}#about .pc-all>.pc{flex:0 0 100%;scroll-snap-align:start}#about .pc-arr{display:flex;align-items:center;justify-content:center;margin-top:16px;width:44px;height:40px;padding:0;border:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}#about .pc-arr svg{width:15px;height:24px;fill:#232220;transition:opacity .2s}#about .pc-arr:disabled{cursor:default}#about .pc-arr:disabled svg{opacity:.2}#about .pc-cnt{display:block;margin-top:16px;min-width:44px;text-align:center;font-size:14px;font-weight:600;letter-spacing:.12em;color:#7E5F45;font-variant-numeric:tabular-nums}}</style>
-<style id="cn-css">
-.cnf{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.cnf button{font:inherit;font-size:14px;padding:9px 20px;background:#fff;color:#5B5752;border:1px solid #D9D6CE;cursor:pointer;transition:all .2s}
-.cnf button:hover{border-color:var(--cc);color:var(--cc)}
-.cnf button.on{background:var(--cc);border-color:var(--cc);color:#fff}
-.cns .cn-grid{margin-top:32px;display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
-.cns .cn-grid::-webkit-scrollbar{display:none}
-.cns .cn{min-width:0;scroll-snap-align:start}.cns .cn-open{border-top:4px solid var(--tc)}.cns .cn-cat{color:var(--tc)}.cns .cn-open{min-width:0}.cns .cn-open img{height:auto;max-width:100%}
-.cn-rail{margin-top:24px;display:flex;justify-content:flex-end;align-items:center;gap:10px}
-.cn-rail button{font:inherit;width:48px;height:48px;border:1px solid #232220;background:#fff;color:#2A2A2A;font-size:18px;cursor:pointer;transition:all .2s}
-.cn-rail button:hover{background:#232220;color:#fff}
-.cn-hint{display:none;margin-top:14px;text-align:center;font-size:13px;color:#8A6A2E}
-#cnPop.on{display:flex}
-@media (max-width:900px){.cns .cn-grid{grid-auto-columns:72%;gap:12px;margin:24px -20px 0;padding:0 20px 6px;scroll-padding:0 20px}.cn-rail{display:none}.cn-hint{display:block}.cnf{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:32px -20px 0;padding:0 20px;scrollbar-width:none}.cnf::-webkit-scrollbar{display:none}.cnf button{flex-shrink:0;padding:8px 16px;font-size:13px}}
-</style>
 <style id="brief-css">/* 11/29 '소식' → '경영 브리핑': 편수·최근 업데이트 표시 + 목록 아래 상담 띠(우리에게 맡기면 좋겠다는 느낌) */
 .ins-meta{margin:10px 0 0;font-size:13px;color:#9A9690;letter-spacing:.02em}
 .ins-meta b{color:#2A2A2A;font-weight:700}
@@ -903,6 +888,30 @@ button.on .fc{opacity:.9}
  #careers .crcard dd{font-size:14px;line-height:1.7;margin-top:3px}
 }
 </style>
+<style id="white-css">
+/* 11/30 바탕은 흰색이 기본(베이지·옅은 회색 없음), 칸 사이는 가는 선 — tools/apply_white.py */
+#cases,.sec.soft{background:#fff!important;border-top:1px solid #F1F1F0}
+#cases .case{box-shadow:inset 0 0 0 1px #ECEBEA,0 10px 26px rgba(35,34,32,.06)}
+#channels .chc{background:#fff;box-shadow:inset 0 0 0 1px #ECEBEA}
+#channels a.chc:hover{background:#232220}
+.mnav-main{background:#fff!important}
+#contact .cf-pv{background:#fff}
+</style>
+<style id="cn-css">
+.cnf{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cnf button{font:inherit;font-size:14px;padding:9px 20px;background:#fff;color:#5B5752;border:1px solid #D9D6CE;cursor:pointer;transition:all .2s}
+.cnf button:hover{border-color:var(--cc);color:var(--cc)}
+.cnf button.on{background:var(--cc);border-color:var(--cc);color:#fff}
+.cns .cn-grid{margin-top:32px;display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+.cns .cn-grid::-webkit-scrollbar{display:none}
+.cns .cn{min-width:0;scroll-snap-align:start}.cns .cn-open{border-top:4px solid var(--tc)}.cns .cn-cat{color:var(--tc)}.cns .cn-open{min-width:0}.cns .cn-open img{height:auto;max-width:100%}
+.cn-rail{margin-top:24px;display:flex;justify-content:flex-end;align-items:center;gap:10px}
+.cn-rail button{font:inherit;width:48px;height:48px;border:1px solid #232220;background:#fff;color:#2A2A2A;font-size:18px;cursor:pointer;transition:all .2s}
+.cn-rail button:hover{background:#232220;color:#fff}
+.cn-hint{display:none;margin-top:14px;text-align:center;font-size:13px;color:#8A6A2E}
+#cnPop.on{display:flex}
+@media (max-width:900px){.cns .cn-grid{grid-auto-columns:72%;gap:12px;margin:24px -20px 0;padding:0 20px 6px;scroll-padding:0 20px}.cn-rail{display:none}.cn-hint{display:block}.cnf{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:32px -20px 0;padding:0 20px;scrollbar-width:none}.cnf::-webkit-scrollbar{display:none}.cnf button{flex-shrink:0;padding:8px 16px;font-size:13px}}
+</style>
 <style id="cardmerge-css">
 /* 11/30 카드뉴스 칸은 숨기고 팝업만 남김 */
 #cardnews{padding:0!important;margin:0!important;min-height:0!important;height:0;overflow:visible;border:0!important;background:none!important}
@@ -926,15 +935,6 @@ button.on .fc{opacity:.9}
  .ncard .n-bts{justify-self:end;flex-direction:column;align-items:stretch;gap:6px;margin-top:10px}
  .ncard .n-bts>span{justify-content:center}
 }
-</style>
-<style id="white-css">
-/* 11/30 바탕은 흰색이 기본(베이지·옅은 회색 없음), 칸 사이는 가는 선 — tools/apply_white.py */
-#cases,.sec.soft{background:#fff!important;border-top:1px solid #F1F1F0}
-#cases .case{box-shadow:inset 0 0 0 1px #ECEBEA,0 10px 26px rgba(35,34,32,.06)}
-#channels .chc{background:#fff;box-shadow:inset 0 0 0 1px #ECEBEA}
-#channels a.chc:hover{background:#232220}
-.mnav-main{background:#fff!important}
-#contact .cf-pv{background:#fff}
 </style>
 <style id="net-anim-css">
 /* 11/30 네트워크 움직임 시안 B: 그림 아래 사안 글줄 */
@@ -1209,11 +1209,11 @@ body{color:#2A2A2A}
 @media (max-width:900px){.v2bar b{white-space:nowrap;font-size:14px;letter-spacing:-.01em}}
 @media (max-width:1099px){.v2ft-lk{gap:6px 18px}.v2ft-lk a{font-size:14px}.v2ft-in p{font-size:13px;line-height:1.9}.v2ft-in span{display:block}.v2ft-in span+span:before{display:none}.v2ft-in p+p{margin-top:6px}}
 </style>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600&text=%E9%80%A3%E7%B5%90%E5%B8%B6%E7%BA%8C%E7%B9%AB&display=swap" rel="stylesheet"><style id="ourway-css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600&text=%E9%80%A3%E7%B5%90%E5%B8%B6%E7%BA%8C%E7%B9%AB%E5%8B%95%E4%BA%94&display=swap" rel="stylesheet"><style id="ourway-css">
 /* 11/30 사용자 "업무 프로세스 쪽에 있어야 할 것 같은데 너무 차지하는 느낌" → 단계 아래 한 줄 띠(관리 강조) */
 #process .ow-strip{margin-top:46px;padding-top:24px;border-top:1px solid rgba(176,138,102,.5)}
 #process .ow-cap{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:13.5px;letter-spacing:.14em;color:#C9A988}
-#process .ow-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin-top:14px}
+#process .ow-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px;margin-top:14px}
 #process .ow-row div{border-left:1px solid rgba(255,255,255,.16);padding-left:16px}
 #process .ow-row b{display:block;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:19px;color:#fff;letter-spacing:.04em}
 #process .ow-row b i{font-style:normal;font-family:'Noto Serif KR','AppleMyungjo','Batang',serif;font-weight:600;font-size:14px;letter-spacing:.1em;color:#C9A988;margin-left:9px}
@@ -1303,6 +1303,9 @@ body{color:#2A2A2A}
 }
 </style><style id="net-one-css">
 #net .nsc{margin-top:30px;padding-top:20px;border-top:1px solid rgba(176,138,102,.35)}
+#net .nfu{font-weight:700;color:#D8BB98}
+#net .ndr{display:flex;align-items:baseline;gap:18px;margin:14px 0 0;padding-left:14px;font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.72);word-break:keep-all}#net .ndr b{flex:none;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:15px;color:#C9A988}
+@media (max-width:600px){#net .ndr{gap:12px;padding-left:12px;font-size:13px}}
 #net .nsc-cap{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:13.5px;letter-spacing:.14em;color:#C9A988}
 #net .nsc ul{list-style:none;margin:10px 0 0;padding:0}
 #net .nsc li{position:relative;display:flex;align-items:baseline;gap:18px;padding:9px 0 9px 14px;border-bottom:1px solid rgba(255,255,255,.08)}
@@ -1322,7 +1325,7 @@ body{color:#2A2A2A}
 }
 /* 11/30 사용자 "화면이 커졌으니까 하단으로 줄 맞춰서 이동" → 사안 글줄은 그림 아래 가운데, 글 아랫줄을 왼쪽 목록 맨 아래 줄 높이에(자바스크립트가 맞춤) */
 @media (min-width:1100px){section#net .nhubw .nh-scn{left:0;right:auto;width:100%;text-align:center;bottom:auto;top:var(--scn-top,auto)}}
-@media (min-width:1100px) and (max-height:860px){section#net{padding-top:24px!important;padding-bottom:24px!important}#net .nsc{margin-top:20px;padding-top:14px}#net .nsc li{padding-top:6px;padding-bottom:6px}#net .nlead2{margin-top:18px!important}}
+@media (min-width:1100px) and (max-height:860px){section#net{padding-top:24px!important;padding-bottom:24px!important}#net .nsc{margin-top:20px;padding-top:14px}#net .nsc li{padding-top:4px;padding-bottom:4px}#net .ndr{margin-top:6px}#net .nlead{margin-top:14px!important}#net .nlead2{margin-top:14px!important}#net .nlead2{margin-top:18px!important}}
 </style><style id="pages-one-css">
 @media (min-width:1100px){
  section#about,section#contact{min-height:calc(100vh - 62px - 72px);min-height:calc(100svh - 62px - 72px);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding-top:48px!important;padding-bottom:48px!important}
@@ -1840,7 +1843,7 @@ var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(
 <p class="lead">회사마다 상황이 다르기에, 진단부터 시작합니다.</p>
 <ol class="steps">
 <li><div class="n latin">01</div><div class="t">첫 상담</div><div class="d">대표님의 고민을 듣고, 어디서부터 시작할지 함께 정합니다.</div></li><li><div class="n latin">02</div><div class="t">현황 진단</div><div class="d">재무제표·주주명부·정관으로 회사의 현재 상태를 확인합니다.</div></li><li><div class="n latin">03</div><div class="t">해법 설계</div><div class="d">세무·재무·보장 대안을 비교하고, 최선의 선택을 제안해 드립니다.<br><span style="opacity:.75">(기업진단보고서, 비상장주식 가치평가 등)</span></div></li><li><div class="n latin">04</div><div class="t">전문가 협업</div><div class="d">설계한 방안을 세무사·노무사·변호사와 함께 끝까지 실행합니다.</div></li><li><div class="n latin">05</div><div class="t">지속 관리</div><div class="d">실행 뒤에도 정기적으로 점검하며 함께합니다.</div></li>
-</ol><div class="ow-strip"><div class="ow-cap">이음이 잇는 네 가지</div><div class="ow-row"><div><b>연결<i>連結</i></b><span>고객과 전문가를 잇다.</span></div><div><b>연대<i>連帶</i></b><span>신뢰를 바탕으로 함께하다.</span></div><div><b>연속<i>連續</i></b><span>일회성이 아닌 지속적인 관계를 구축하다.</span></div><div><b>연계<i>連繫</i></b><span>전문성을 연결하여 가치를 창출하다.</span></div></div></div></div></section>
+</ol><div class="ow-strip"><div class="ow-cap">이음이 잇는 다섯 가지 · 五連</div><div class="ow-row"><div><b>연결<i>連結</i></b><span>고객과 전문성을 잇다.</span></div><div><b>연대<i>連帶</i></b><span>신뢰를 바탕으로 함께하다.</span></div><div><b>연속<i>連續</i></b><span>기업의 오늘과 내일을 잇다.</span></div><div><b>연계<i>連繫</i></b><span>전문성을 연결하여 가치를 창출하다.</span></div><div><b>연동<i>連動</i></b><span>학문과 실무를 잇다.</span></div></div></div></div></section>
 
 <section id="about" class="sec people"><div class="wrap">
 <div class="eyebrow ow-eb"><b>연대</b>PEOPLE</div>
@@ -1852,10 +1855,10 @@ var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(
 
 <section id="net" class="sec soft net" style="padding:90px 0"><div class="wrap">
 <div class="h"><div class="eyebrow ow-eb"><b>연결</b>NETWORK</div><h2 class="serif">전문가 협업 네트워크</h2></div>
-<p class="nlead">세금은 세무사가, 사람은 노무사가, <span class="nw">법은 변호사가</span> 답합니다. <span class="nl2">이음파트너스는 회사 전체를 놓고 무엇부터 할지 순서와 우선순위를 정해, 각 분야의 답을 하나의 설계로 잇습니다.</span></p>
-<div class="nhubw"><svg viewBox="0 0 440 440" role="img" aria-label="이음파트너스가 가운데에서 세무사(세금·신고)·회계사(재무·가치평가)·노무사(사람·근로)·변호사(법률·계약)·행정사(인허가)·변리사(특허·인증)와 함께 회사 전체를 설계합니다" xmlns="http://www.w3.org/2000/svg"><circle cx="220" cy="220" r="160" fill="none" stroke="#B08A66" stroke-width="1" stroke-dasharray="2 6" opacity=".8"/><line x1="220.0" y1="146.0" x2="220.0" y2="107.0" stroke="#B08A66" stroke-width="1.2"/><circle cx="220.0" cy="60.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="220.0" y="58.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">세무사</text><text x="220.0" y="77.0" text-anchor="middle" font-size="13" fill="#8B6A4E">세금·신고</text><line x1="284.1" y1="183.0" x2="317.9" y2="163.5" stroke="#B08A66" stroke-width="1.2"/><circle cx="358.6" cy="140.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="358.6" y="138.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">회계사</text><text x="358.6" y="157.0" text-anchor="middle" font-size="13" fill="#8B6A4E">재무·가치평가</text><line x1="284.1" y1="257.0" x2="317.9" y2="276.5" stroke="#B08A66" stroke-width="1.2"/><circle cx="358.6" cy="300.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="358.6" y="298.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">노무사</text><text x="358.6" y="317.0" text-anchor="middle" font-size="13" fill="#8B6A4E">사람·근로</text><line x1="220.0" y1="294.0" x2="220.0" y2="333.0" stroke="#B08A66" stroke-width="1.2"/><circle cx="220.0" cy="380.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="220.0" y="378.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">변호사</text><text x="220.0" y="397.0" text-anchor="middle" font-size="13" fill="#8B6A4E">법률·계약</text><line x1="155.9" y1="257.0" x2="122.1" y2="276.5" stroke="#B08A66" stroke-width="1.2"/><circle cx="81.4" cy="300.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="81.4" y="298.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">행정사</text><text x="81.4" y="317.0" text-anchor="middle" font-size="13" fill="#8B6A4E">인허가</text><line x1="155.9" y1="183.0" x2="122.1" y2="163.5" stroke="#B08A66" stroke-width="1.2"/><circle cx="81.4" cy="140.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="81.4" y="138.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">변리사</text><text x="81.4" y="157.0" text-anchor="middle" font-size="13" fill="#8B6A4E">특허·인증</text><circle cx="220" cy="220" r="74" fill="#232220"/><circle cx="220" cy="189" r="10" fill="none" stroke="#B08A66" stroke-width="1.6"/><rect x="216.4" y="185.4" width="7.2" height="7.2" fill="#B08A66"/><text x="220" y="227" text-anchor="middle" class="nh-t" font-size="18" fill="#fff">이음파트너스</text><text x="220" y="249" text-anchor="middle" font-size="12" fill="#B08A66" letter-spacing="1">총괄 설계</text></svg></div>
-<p class="nlead2">특히 가업승계는 세금만의 문제가 아닙니다.<br>후계자, 조직, 지배구조, 시기까지 경영의 눈으로 <span class="nw">함께 봅니다.</span></p>
-<p class="note">세액 계산과 신고, 등기, 인허가 서류, 법률 판단은 협력 전문가가 맡습니다.</p><div class="nsc"><p class="nsc-cap">이런 일에는 이렇게 모입니다</p><ul><li data-n="가업승계"><b>가업승계</b><span>세무사 · 회계사 · 변호사</span></li><li data-n="퇴사자 기술 유출"><b>퇴사자 기술 유출</b><span>변호사 · 변리사</span></li><li data-n="근로·임금 분쟁"><b>근로·임금 분쟁</b><span>노무사 · 변호사</span></li><li data-n="정책자금"><b>정책자금</b><span>행정사 · 회계사</span></li><li data-n="가지급금 정리"><b>가지급금 정리</b><span>세무사 · 회계사</span></li></ul></div>
+<p class="nlead">세금은 세무사가, 사람은 노무사가, <span class="nw">법은 변호사가,</span> <span class="nw">경영은 경영학 박사가</span> 답합니다. <span class="nl2">이음파트너스는 <b class="nfu">학문적 연구와 현장 실무를 융합해</b>, 회사 전체를 놓고 무엇부터 할지 순서와 우선순위를 정하고 각 분야의 답을 하나의 설계로 잇습니다.</span></p>
+<div class="nhubw"><svg viewBox="0 0 440 440" role="img" aria-label="이음파트너스가 가운데에서 세무사(세금·신고)·회계사(재무·가치평가)·노무사(사람·근로)·변호사(법률·계약)·행정사(인허가)·변리사(특허·인증)·경영학 박사(인사조직·재무관리·마케팅·생산운영관리·경영정보)와 함께 회사 전체를 설계합니다" xmlns="http://www.w3.org/2000/svg"><circle cx="220" cy="220" r="160" fill="none" stroke="#B08A66" stroke-width="1" stroke-dasharray="2 6" opacity=".8"/><line x1="220.0" y1="146.0" x2="220.0" y2="107.0" stroke="#B08A66" stroke-width="1.2"/><circle cx="220.0" cy="60.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="220.0" y="58.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">세무사</text><text x="220.0" y="77.0" text-anchor="middle" font-size="13" fill="#8B6A4E">세금·신고</text><line x1="284.1" y1="183.0" x2="317.9" y2="163.5" stroke="#B08A66" stroke-width="1.2"/><circle cx="358.6" cy="140.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="358.6" y="138.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">회계사</text><text x="358.6" y="157.0" text-anchor="middle" font-size="13" fill="#8B6A4E">재무·가치평가</text><line x1="284.1" y1="257.0" x2="317.9" y2="276.5" stroke="#B08A66" stroke-width="1.2"/><circle cx="358.6" cy="300.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="358.6" y="298.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">노무사</text><text x="358.6" y="317.0" text-anchor="middle" font-size="13" fill="#8B6A4E">사람·근로</text><line x1="220.0" y1="294.0" x2="220.0" y2="333.0" stroke="#B08A66" stroke-width="1.2"/><circle cx="220.0" cy="380.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="220.0" y="378.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">변호사</text><text x="220.0" y="397.0" text-anchor="middle" font-size="13" fill="#8B6A4E">법률·계약</text><line x1="155.9" y1="257.0" x2="122.1" y2="276.5" stroke="#B08A66" stroke-width="1.2"/><circle cx="81.4" cy="300.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="81.4" y="298.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">행정사</text><text x="81.4" y="317.0" text-anchor="middle" font-size="13" fill="#8B6A4E">인허가</text><line x1="155.9" y1="183.0" x2="122.1" y2="163.5" stroke="#B08A66" stroke-width="1.2"/><circle cx="81.4" cy="140.0" r="47" fill="#fff" stroke="#E6E1D6" stroke-width="1.2"/><text x="81.4" y="138.0" text-anchor="middle" font-size="15" font-weight="500" fill="#232220">변리사</text><text x="81.4" y="157.0" text-anchor="middle" font-size="13" fill="#8B6A4E">특허·인증</text><circle cx="220" cy="220" r="74" fill="#232220"/><circle cx="220" cy="189" r="10" fill="none" stroke="#B08A66" stroke-width="1.6"/><rect x="216.4" y="185.4" width="7.2" height="7.2" fill="#B08A66"/><text x="220" y="227" text-anchor="middle" class="nh-t" font-size="18" fill="#fff">이음파트너스</text><text x="220" y="249" text-anchor="middle" font-size="12" fill="#B08A66" letter-spacing="1">총괄 설계</text></svg></div>
+<p class="nlead2">특히 가업승계는 세금만의 문제가 아닙니다.<br>후계자, 조직, 지배구조, 시기까지 <span class="nw">경영학 박사와 함께</span> <span class="nw">경영의 눈으로 봅니다.</span></p>
+<p class="note">세액 계산과 신고, 등기, 인허가 서류, 법률 판단은 협력 전문가가 맡습니다.</p><div class="nsc"><p class="nsc-cap">이런 일에는 이렇게 모입니다</p><ul><li data-n="가업승계"><b>가업승계</b><span>세무사 · 회계사 · 변호사 · 경영학 박사</span></li><li data-n="퇴사자 기술 유출"><b>퇴사자 기술 유출</b><span>변호사 · 변리사</span></li><li data-n="근로·임금 분쟁"><b>근로·임금 분쟁</b><span>노무사 · 변호사</span></li><li data-n="정책자금"><b>정책자금</b><span>행정사 · 회계사 · 경영학 박사</span></li><li data-n="가지급금 정리"><b>가지급금 정리</b><span>세무사 · 회계사</span></li></ul><p class="ndr"><b>경영학 박사</b><span>인사조직 · 재무관리 · 마케팅 · 생산운영관리 · 경영정보</span></p></div>
 </div></section>
 
 <section id="insights" class="sec ins"><div class="wrap">
@@ -1966,27 +1969,7 @@ for(var k=1;k<a.length;k++){if(a[k].dataset.g===a[k-1].dataset.g){for(var m=k+1;
 a.forEach(function(el){grid.appendChild(el)});grid.scrollLeft=0}
 mix(document.querySelector('#cases .case-grid'),'.case');mix(document.querySelector('#cardnews .cn-grid'),'.cn');var ig=document.querySelector('#insights .ngrid');if(ig){var on=document.querySelector('#insights .nf button.on');if(on)on.click()}})();</script><script id="brief-meta-js">(function(){var m=document.getElementById('insMeta');if(!m)return;var c=document.querySelectorAll('#insights .ncard'),d='';
 [].forEach.call(c,function(x){var t=x.querySelector('.ndt');if(t&&t.textContent>d)d=t.textContent});
-m.innerHTML='글 <b>'+c.length+'편</b> · 최근 업데이트 <b>'+d+'</b>'})();</script><script>(function(){var sec=document.getElementById('cardnews');if(!sec)return;
-var items=[].slice.call(sec.querySelectorAll('.cn')),grid=sec.querySelector('.cn-grid'),f='all';
-var pop=document.getElementById('cnPop'),tr=pop.querySelector('.cn-track'),pt=pop.querySelector('.cn-pt'),ln=pop.querySelector('.cn-link');
-function draw(){items.forEach(function(it){it.style.display=(f==='all'||it.dataset.g===f)?'':'none'});grid.scrollLeft=0}
-sec.querySelectorAll('.cnf button').forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;
-sec.querySelectorAll('.cnf button').forEach(function(x){x.classList.toggle('on',x===b)});draw()})});
-function go(d){grid.style.scrollSnapType='none';var x=Math.max(0,Math.min(grid.scrollWidth-grid.clientWidth,grid.scrollLeft+d*grid.clientWidth));grid.scrollTo({left:x,behavior:'smooth'});clearTimeout(grid._t);grid._t=setTimeout(function(){grid.style.scrollSnapType=''},800)}
-sec.querySelector('.cn-pv').addEventListener('click',function(){go(-1)});
-sec.querySelector('.cn-nx').addEventListener('click',function(){go(1)});
-function close(){pop.classList.remove('on');tr.innerHTML='';document.body.style.overflow=''}
-items.forEach(function(it){var b=it.querySelector('.cn-open');b.addEventListener('click',function(){var d=b.dataset,src=[];
-if(d.imgs){src=d.imgs.split(',')}else{for(var i=1;i<=+d.n;i++){src.push('cardnews/'+d.s+'/'+d.s+'-'+(i<10?'0':'')+i+'.webp')}}
-tr.innerHTML=src.map(function(s,i){return '<img src="'+s+'" alt="'+d.t+' 카드 '+(i+1)+'">'}).join('');tr.scrollLeft=0;
-pt.textContent=d.t;ln.href=d.h;pop.classList.add('on');document.body.style.overflow='hidden'})});
-pop.querySelector('.cn-x').addEventListener('click',close);
-pop.querySelector('.cn-prev').addEventListener('click',function(){tr.scrollBy({left:-tr.clientWidth,behavior:'smooth'})});
-pop.querySelector('.cn-next').addEventListener('click',function(){tr.scrollBy({left:tr.clientWidth,behavior:'smooth'})});
-document.addEventListener('keydown',function(e){if(!pop.classList.contains('on'))return;if(e.key==='Escape')close();
-if(e.key==='ArrowRight')tr.scrollBy({left:tr.clientWidth,behavior:'smooth'});if(e.key==='ArrowLeft')tr.scrollBy({left:-tr.clientWidth,behavior:'smooth'})});
-draw()})();</script>
-<script id="count-js">(function(){var C=[['#cases','.case','.cf button','.case-sub','사례','건','.case-f'],['#insights','.ncard','.nf button',null,null,null,null],['#cardnews','.cn','.cnf button','.ch-lead','카드뉴스','세트','.cn-d,.cn-m,small,span'],['#toons','.tn-it',null,'.lead','만화','화',null]];var R=/20\d\d\.\d\d\.\d\d/g;C.forEach(function(c){var s=document.querySelector(c[0]);if(!s)return;var it=s.querySelectorAll(c[1]),n=it.length;if(c[3]&&!s.querySelector('.cnt-meta')){var a=s.querySelector(c[3]);if(a){var d='';it.forEach(function(x){(x.textContent.match(R)||[]).forEach(function(t){if(t>d)d=t})});var m=document.createElement('p');m.className='ins-meta cnt-meta';if(c[0]==='#toons'){var k=0;s.querySelectorAll('.tn').forEach(function(b){k+=+(b.getAttribute('data-n')||0)});m.innerHTML=c[4]+' <b>'+n+c[5]+'</b>'}else m.innerHTML=c[4]+' <b>'+n+c[5]+'</b>'+(d?' · 최근 업데이트 <b>'+d+'</b>':'');a.parentNode.insertBefore(m,a.nextSibling)}}if(c[2])s.querySelectorAll(c[2]).forEach(function(b){if(b.querySelector('.fc'))return;var f=b.getAttribute('data-f'),k=0;if(f==='all')k=n;else it.forEach(function(x){if(x.getAttribute('data-g')===f)k++});var i=document.createElement('i');i.className='fc';i.textContent=k;b.appendChild(i)})})})();</script>
+m.innerHTML='글 <b>'+c.length+'편</b> · 최근 업데이트 <b>'+d+'</b>'})();</script><script id="count-js">(function(){var C=[['#cases','.case','.cf button','.case-sub','사례','건','.case-f'],['#insights','.ncard','.nf button',null,null,null,null],['#cardnews','.cn','.cnf button','.ch-lead','카드뉴스','세트','.cn-d,.cn-m,small,span'],['#toons','.tn-it',null,'.lead','만화','화',null]];var R=/20\d\d\.\d\d\.\d\d/g;C.forEach(function(c){var s=document.querySelector(c[0]);if(!s)return;var it=s.querySelectorAll(c[1]),n=it.length;if(c[3]&&!s.querySelector('.cnt-meta')){var a=s.querySelector(c[3]);if(a){var d='';it.forEach(function(x){(x.textContent.match(R)||[]).forEach(function(t){if(t>d)d=t})});var m=document.createElement('p');m.className='ins-meta cnt-meta';if(c[0]==='#toons'){var k=0;s.querySelectorAll('.tn').forEach(function(b){k+=+(b.getAttribute('data-n')||0)});m.innerHTML=c[4]+' <b>'+n+c[5]+'</b>'}else m.innerHTML=c[4]+' <b>'+n+c[5]+'</b>'+(d?' · 최근 업데이트 <b>'+d+'</b>':'');a.parentNode.insertBefore(m,a.nextSibling)}}if(c[2])s.querySelectorAll(c[2]).forEach(function(b){if(b.querySelector('.fc'))return;var f=b.getAttribute('data-f'),k=0;if(f==='all')k=n;else it.forEach(function(x){if(x.getAttribute('data-g')===f)k++});var i=document.createElement('i');i.className='fc';i.textContent=k;b.appendChild(i)})})})();</script>
 <script id="check-js">(function(){var s=document.getElementById('check');if(!s)return;var D=JSON.parse(document.getElementById('ck-data').textContent),box=s.querySelector('.ck-res'),ins=[].slice.call(s.querySelectorAll('.ck-list input'));
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function render(){var on=ins.filter(function(i){return i.checked}).map(function(i){return D[+i.value]});
@@ -2007,6 +1990,26 @@ if(fb)document.getElementById('cfCkX').addEventListener('click',function(){excl=
 window.ieumCheckText=function(){var on=picked();if(!on.length||excl)return '';return '\n[자가진단 '+on.length+'개 해당]\n'+on.map(function(d){return '- '+d.q+' ('+d.f+')'}).join('\n')};
 ins.forEach(function(i){i.addEventListener('change',function(){excl=false;render();syncForm()})});
 var lastPick=[];window.ieumCheckPick=function(ks){lastPick.forEach(function(k){if(ins[k]&&ks.indexOf(k)<0)ins[k].checked=false});ks.forEach(function(k){if(ins[k])ins[k].checked=true});lastPick=ks;excl=false;render();syncForm()}})();</script>
+<script>(function(){var sec=document.getElementById('cardnews');if(!sec)return;
+var items=[].slice.call(sec.querySelectorAll('.cn')),grid=sec.querySelector('.cn-grid'),f='all';
+var pop=document.getElementById('cnPop'),tr=pop.querySelector('.cn-track'),pt=pop.querySelector('.cn-pt'),ln=pop.querySelector('.cn-link');
+function draw(){items.forEach(function(it){it.style.display=(f==='all'||it.dataset.g===f)?'':'none'});grid.scrollLeft=0}
+sec.querySelectorAll('.cnf button').forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;
+sec.querySelectorAll('.cnf button').forEach(function(x){x.classList.toggle('on',x===b)});draw()})});
+function go(d){grid.style.scrollSnapType='none';var x=Math.max(0,Math.min(grid.scrollWidth-grid.clientWidth,grid.scrollLeft+d*grid.clientWidth));grid.scrollTo({left:x,behavior:'smooth'});clearTimeout(grid._t);grid._t=setTimeout(function(){grid.style.scrollSnapType=''},800)}
+sec.querySelector('.cn-pv').addEventListener('click',function(){go(-1)});
+sec.querySelector('.cn-nx').addEventListener('click',function(){go(1)});
+function close(){pop.classList.remove('on');tr.innerHTML='';document.body.style.overflow=''}
+items.forEach(function(it){var b=it.querySelector('.cn-open');b.addEventListener('click',function(){var d=b.dataset,src=[];
+if(d.imgs){src=d.imgs.split(',')}else{for(var i=1;i<=+d.n;i++){src.push('cardnews/'+d.s+'/'+d.s+'-'+(i<10?'0':'')+i+'.webp')}}
+tr.innerHTML=src.map(function(s,i){return '<img src="'+s+'" alt="'+d.t+' 카드 '+(i+1)+'">'}).join('');tr.scrollLeft=0;
+pt.textContent=d.t;ln.href=d.h;pop.classList.add('on');document.body.style.overflow='hidden'})});
+pop.querySelector('.cn-x').addEventListener('click',close);
+pop.querySelector('.cn-prev').addEventListener('click',function(){tr.scrollBy({left:-tr.clientWidth,behavior:'smooth'})});
+pop.querySelector('.cn-next').addEventListener('click',function(){tr.scrollBy({left:tr.clientWidth,behavior:'smooth'})});
+document.addEventListener('keydown',function(e){if(!pop.classList.contains('on'))return;if(e.key==='Escape')close();
+if(e.key==='ArrowRight')tr.scrollBy({left:tr.clientWidth,behavior:'smooth'});if(e.key==='ArrowLeft')tr.scrollBy({left:-tr.clientWidth,behavior:'smooth'})});
+draw()})();</script>
 <script id="cardmerge-js">(function(){
 function open(el){var h=el.getAttribute('data-h');var b=document.querySelector('#cardnews .cn-open[data-h="'+h+'"]');if(b)b.click()}
 function openT(el){var h=el.getAttribute('data-h');var b=document.querySelector('#toons .tn[data-h="'+h+'"]');if(b)b.click()}
@@ -2017,9 +2020,9 @@ document.addEventListener('keydown',function(e){var t=e.target.closest&&e.target
 var w=document.querySelector('.net .nhubw'),svg=w&&w.querySelector('svg');if(!svg)return;
 var RM=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var NS='http://www.w3.org/2000/svg',GOLD='#B08A66',NAVY='#232220',HAIR='#E6E1D6',C=220,R=160,NR=47,CR=74;
-var NODES=[['세무사','세금·신고'],['회계사','재무·가치평가'],['노무사','사람·근로'],['변호사','법률·계약'],['행정사','인허가'],['변리사','특허·인증']];
-var BASE=[-90,-30,30,90,150,210].map(function(d){return d*Math.PI/180});
-var SCN=[{n:'가업승계',ids:[0,1,3]},{n:'퇴사자 기술 유출',ids:[3,5]},{n:'근로·임금 분쟁',ids:[2,3]},{n:'정책자금',ids:[4,1]},{n:'가지급금 정리',ids:[0,1]}];
+var NODES=[['세무사','세금·신고'],['회계사','재무·가치평가'],['노무사','사람·근로'],['변호사','법률·계약'],['행정사','인허가'],['변리사','특허·인증'],['경영학 박사','경영 5대 분야']];   /* 11/30 사용자 "경영학 박사도 추가, 박사님들도 같이 참여" */
+var BASE=NODES.map(function(_,i){return (-90+i*360/NODES.length)*Math.PI/180});   /* 일곱 명 고르게 */
+var SCN=[{n:'가업승계',ids:[0,1,3,6]},{n:'퇴사자 기술 유출',ids:[3,5]},{n:'근로·임금 분쟁',ids:[2,3]},{n:'정책자금',ids:[4,1,6]},{n:'가지급금 정리',ids:[0,1]}];
 function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
 while(svg.firstChild)svg.removeChild(svg.firstChild);
 var ring=el('circle',{cx:C,cy:C,r:R,fill:'none',stroke:GOLD,'stroke-width':1,'stroke-dasharray':'2 6',opacity:.8},svg);
@@ -2049,7 +2052,7 @@ function draw(t){
   cap.style.opacity=(0.25+0.75*e).toFixed(2);
   var pr=cl(u/1.1);pulse.setAttribute('r',(CR+34*pr).toFixed(1));pulse.setAttribute('opacity',(u<1.1?0.7*(1-pr):0).toFixed(2));
   halo.setAttribute('transform','rotate('+(t*12).toFixed(2)+' '+C+' '+C+')');
-  for(var i=0;i<6;i++){
+  for(var i=0;i<NODES.length;i++){
     var o=s.ids.indexOf(i),sel=o>=0,a=BASE[i]+0.075*Math.sin(t*0.45+i*1.7),rad=R+7*Math.sin(t*0.62+i*2.3),x=C+rad*Math.cos(a),y=C+rad*Math.sin(a);
     var t0=0.35+0.28*Math.max(o,0),arr=sel?ez((u-t0-0.55)/0.25)*(1-ez((u-4.05)/0.6)):0,sc=1+0.022*Math.sin(t*0.8+i*1.3)+0.06*arr;
     nd[i].g.setAttribute('transform','translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+sc.toFixed(3)+')');
