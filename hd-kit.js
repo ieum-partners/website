@@ -34,3 +34,25 @@ ov.querySelectorAll('.sr-k button').forEach(function(b){b.addEventListener('clic
 ov.querySelector('form').addEventListener('submit',function(e){e.preventDefault();inp.blur()});
 var m=location.search.match(/[?&]q=([^&]*)/);if(m)open(decodeURIComponent(m[1].replace(/\+/g,' ')));
 })();
+(function(){/* 12/1 사용자 "뒤로가기 하면 보던자리로 그대로 돌아가야" — 카드뉴스 보기·만화 영상·검색·휴대폰 메뉴 창을 연 채 뒤로 가기 = 창만 닫고 보던 자리 그대로(페이지 밖으로 나가지 않음) */
+var OV=[['.cn-pop','.cn-x'],['#tnVid','.tnv-x'],['.srch','.sr-x']],popping=false,m=document.getElementById('mnav');
+function els(){return OV.map(function(o){var e=document.querySelector(o[0]);return e?{e:e,x:o[1]}:null}).filter(Boolean)}
+function anyOpen(){return els().some(function(o){return o.e.classList.contains('on')})||!!(m&&m.checked)}
+function opened(){if(history.state&&history.state.ov)return;try{history.replaceState({ieumPos:{i:-1,id:'',off:window.scrollY||0}},'',location.href);history.pushState({ov:1},'',location.href)}catch(e){}}
+function closed(){if(popping||anyOpen())return;if(history.state&&history.state.ov){popping=true;history.back();setTimeout(function(){popping=false},400)}}
+els().forEach(function(o){var was=o.e.classList.contains('on');new MutationObserver(function(){var now=o.e.classList.contains('on');if(now===was)return;was=now;now?opened():closed()}).observe(o.e,{attributes:true,attributeFilter:['class']})});
+if(m)m.addEventListener('change',function(){m.checked?opened():closed()});
+addEventListener('popstate',function(){if(!anyOpen())return;popping=true;els().forEach(function(o){if(o.e.classList.contains('on')){var x=o.e.querySelector(o.x)||document.querySelector(o.x);if(x)x.click();else o.e.classList.remove('on')}});if(m&&m.checked){m.checked=false;m.dispatchEvent(new Event('change',{bubbles:true}))}setTimeout(function(){popping=false},400)});
+})();
+(function(){/* 12/1 사용자 "뒤로가기 하면 보던자리로 그대로" — 하위 쪽: ① 다른 쪽에 갔다가 뒤로 오면 떠난 자리로 ② 쪽 안(#) 이동 뒤 뒤로 가기도 그 자리로.
+   머리 띠가 내려가면(40px 넘게) 작아지면서(높이 −14px) 글이 밀리므로, 되돌릴 때 먼저 작은 머리 띠로 맞춘 뒤 이동 */
+var K='ieumY:'+location.pathname+location.search,hd=document.querySelector('header.hd');
+function to(y){if(typeof y!=='number'||isNaN(y))return;if(hd&&y>40&&!hd.classList.contains('small')){hd.classList.add('ieum-notr');hd.classList.add('small');void hd.offsetHeight;setTimeout(function(){hd.classList.remove('ieum-notr')},60)}window.scrollTo(0,y)}
+addEventListener('pagehide',function(){try{sessionStorage.setItem(K,String(Math.round(window.scrollY||0)))}catch(e){}});
+function saved(){try{var v=sessionStorage.getItem(K);return v==null?NaN:+v}catch(e){return NaN}}
+var nav=((performance.getEntriesByType&&performance.getEntriesByType('navigation')[0])||{}).type;
+if(nav==='back_forward'){var y0=saved();if(y0>0){to(y0);addEventListener('DOMContentLoaded',function(){to(y0)});addEventListener('load',function(){to(y0);setTimeout(function(){to(y0)},120);setTimeout(function(){to(y0)},450);setTimeout(function(){to(y0)},800)})}}
+addEventListener('pageshow',function(e){if(e.persisted){var y=saved();if(y>0){to(y);setTimeout(function(){to(y)},80);setTimeout(function(){to(y)},450);setTimeout(function(){to(y)},800)}}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;try{var s=history.state&&typeof history.state==='object'?history.state:{};var n={};for(var k in s)n[k]=s[k];n.subY=Math.round(window.scrollY||0);history.replaceState(n,'',location.href)}catch(x){}},true);
+addEventListener('popstate',function(e){var st=e.state||{},y=typeof st.subY==='number'?st.subY:(st.ieumPos&&st.ieumPos.i<0?st.ieumPos.off:null);if(y==null)return;setTimeout(function(){to(y)},0);setTimeout(function(){to(y)},120);setTimeout(function(){to(y)},450)});
+})();
