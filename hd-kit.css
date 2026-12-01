@@ -291,6 +291,7 @@ body{padding-bottom:56px}}
 .v2bar .r{background:#3A3834!important;border:1px solid rgba(255,255,255,.12)}
 .v2bar a:hover,.v2bar a:active{transform:scale(1.02);filter:brightness(1.08)}
 .v2bar a{border-radius:12px!important}
+.v2ft .v2ft-pro{margin:14px 0 0;font-size:13px;line-height:1.6;color:rgba(255,255,255,.62);word-break:keep-all}
 footer.v2ft{margin-top:72px;padding:0;text-align:left;line-height:normal;font-size:13px;border-top:0}
 .v2ft .wrap{max-width:1360px;margin:0 auto;padding-left:32px;padding-right:32px;box-sizing:border-box}
 .v2ft .lk{display:flex;align-items:center;line-height:0}
