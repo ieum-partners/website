@@ -2163,6 +2163,11 @@ function tr(){var z=innerWidth>=1100&&hero&&scrollY<hero.offsetTop+hero.offsetHe
 g.addEventListener('mouseenter',function(){hd.classList.add('mega');tr()});
 hd.addEventListener('mouseleave',function(){hd.classList.remove('mega');tr()});
 g.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('mega');setTimeout(tr,50)})});
+/* 12/1 사용자 "아이패드에서 이음 소개를 누르니까 목록이 안 나오고 다른 화면으로" — 마우스 없는 기기: 큰 메뉴 제목을 누르면 펼침 목록을 열고(다시 누르면 닫힘), 목록 안 항목을 눌러 이동 */
+var touch=!!(window.matchMedia&&matchMedia('(hover: none), (pointer: coarse)').matches),openAt=false;
+g.addEventListener('touchstart',function(){touch=true;openAt=hd.classList.contains('mega')},{passive:true,capture:true});
+g.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.t');if(!t||!touch)return;e.preventDefault();e.stopPropagation();hd.classList.toggle('mega',!openAt);openAt=hd.classList.contains('mega');tr()},true);
+document.addEventListener('click',function(e){if(touch&&hd.classList.contains('mega')&&!g.contains(e.target)){hd.classList.remove('mega');openAt=false;tr()}});
 addEventListener('scroll',tr,{passive:true});addEventListener('resize',function(){setH();tr()});setH();tr();
 })();</script>
 <script id="net-one-js">(function(){var p=document.querySelector('#net .nh-scn'),L=document.querySelectorAll('#net .nsc li');if(!p||!L.length)return;

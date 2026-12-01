@@ -5,6 +5,11 @@ function tr(){var z=innerWidth>=1100&&hero&&scrollY<hero.offsetTop+hero.offsetHe
 g.addEventListener('mouseenter',function(){hd.classList.add('mega');tr()});
 hd.addEventListener('mouseleave',function(){hd.classList.remove('mega');tr()});
 g.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('mega');setTimeout(tr,50)})});
+/* 12/1 사용자 "아이패드에서 이음 소개를 누르니까 목록이 안 나오고 다른 화면으로" — 마우스 없는 기기: 큰 메뉴 제목을 누르면 펼침 목록을 열고(다시 누르면 닫힘), 목록 안 항목을 눌러 이동 */
+var touch=!!(window.matchMedia&&matchMedia('(hover: none), (pointer: coarse)').matches),openAt=false;
+g.addEventListener('touchstart',function(){touch=true;openAt=hd.classList.contains('mega')},{passive:true,capture:true});
+g.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.t');if(!t||!touch)return;e.preventDefault();e.stopPropagation();hd.classList.toggle('mega',!openAt);openAt=hd.classList.contains('mega');tr()},true);
+document.addEventListener('click',function(e){if(touch&&hd.classList.contains('mega')&&!g.contains(e.target)){hd.classList.remove('mega');openAt=false;tr()}});
 addEventListener('scroll',tr,{passive:true});addEventListener('resize',function(){setH();tr()});setH();tr();
 })();
 (function(){
@@ -44,6 +49,7 @@ els().forEach(function(o){var was=o.e.classList.contains('on');new MutationObser
 if(m)m.addEventListener('change',function(){m.checked?opened():closed()});
 addEventListener('popstate',function(){if(!anyOpen())return;popping=true;els().forEach(function(o){if(o.e.classList.contains('on')){var x=o.e.querySelector(o.x)||document.querySelector(o.x);if(x)x.click();else o.e.classList.remove('on')}});if(m&&m.checked){m.checked=false;m.dispatchEvent(new Event('change',{bubbles:true}))}setTimeout(function(){popping=false},400)});
 })();
+
 (function(){/* 12/1 사용자 "뒤로가기 하면 보던자리로 그대로" — 하위 쪽: ① 다른 쪽에 갔다가 뒤로 오면 떠난 자리로 ② 쪽 안(#) 이동 뒤 뒤로 가기도 그 자리로.
    머리 띠가 내려가면(40px 넘게) 작아지면서(높이 −14px) 글이 밀리므로, 되돌릴 때 먼저 작은 머리 띠로 맞춘 뒤 이동 */
 var K='ieumY:'+location.pathname+location.search,hd=document.querySelector('header.hd');
