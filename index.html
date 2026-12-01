@@ -1913,6 +1913,12 @@ var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(
 <!--DART--><section id="dart" class="sec dart" aria-label="공시로 보는 우리 회사"><style id="dart-css">
 /* 12/1 공시로 보는 우리 회사 — 흰 브리핑과 흰 자주 묻는 질문 사이 차콜 칸(흰-차콜-흰 리듬, #net 과 같은 바탕) */
 #dart{background:radial-gradient(120% 90% at 75% 0%,#2E2C29 0%,#232220 55%,#1B1A18 100%)!important;color:#fff;border-top:0!important}
+/* 12/1 사용자 "라운드형으로 하고" → 다른 차콜 칸(업무·과정·네트워크·상담)처럼 둥근 판 + 카드·꼬리표 둥근 모서리 */
+section#dart{border-radius:22px;overflow:hidden;margin:12px 10px!important;isolation:isolate}
+@media (min-width:1100px){section#dart{border-radius:40px;margin:22px 28px!important}}
+@media (min-width:1100px) and (max-height:860px){section#dart{border-radius:30px;margin:12px 20px!important}}
+#dart .dt-card{border-radius:16px;overflow:hidden}
+#dart .dt-kind span{border-radius:8px}
 @media (min-width:901px){#dart{padding-top:96px!important;padding-bottom:96px!important}}
 @media (max-width:900px){#dart{padding-top:64px!important;padding-bottom:64px!important}}
 #dart .dt-h{display:flex;justify-content:space-between;align-items:flex-end;gap:56px;padding-bottom:28px;border-bottom:1px solid rgba(201,169,136,.35)}
@@ -1946,7 +1952,7 @@ var mq=window.matchMedia('(max-width:640px)');r.querySelectorAll('.pa').forEach(
 #dart .dt-d{margin:14px 0 0;font-size:15px;line-height:1.75;color:rgba(255,255,255,.72)}
 #dart .dt-ck{margin:20px 0 0;padding:16px 0 0;list-style:none;border-top:1px solid rgba(255,255,255,.12)}
 #dart .dt-ck li{position:relative;padding:5px 0 5px 26px;font-size:15px;line-height:1.6;color:rgba(255,255,255,.88)}
-#dart .dt-ck li:before{content:"";position:absolute;left:2px;top:.62em;width:13px;height:13px;border:1.5px solid #B08A66;border-radius:3px;box-sizing:border-box}
+#dart .dt-ck li:before{content:"";position:absolute;left:2px;top:.62em;width:13px;height:13px;border:1.5px solid #B08A66;border-radius:4px;box-sizing:border-box}
 #dart .dt-btns{margin-top:auto;padding-top:24px;display:flex;flex-wrap:wrap;gap:10px}
 #dart .dt-btns a{display:inline-flex;align-items:center;justify-content:center;min-width:120px;box-sizing:border-box;padding:12px 22px;border-radius:12px;font-size:14.5px;font-weight:700;text-decoration:none;transition:background .2s,border-color .2s,color .2s,transform .2s}
 #dart .dt-go{background:#B08A66;border:1px solid #B08A66;color:#232220}
