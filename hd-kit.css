@@ -297,4 +297,3 @@ footer.v2ft{margin-top:72px;padding:0;text-align:left;line-height:normal;font-si
 .v2bar a{color:#fff}
 @media (max-width:640px){.v2ft .wrap{padding-left:22px;padding-right:22px}}
 :root{--fab-b:calc(98px + env(safe-area-inset-bottom,0px))}
-/* 12/1 사용자 "전부다 라운드형으로 변경" — 머리 띠 상담 신청·메뉴 상담 단추·아래 고정 띠·인사말 탭 = 둥근 알약 */.hd .nav a.cta,.hd .nav .cta,.mn-cta2 a,.v2bar a,.ab-tabs a{border-radius:999px!important}
