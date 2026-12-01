@@ -198,7 +198,7 @@
 .hd.tr .burger span{background:#fff!important}
 .hd.tr .srch-btn{color:#fff!important}
 .hd.tr .srch-btn svg{stroke:#fff}}
-.hd, .mnav, #srch, .mnav-dim{--fab-b:calc(62px + 22px)}
+.hd, .mnav, #srch, .mnav-dim{--fab-b:calc(98px + env(safe-area-inset-bottom,0px))}
 .hd .lk.lk.lk>svg.nlogo,.mnav .lk.lk.lk>svg.nlogo,#srch .lk.lk.lk>svg.nlogo{width:auto!important;height:calc(var(--s)*1.984);transform:none;overflow:visible}
 .hd .brand svg.nlogo,.hd.small .brand svg.nlogo{width:auto!important}
 .hd .brand{color:#2A2A2A}
@@ -296,4 +296,4 @@ footer.v2ft{margin-top:72px;padding:0;text-align:left;line-height:normal;font-si
 .v2ft a{text-decoration:none;color:inherit}.v2ft p{margin:0}.v2ft .v2ft-cp{margin-top:20px}
 .v2bar a{color:#fff}
 @media (max-width:640px){.v2ft .wrap{padding-left:22px;padding-right:22px}}
-:root{--fab-b:calc(62px + 22px)}
+:root{--fab-b:calc(98px + env(safe-area-inset-bottom,0px))}
