@@ -1604,6 +1604,8 @@ section#areas,section#process,section#net,section#contact{border-radius:22px;ove
  .h3-news{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.h3-nw{border:1px solid var(--ln)!important;border-radius:14px;padding:24px;background:#fff}
  .h3-ct{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}.h3-cta3{margin:0}
 }
+/* 12/3 자가진단 12문항: 넓은 화면은 두 칸 = 한 줄에 한 분야(I~VI 순서) */
+@media (min-width:641px){#check .ck-list{grid-template-columns:repeat(2,1fr);max-width:880px}#check .ck-res,#check .ck-note{max-width:880px}}
 /* 하위 쪽 머리 */
 .v3ph{padding:100px 0 30px;background:#fff}.v3ph .w{max-width:1180px;margin:0 auto;padding:0 24px}
 .v3ph .eb{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.24em;font-size:13px;color:#B08A66}
