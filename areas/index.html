@@ -1727,7 +1727,7 @@ data.forEach(function(o){if(!ws.every(function(w){return o.L.indexOf(w)>=0}))ret
 ws.forEach(function(w){if(o.t.toLowerCase().indexOf(w)>=0)sc+=10;if(o.d.toLowerCase().indexOf(w)>=0)sc+=4;if(o.c.toLowerCase().indexOf(w)>=0)sc+=3;sc+=Math.min(5,cnt(o.x.toLowerCase(),w))});r.push([sc,o])});
 r.sort(function(a,b){return b[0]-a[0]||(a[1].dt<b[1].dt?1:-1)});
 info.textContent=r.length?('검색 결과 '+r.length+'건'):'찾는 글이 없습니다. 다른 낱말로 찾아보세요.';
-list.innerHTML=r.slice(0,40).map(function(x){var o=x[1];return'<a class="sr-it" href="/'+o.u+'" style="--c:'+(C[o.g]||C.navy)+'"><span class="sr-c">'+esc(o.c)+'</span><span class="sr-t">'+hi(o.t,ws)+'</span><span class="sr-s">'+hi(snip(o,ws),ws)+'</span><span class="sr-d">'+o.dt+'</span></a>'}).join('')}
+list.innerHTML=r.slice(0,40).map(function(x){var o=x[1];return'<a class="sr-it" href="'+o.u+'" style="--c:'+(C[o.g]||C.navy)+'"><span class="sr-c">'+esc(o.c)+'</span><span class="sr-t">'+hi(o.t,ws)+'</span><span class="sr-s">'+hi(snip(o,ws),ws)+'</span><span class="sr-d">'+o.dt+'</span></a>'}).join('')}
 function open(q){ov.classList.add('on');document.body.style.overflow='hidden';if(q!=null)inp.value=q;setTimeout(function(){inp.focus()},60);load().then(run)}
 function close(){ov.classList.remove('on');document.body.style.overflow=''}
 inp.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(run,120)});
@@ -1758,7 +1758,7 @@ function render(){var on=ins.filter(function(i){return i.checked}).map(function(
  var msg=n<=2?'이 분야부터 가볍게 확인해 보시길 권합니다.':(fs.length>=3?'고민이 여러 분야에 걸쳐 있습니다. 무엇부터 할지 순서를 먼저 정하는 것이 좋습니다.':'서로 이어진 고민일 수 있습니다. 함께 놓고 보시길 권합니다.');
  box.innerHTML='<div class="ck-top"><span class="ck-n"><b>'+n+'</b>개 해당</span><span class="ck-msg">'+msg+'</span></div>'+
   '<ul class="ck-f">'+fs.map(function(f){return '<li>'+esc(f)+'</li>'}).join('')+'</ul>'+
-  '<ul class="ck-rl">'+rs.map(function(r){return '<li><a href="/'+r.h+'">'+esc(r.t)+'<small>브리핑 · '+r.d+'</small></a></li>'}).join('')+'</ul>'+
+  '<ul class="ck-rl">'+rs.map(function(r){return '<li><a href="'+r.h+'">'+esc(r.t)+'<small>브리핑 · '+r.d+'</small></a></li>'}).join('')+'</ul>'+
   '<div class="ck-cta"><span>더 정확히 보고 싶으시면, 고른 내용이 상담 신청에 함께 담깁니다.</span><a class="ck-go" href="/contact/#contact">체크한 내용으로 상담 신청</a></div>';
  box.querySelector('.ck-go').addEventListener('click',function(){var ar=document.getElementById('cfArea'),q=document.getElementById('cfQ'),areas=[];on.forEach(function(d){if(areas.indexOf(d.a)<0)areas.push(d.a)});
   if(ar){ar.value=areas.length===1?areas[0]:(areas[0]||'기타');ar.dispatchEvent(new Event('change',{bubbles:true}))}
