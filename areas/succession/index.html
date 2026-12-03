@@ -1607,6 +1607,16 @@ section#areas,section#process,section#net,section#contact{border-radius:22px;ove
 }
 /* 12/3 자가진단 12문항: 넓은 화면은 두 칸 = 한 줄에 한 분야(I~VI 순서) */
 @media (min-width:641px){#check .ck-list{grid-template-columns:repeat(2,1fr);max-width:880px}#check .ck-res,#check .ck-note{max-width:880px}}
+/* 12/3 사용자 "마우스 커서를 가져갔을 때 변경되는 애니메이션을 모든 링크 달려 있는 쪽에" — 숫자 칸과 같은 움직임(테두리 브론즈 + 살짝 떠오름) */
+.h3-nw,.h3-faces a,.h3-faces img,.h3-atoon,.h3-case,.h3-cta3 a,.h3-btn,.h3-shuf,.h3-xp .xa,.h3-xp .xh,.v3ph nav a,.h3-pn a,.h3-pn b,.h3-tl{transition:border-color .2s,transform .2s,box-shadow .2s,background-color .2s,color .2s,filter .2s}
+.h3-nw:hover,.h3-atoon:hover,.v3ph nav a:hover{border-color:#B08A66!important;transform:translateY(-2px);box-shadow:0 10px 24px rgba(35,34,32,.08)}
+.v3ph nav a:hover{color:#B08A66!important}
+.h3-faces a:hover{transform:translateY(-2px)}.h3-faces a:hover img{border-color:#B08A66;box-shadow:0 8px 20px rgba(35,34,32,.12)}
+.h3-case:hover{transform:translateY(-3px);box-shadow:0 0 0 1px #C9A988,0 16px 34px rgba(0,0,0,.28)}
+.h3-cta3 a:hover,.h3-btn:hover,.h3-xp .xa:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.h3-cta3 .a3:hover{border-color:#C9A988;color:#E5CF9F!important}
+.h3-shuf:hover{transform:translateY(-2px)}
+.h3-pn a:hover b,.h3-tl:hover,.h3-xp .xc:hover .xh{color:#B08A66}
 /* 하위 쪽 머리 */
 .v3ph{padding:100px 0 30px;background:#fff}.v3ph .w{max-width:1180px;margin:0 auto;padding:0 24px}
 .v3ph .eb{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.24em;font-size:13px;color:#B08A66}
