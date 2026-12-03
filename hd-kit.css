@@ -238,6 +238,7 @@
 .hd .nav a.cta,.hd .nav .cta,.mn-cta2 a{border-radius:12px!important}
 .mn-anon,.v2gnb li a{transition:color .2s,border-color .2s}
 .v2gnb li a:hover,.v2gnb li a:active{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+@media (max-width:999px){header.hd .nav .cta{display:none!important}}
 .hd.tr,.hd.trm{background:#fff!important}
 .ft{background:#181715;color:#9F9B95;font-size:13px;border-top:1px solid #393733}
 .ft .wrap{padding-top:52px;padding-bottom:52px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
@@ -300,5 +301,6 @@ footer.v2ft{margin-top:72px;padding:0;text-align:left;line-height:normal;font-si
 .v2bar a{color:#fff}
 @media (max-width:640px){.v2ft .wrap{padding-left:22px;padding-right:22px}}
 :root{--fab-b:calc(98px + env(safe-area-inset-bottom,0px))}
+/* 12/3 홈 새 구조: 휴대폰은 아래 상담 띠 하나만 — 머리 띠 상담 신청 단추 숨김 */@media (max-width:999px){header.hd .nav .cta{display:none!important}}
 /* 12/1 뒤로 가기 되돌릴 때 머리 띠 크기 바뀜 움직임 끄기 */.hd.ieum-notr,.hd.ieum-notr *{transition:none!important}
 /* round-all 12/1 사용자 "둥근 모서리로 전부 교체" — 머리 띠 상담 신청·메뉴 상담 단추·아래 고정 띠·인사말 탭 */.hd .nav a.cta,.hd .nav .cta,.mn-cta2 a,.v2bar a,.ab-tabs a{border-radius:12px!important}
