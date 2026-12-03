@@ -1617,6 +1617,13 @@ section#areas,section#process,section#net,section#contact{border-radius:22px;ove
 .h3-cta3 .a3:hover{border-color:#C9A988;color:#E5CF9F!important}
 .h3-shuf:hover{transform:translateY(-2px)}
 .h3-pn a:hover b,.h3-tl:hover,.h3-xp .xc:hover .xh{color:#B08A66}
+/* 12/3 사용자 "여기 상자들도 누르면 변화 있게" — 누르는 순간(손가락·마우스) 살짝 줄어들며 브론즈 테두리, 휴대폰·아이패드에서도 보이게 is-press 표시 */
+.h3 a,.h3 button,.v2h a,.v3ph a{-webkit-tap-highlight-color:transparent}
+.v2b{transition:transform .15s,filter .15s}
+.h3-case.is-press{transform:scale(.97)!important;box-shadow:0 0 0 2px #C9A988,0 10px 24px rgba(0,0,0,.3)}
+.h3-nw.is-press,.h3-ar.is-press,.h3-nums a.is-press,.h3-atoon.is-press,.v3ph nav a.is-press{transform:scale(.97)!important;border-color:#B08A66!important;background:#FBF8F4!important}
+.h3-faces a.is-press{transform:scale(.95)!important}.h3-faces a.is-press img{border-color:#B08A66}
+.h3-cta3 a.is-press,.h3-btn.is-press,.v2b.is-press,.h3-shuf.is-press,.h3-xp .xa.is-press{transform:scale(.96)!important;filter:brightness(.9)}
 /* 하위 쪽 머리 */
 .v3ph{padding:100px 0 30px;background:#fff}.v3ph .w{max-width:1180px;margin:0 auto;padding:0 24px}
 .v3ph .eb{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.24em;font-size:13px;color:#B08A66}
@@ -1624,7 +1631,7 @@ section#areas,section#process,section#net,section#contact{border-radius:22px;ove
 .v3ph p{margin:12px 0 0;color:#6E6A64;font-size:16px;word-break:keep-all}
 .v3ph nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}.v3ph nav a{font-size:14.5px;border:1px solid #E6E3DF;border-radius:12px;padding:8px 14px;color:#2A2A2A;text-decoration:none;background:#FAFAF9}
 @media (min-width:1000px){.v3ph{padding:170px 0 40px}.v3ph h1{font-size:44px}}
-</style><style id="v3-mcta">@media (max-width:999px){header.hd .nav .cta{display:none!important}}</style></head>
+</style><script id="v3-press-js">(function(){var S='.h3-case,.h3-nw,.h3-ar,.h3-nums a,.h3-atoon,.h3-faces a,.h3-cta3 a,.h3-btn,.v2b,.h3-shuf,.h3-xp .xa,.v3ph nav a';function off(){[].forEach.call(document.querySelectorAll('.is-press'),function(x){setTimeout(function(){x.classList.remove('is-press')},140)})}addEventListener('pointerdown',function(e){var t=e.target&&e.target.closest&&e.target.closest(S);if(t)t.classList.add('is-press')},{passive:true});['pointerup','pointercancel','dragstart','scroll'].forEach(function(n){addEventListener(n,off,{passive:true,capture:true})});addEventListener('pageshow',function(){[].forEach.call(document.querySelectorAll('.is-press'),function(x){x.classList.remove('is-press')})})})();</script><style id="v3-mcta">@media (max-width:999px){header.hd .nav .cta{display:none!important}}</style></head>
 <body>
 <div class="page">
 <input type="checkbox" id="mnav" class="mnav-t" aria-hidden="true">
