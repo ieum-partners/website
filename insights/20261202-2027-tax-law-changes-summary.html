@@ -53,6 +53,11 @@ h1{font-size:28px}
 
 
 
+
+
+
+
+
 <style id="r27css">
 /* 12/17 2027 세법 글 가독성 — A4 4쪽판 틀(tools/rich_223.py) */
 .body{color:#3E3B37}
@@ -112,6 +117,14 @@ h1{font-size:28px}
 .body .side{background:#F5F5F3;border-radius:12px;padding:16px 18px 6px;margin:0 0 1.1em}
 .body .lab{display:inline-block;background:#1A4178;color:#fff!important;font-size:13.5px;font-weight:700;padding:3px 10px;border-radius:8px;margin:0 0 4px;line-height:1.6}
 .body .side ul.l li{border-bottom-color:#E4E3DF}
+.body .gate{background:#F4F7FB;border:1px solid #D6DFEC;border-radius:12px;padding:16px 18px 6px;margin:0 0 1.2em}
+.body .gate .gt{font-size:16.5px;font-weight:700;color:#1A4178;margin:0 0 6px;line-height:1.5}
+.body .gate .g{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:12px 0;border-top:1px solid #D6DFEC}
+.body .gate .no{width:26px;height:26px;border-radius:50%;background:#1A4178;color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.body .gate p{margin:0;line-height:1.7}
+.body .gate .gq{font-size:17px;font-weight:700;color:#232220;margin:0 0 4px;line-height:1.5}
+.body .gate b.r{color:#C62E36}
+@media(max-width:560px){.body .gate{padding:14px 14px 4px}.body .gate .g{gap:9px}.body .gate p{font-size:15.5px}.body .gate .gq{font-size:16.5px}}
 .body .chg{border-top:2px solid #232220;margin:0 0 1.1em}
 .body .chg>div{padding:12px 2px;border-bottom:1px solid #E8E7E3}
 .body .chg .t{display:block;font-size:14px;font-weight:700;color:#6B6A66;margin-bottom:2px}
@@ -169,15 +182,21 @@ h1{font-size:28px}
 <tr><td>공제 한도</td><td>300억원(10년)<br>400억원(20년)<br>600억원(30년)</td><td>1년에 20억원씩<br><b>최대 1,000억원</b>(50년 이상)</td></tr>
 <tr><td>사후관리</td><td>5년</td><td><b>10년</b> + 30년에 모자란 햇수<br>(20년 경영이면 20년)</td></tr>
 <tr><td>업종</td><td>시행령에서 정함</td><td>법률에 <b>737개</b>로 고정<br>마트·약국 등 빠짐</td></tr>
-<tr><td>심사·공시</td><td>없음</td><td>심사위원회 승인<br>일정 규모 이상은 매년 공시</td></tr>
+<tr><td>토지</td><td>건물 바닥면적의<br>3~7배까지</td><td><b>2~3배</b>까지<br>1㎡당 <b>1,000만원</b> 한도</td></tr>
 </tbody></table>
 <p>국회 심의에서 필수의료 병·의원과 박물관은 업종에 <b>다시 들어갔습니다</b>.</p>
 <div class="ex"><p class="lb">예시 · 다른 요건은 모두 갖췄다고 가정</p><p class="q">18년 경영한 제조업 A사 대표님의 상속이 2027년 8월에 시작되면</p>
 <div class="bar"><span class="lbl">지금 규정</span><div class="f" style="width:100%">300억원</div></div>
 <div class="bar"><span class="lbl">바뀐 뒤</span><div class="f r" style="width:88px">0원</div></div>
 <p class="nt">공제 한도 기준입니다. 경영 20년이 안 되어 공제 대상에서 빠집니다.</p></div>
+<div class="gate"><p class="gt">20년을 채워도 남은 문턱 다섯 가지</p>
+<div class="g"><span class="no">1</span><div><p class="gq">가업에 해당하나요?</p><p>재정경제부에 새로 생기는 <b>가업상속공제심사위원회</b>가 전문 기술이나 경영 노하우(특허권·영업비밀·숙련기술 등)가 있는지 심사합니다. 남에게서 받은 기술로 사업하면 빠질 수 있습니다.</p></div></div>
+<div class="g"><span class="no">2</span><div><p class="gq">업종이 맞나요?</p><p>법률 별표의 <b>737개 업종</b>을 주된 사업으로 하거나, 백년소상공인·명문장수기업이어야 합니다. 경영 중 업종을 바꿨다면 심사위원회가 따로 보고, 인정되면 바꾸기 전 경영기간도 합쳐 줍니다.</p></div></div>
+<div class="g"><span class="no">3</span><div><p class="gq">다른 업종도 같이 하나요?</p><p>주업종이 공제 업종이어도 공제가 안 되는 업종을 함께 하면, 사업용 자산을 매출액 등으로 나눠 <b>주업종 몫만</b> 공제합니다. 지금은 사업용 자산 전체가 공제 대상입니다. 업종별로 장부를 나눠 적는 구분경리 의무도 생깁니다.</p></div></div>
+<div class="g"><span class="no">4</span><div><p class="gq">10년 넘게 지킬 수 있나요?</p><p>사후관리가 10년 이상으로 길어지고, 정규직 근로자 수와 총급여액을 유지하는지 보는 기간도 <b>5년에서 10년</b>으로 늘어납니다. 이 기간에 업종을 바꾸는지도 심사합니다.</p></div></div>
+<div class="g"><span class="no">5</span><div><p class="gq">해마다 공시해야 하나요?</p><p>일정 규모 이상(시행령에서 정함) 가업은 사후관리 기간 동안 매년 상호·정규직 근로자 수 등을 국세청 홈페이지에 공시합니다. 시정 요구를 따르지 않으면 <b class="r">과태료 최대 5,000만원</b>입니다.</p></div></div></div>
 <div class="side"><p class="lab">가업승계 증여세 특례도 같은 날부터</p><ul class="l"><li>부모 경영기간 10년 → <b>20년 이상</b></li><li>사후관리 5년 → <b>10년</b></li><li>한도 최대 <b>1,000억원</b></li></ul></div>
-<p class="src">출처 · <a href="https://www.lawtimes.co.kr/news/articleView.html?idxno=230871" target="_blank" rel="noopener">법률신문</a>(2026.12.10) · <a href="https://dailymedi.com/news/news_view.php?wr_id=943252" target="_blank" rel="noopener">데일리메디</a>(2026.12.02)</p>
+<p class="src">출처 · <a href="https://www.lawtimes.co.kr/news/articleView.html?idxno=230871" target="_blank" rel="noopener">법률신문</a>(2026.12.10) · <a href="https://dailymedi.com/news/news_view.php?wr_id=943252" target="_blank" rel="noopener">데일리메디</a>(2026.12.02) · <a href="https://www.lawtimes.co.kr/news/articleView.html?idxno=224612" target="_blank" rel="noopener">법률신문</a>(2026.08.10) · <a href="https://www.taxtimes.co.kr/news/article.html?no=278084" target="_blank" rel="noopener">한국세정신문</a>(2026.12.03)</p>
 
 <h2><span class="n">02</span>자사주, 회사가 사 주는 돈도 배당으로 봅니다</h2>
 <p class="when">2027년 1월 1일부터</p>
