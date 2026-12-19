@@ -147,9 +147,11 @@ html body a.chc:hover .chi{color:var(--ap-ac)!important}
 html body #channels a.chc:hover{border-color:var(--ap-ln)!important}
 /* 사례·만화 '영상 보기' 단추: 검정으로 바뀔 때 ▶ 가 파랑이라 안 보임 → 흰색 */
 html body :is(.tn-v,.vb):hover i{color:#fff!important}
-/* 12/19 하는 일 아래 칸이 세 줄(재무·정책자금 / 그 밖에 / 담당 전문가와 함께)이 됨 → PC 세 칸, 좁으면 한 칸 */
-@media (min-width:900px){html body .h3-etc:has(>.r:nth-child(3)){grid-template-columns:repeat(3,1fr)!important}}
+/* 12/19 하는 일 아래 칸: 네 칸(재무·정책자금 / 인사·노무 운영 / 그 밖에 / 담당 전문가와 함께) → PC 2×2, 좁으면 한 칸 */
+@media (min-width:900px){html body .h3-etc:has(>.r:nth-child(3)){grid-template-columns:repeat(3,1fr)!important}html body .h3-etc:has(>.r:nth-child(4)){grid-template-columns:repeat(2,1fr)!important}}
 @media (max-width:899px){html body .h3-etc:has(>.r:nth-child(3)){grid-template-columns:1fr!important}}
+/* 12/19 하는 일 쪽(회색 판) 안의 기본기 카드는 흰색 */
+:is(html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body section#net,html body section#process,html body .sec.soft,html body .sec.navy,html body section.h3-sec:not(#what):has(.h3-areas)) .h3-b{background:#fff!important}
 /* 12/19 비전 五連 판: 검정 → 옅은 회색 판(화면 끝까지) */
 html body .vs-five{background:var(--ap-bg)!important;color:var(--ap-ink)!important;margin-left:0!important;margin-right:0!important;border-radius:0!important}
 html body .vs-five .hd5 .eb2{color:var(--ap-g)!important}
