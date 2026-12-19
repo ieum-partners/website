@@ -123,6 +123,33 @@ html body .contact.dk .cf-l small{color:var(--ap-g)!important}
 html body .contact.dk .cf-in{background-color:#fff!important;border:1px solid var(--ap-ln)!important;border-radius:12px!important;color:var(--ap-ink)!important}
 html body .contact.dk .cf-pv{background:#fff!important;border-color:var(--ap-ln)!important;border-radius:12px!important}
 html body .contact.dk .cf-msg.ok{color:var(--ap-ac)!important}html body .contact.dk .cf-msg.err{color:#C62E36!important}
+/* 12/19 상담 쪽 자가진단 결과 칸: 원래 검정 판용 흰 글씨였음 → 회색 판에 맞는 글자색으로 */
+html body #check .ck-res{border:0!important;box-shadow:none!important}
+html body #check .ck-i input:checked+.ck-b{background:var(--ap-ac)!important;border-color:var(--ap-ac)!important}
+html body #check .ck-i input:checked+.ck-b:after{border-color:#fff!important}
+html body #check .ck-res:has(.ck-top){background:var(--ap-bg)!important;border:0!important;box-shadow:none!important}
+html body #check .ck-res:has(.ck-top) .ck-n{color:var(--ap-ink)!important}
+html body #check .ck-res:has(.ck-top) .ck-n b{color:var(--ap-ac)!important}
+html body #check .ck-res:has(.ck-top) .ck-msg{color:var(--ap-g)!important}
+html body #check .ck-res:has(.ck-top) .ck-f li{background:#fff!important;border:0!important;border-radius:12px!important;color:var(--ap-ink)!important}
+html body #check .ck-res:has(.ck-top) .ck-rl a{color:var(--ap-ink)!important;border-bottom-color:var(--ap-ln)!important}
+html body #check .ck-res:has(.ck-top) .ck-rl a:hover{color:var(--ap-ac)!important}
+html body #check .ck-res:has(.ck-top) .ck-rl small{color:var(--ap-g2)!important}
+html body #check .ck-res:has(.ck-top) .ck-cta span{color:var(--ap-g)!important}
+html body #check .ck-res:has(.ck-top) .ck-go{background:var(--ap-ac)!important;color:#fff!important;border-radius:12px!important}
+html body #check .ck-res:has(.ck-top) .ck-go:hover{background:#15365F!important}
+html body #contact .cf-full{color:var(--ap-ac)!important}
+html body .sr-k span{color:var(--ap-g)!important}
+/* 12/19 마우스 올림: 브리핑 쪽 채널 카드(원래 검정으로 바뀌던 것) = 회색 그대로, 글자는 진하게 */
+html body a.chc:hover,html body a.chc:hover .chn{color:var(--ap-ink)!important}
+html body a.chc:hover .chd{color:var(--ap-g)!important}
+html body a.chc:hover .chi{color:var(--ap-ac)!important}
+html body #channels a.chc:hover{border-color:var(--ap-ln)!important}
+/* 사례·만화 '영상 보기' 단추: 검정으로 바뀔 때 ▶ 가 파랑이라 안 보임 → 흰색 */
+html body :is(.tn-v,.vb):hover i{color:#fff!important}
+/* 12/19 하는 일 아래 칸이 세 줄(재무·정책자금 / 그 밖에 / 담당 전문가와 함께)이 됨 → PC 세 칸, 좁으면 한 칸 */
+@media (min-width:900px){html body .h3-etc:has(>.r:nth-child(3)){grid-template-columns:repeat(3,1fr)!important}}
+@media (max-width:899px){html body .h3-etc:has(>.r:nth-child(3)){grid-template-columns:1fr!important}}
 /* 12/19 비전 五連 판: 검정 → 옅은 회색 판(화면 끝까지) */
 html body .vs-five{background:var(--ap-bg)!important;color:var(--ap-ink)!important;margin-left:0!important;margin-right:0!important;border-radius:0!important}
 html body .vs-five .hd5 .eb2{color:var(--ap-g)!important}
