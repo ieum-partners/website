@@ -1,0 +1,90 @@
+/* 이음파트너스 × 애플 스타일 층 — 12/19 시안
+   원칙: 흰 바탕 · 옅은 회색 판(#F5F5F7, 화면 끝까지) · 회색 판 위 흰 카드 / 흰 바탕 위 회색 카드
+   글자 = 검정 #1D1D1F · 보조 회색 #6E6E73 · 강조 파랑 #1A4178 은 단추·숫자·선 그림에만 */
+:root{--ap-ink:#1D1D1F;--ap-g:#6E6E73;--ap-g2:#86868B;--ap-ln:#D2D2D7;--ap-bg:#F5F5F7;--ap-ac:#1A4178}
+html{-webkit-font-smoothing:antialiased}
+body,.h3,.wrap,article,.v2ft,.hd{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif!important}
+.h3{color:var(--ap-ink)!important;--ink:#1D1D1F;--g:#6E6E73;--ln:#E8E8ED}
+/* 머리 띠: 반투명 유리 */
+.hd{background:rgba(255,255,255,.72)!important;-webkit-backdrop-filter:saturate(180%) blur(20px)!important;backdrop-filter:saturate(180%) blur(20px)!important;border-bottom:1px solid rgba(0,0,0,.08)!important;box-shadow:none!important}
+.hd.tr{background:transparent!important;border-bottom-color:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.v2gnb a{letter-spacing:-.01em}
+/* 칸: 둥근 판 → 화면 끝까지 옅은 회색 */
+html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body section#net,html body section#process,html body .sec.soft,html body .sec.navy,html body section.h3-sec:not(#what):has(.h3-areas){background:var(--ap-bg)!important;color:var(--ap-ink)!important;border-radius:0!important;margin:0!important}
+.h3-sec{padding-top:100px!important;padding-bottom:100px!important}
+/* 제목·꼬리표 */
+.h3 h1,.h3 h2,.h3 h3,.v3ph h1,.sec h2,article h1,article h2{color:var(--ap-ink)!important;letter-spacing:-.02em!important}
+#h3contact h2,#h3contact h1,.contact.dk h2,.v2h h1,.v2h h2,.v2h p,.v2h .v2h-sub{color:#fff!important}
+.v2h .v2h-eb{color:#8FB0E3!important}
+.h3-eb,.v3ph .eb,.sec .eyebrow,.ck-h .eyebrow{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif!important;font-size:14px!important;font-weight:600!important;letter-spacing:0!important;text-transform:none!important;color:var(--ap-g)!important}
+.v2h .h3-eb,.v2h .eyebrow,#h3contact .h3-eb,.contact.dk .eyebrow{color:rgba(255,255,255,.7)!important}
+.h3-sec .h3-lead,.v3ph p,.sec .lead{color:var(--ap-g)!important}
+#h3contact .h3-lead{color:rgba(255,255,255,.72)!important}
+/* 카드 공통: 테두리 없이, 둥근 모서리 20px, 올리면 살짝 커짐 */
+.h3-ar,.h3-case,.h3-nw,.h3-nums a,.h3-faces a,.ncard,.case,.crcard,.chc,.h3-atoon,.ab-card,.ck-i,.ck-res,article.pc,li.pf-it,.vs-mv>div,.h3-guide{border:0!important;border-radius:20px!important;box-shadow:none!important;transition:transform .3s ease,box-shadow .3s ease!important}
+.h3-ar:hover,.h3-case:hover,.h3-nw:hover,.h3-nums a:hover,.h3-faces a:hover,.ncard:hover,.case:hover,.crcard:hover,.chc:hover{transform:scale(1.015)!important;box-shadow:0 10px 34px rgba(0,0,0,.08)!important}
+/* 흰 바탕 위 카드 = 회색, 회색 판 위 카드 = 흰색 */
+.h3-ar,.h3-nums a,.h3-faces a,.ncard,.case,.chc,.ck-i,.ck-res,article.pc,li.pf-it,.vs-mv>div,.h3-guide,.h3-nw,.h3-atoon{background:var(--ap-bg)!important}
+:is(html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body section#net,html body section#process,html body .sec.soft,html body .sec.navy,html body section.h3-sec:not(#what):has(.h3-areas)) :is(.h3-ar,.h3-case,.h3-nw,.h3-nums a,.h3-faces a,.ncard,.case,.crcard,.chc,.ck-i,article.pc,li.pf-it,.h3-guide,.h3-atoon){background:#fff!important}
+.h3-case{background:#fff!important}
+/* 여섯 분야 카드: 선 그림 → 작은 이름 → 큰 질문 → 회색 세부 */
+.h3-areas{gap:20px!important}
+.h3-ar{display:grid!important;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto 1fr;column-gap:8px;align-content:stretch;padding:34px 32px!important;min-height:300px;position:relative;color:var(--ap-ink)!important}
+.h3-ar::before{content:"";grid-column:1/-1;grid-row:1;width:56px;height:56px;margin:0 0 20px;background-repeat:no-repeat;background-size:56px 56px}
+.h3-ar i{grid-column:1;grid-row:2;align-self:baseline;font-size:16px!important;color:var(--ap-ac)!important}
+.h3-ar b{grid-column:2;grid-row:2;align-self:baseline;margin:0!important;font-size:14px!important;font-weight:700!important;color:var(--ap-ink)!important}
+.h3-ar em{grid-column:1/-1;grid-row:3;display:block!important;margin:10px 0 0!important;padding:0!important;font-style:normal;font-size:24px!important;line-height:1.32!important;font-weight:700!important;letter-spacing:-.025em;color:var(--ap-ink)!important}
+.h3-ar span{grid-column:1/-1;grid-row:4;align-self:end;margin:0!important;padding-top:20px;font-size:14.5px!important;line-height:1.6!important;color:var(--ap-g)!important}
+.h3-ar[href*="/areas/business-risk/"]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22%231A4178%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%205l15%206v12c0%2010-7%2017-15%2020C16%2040%209%2033%209%2023V11z%22%2F%3E%3Cpath%20d%3D%22M24%2016v10%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2231.5%22%20r%3D%22.9%22%20fill%3D%22%231A4178%22%2F%3E%3C%2Fsvg%3E")}.h3-ar[href*="/areas/ceo-retirement/"]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22%231A4178%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%206h17l7%207v29H12z%22%2F%3E%3Cpath%20d%3D%22M29%206v7h7%22%2F%3E%3Cpath%20d%3D%22M17%2020h14M17%2026h10%22%2F%3E%3Ccircle%20cx%3D%2231%22%20cy%3D%2235%22%20r%3D%225.5%22%2F%3E%3Cpath%20d%3D%22M31%2032.5v5%22%2F%3E%3C%2Fsvg%3E")}.h3-ar[href*="/areas/unlisted-stock/"]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22%231A4178%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2226%22%20r%3D%2215%22%2F%3E%3Cpath%20d%3D%22M22%2026V11%22%2F%3E%3Cpath%20d%3D%22M22%2026l13%207%22%2F%3E%3Cpath%20d%3D%22M28%205a15%2015%200%200%201%2014%2014H28z%22%2F%3E%3C%2Fsvg%3E")}.h3-ar[href*="/areas/inheritance-gift/"]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22%231A4178%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%2021h30v20H9z%22%2F%3E%3Cpath%20d%3D%22M7%2015h34v6H7z%22%2F%3E%3Cpath%20d%3D%22M24%2015v26%22%2F%3E%3Cpath%20d%3D%22M24%2015c-3-6-10-7-10-2s7%202%2010%202c3%200%2010%203%2010-2s-7-4-10%202%22%2F%3E%3C%2Fsvg%3E")}.h3-ar[href*="/areas/succession/"]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22%231A4178%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2224%22%20r%3D%2210%22%2F%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2224%22%20r%3D%2210%22%2F%3E%3C%2Fsvg%3E")}.h3-ar[href*="/areas/security/"]::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22%231A4178%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2022h24v20H12z%22%2F%3E%3Cpath%20d%3D%22M17%2022v-6a7%207%200%200%201%2014%200v6%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2230.5%22%20r%3D%222.2%22%2F%3E%3Cpath%20d%3D%22M24%2032.7V36%22%2F%3E%3C%2Fsvg%3E")}
+.h3-etc{background:transparent!important;border:0!important;padding:0!important;display:grid!important;grid-template-columns:1fr 1fr;gap:20px!important;margin-top:20px!important}
+.h3-etc .r{display:block!important;background:var(--ap-bg);border-radius:20px;padding:28px 32px!important;border-top:0!important}
+:is(html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body section#net,html body section#process,html body .sec.soft,html body .sec.navy,html body section.h3-sec:not(#what):has(.h3-areas)) .h3-etc .r{background:#fff}
+.h3-etc b{display:block;font-size:14px!important;font-weight:700;color:var(--ap-ink)!important}
+.h3-etc p{margin-top:14px!important;font-size:15px!important;color:var(--ap-ink)!important;line-height:1.9!important}
+/* 사람들 상자·출처 칩·진행 순서 선 */
+html body .h3-who{background:var(--ap-bg)!important;border:0!important;border-radius:24px!important;box-shadow:none!important}
+html body .h3-who .h3-faces a{background:#fff!important}
+.h3-orgs i{background:var(--ap-bg)!important;border:0!important;border-radius:12px!important;color:var(--ap-ink)!important}.h3-orgs i.nw{color:var(--ap-g)!important}
+.h3-st{border-color:var(--ap-ln)!important}
+/* 숫자 칸 */
+.h3-nums a b,.h3-nums b{color:var(--ap-ink)!important;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif!important;font-weight:600!important;letter-spacing:-.03em}
+/* 단추: 모서리 12px 유지, 진한 단추 = 파랑 */
+.h3-btn,.btns a.btn,.v2b{border-radius:12px!important}
+.h3-shuf,.h3-ln{background:var(--ap-bg)!important;border:0!important;color:var(--ap-ac)!important;font-weight:600}
+:is(html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body section#net,html body section#process,html body .sec.soft,html body .sec.navy,html body section.h3-sec:not(#what):has(.h3-areas)) :is(.h3-shuf,.h3-ln){background:#fff!important}
+.nf button,.cf button,.cnf button,.sr-k button{background:var(--ap-bg)!important;border:0!important;color:var(--ap-ink)!important}
+.nf button.on,.cf button.on,.cnf button.on{background:var(--ap-ink)!important;color:#fff!important}
+/* 기본 가이드 단추 */
+.h3-gall .gk{background:none!important;color:var(--ap-g)!important;padding:0 6px 0 0!important}
+.h3-gall a{background:var(--ap-bg)!important;border:0!important;color:var(--ap-ink)!important}
+:is(html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body section#net,html body section#process,html body .sec.soft,html body .sec.navy,html body section.h3-sec:not(#what):has(.h3-areas)) .h3-gall a{background:#fff!important}
+.h3-gall a:hover{color:var(--ap-ac)!important}
+/* 글 쪽 */
+article .body{color:var(--ap-ink)}
+article .keysum,article .ctabox,article .srcbox,article .chk{background:var(--ap-bg)!important;border:0!important;border-radius:20px!important;box-shadow:none!important}
+article .body h2{border-left:0!important;padding-left:0!important;font-size:24px!important}
+article .hero{border-radius:20px!important;overflow:hidden}
+/* 바닥: 애플식 옅은 회색 */
+.v2ft{background:var(--ap-bg)!important;color:var(--ap-g)!important;border-top:1px solid var(--ap-ln)!important}
+.v2ft *{color:var(--ap-g)!important}
+.v2ft b,.v2ft strong,.v2ft .v2ft-tel{color:var(--ap-ink)!important}
+.v2ft a:hover{color:var(--ap-ink)!important;text-decoration:underline}
+.v2ft .lk,.v2ft .lk *,.ft .lk.lk.lk .wm .en{color:var(--ap-ink)!important}
+.v2ft img{filter:invert(1) brightness(.12)}
+/* 아래 고정 띠: 유리 + 두 단추 */
+.v2bar{background:rgba(255,255,255,.72)!important;-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 -1px 0 rgba(0,0,0,.08)!important;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px))!important;gap:8px}
+.v2bar a{border-radius:12px!important;border:0!important}
+.v2bar a:first-child{background:var(--ap-ac)!important;color:#fff!important}
+.v2bar .r,.v2bar a:last-child{background:var(--ap-ink)!important;color:#fff!important}
+@media (max-width:900px){.h3-areas{grid-template-columns:1fr 1fr!important}}
+@media (max-width:640px){
+ .h3-sec{padding-top:64px!important;padding-bottom:64px!important}
+ .h3-areas{grid-template-columns:1fr!important;gap:12px!important}
+ .h3-ar{min-height:0;padding:24px 22px!important;border-radius:18px!important;grid-template-rows:auto auto auto}
+ .h3-ar::before{position:absolute;right:18px;top:20px;width:44px;height:44px;margin:0;background-size:44px 44px}
+ .h3-ar i{grid-row:1} .h3-ar b{grid-row:1;padding-right:52px}
+ html body .h3-ar em{grid-row:2;font-size:20px!important;margin-top:8px!important;padding-right:56px!important}
+ html body .h3-ar b{padding-right:56px}
+ .h3-ar span{grid-row:3;padding-top:12px;font-size:14px!important}
+ .h3-etc{grid-template-columns:1fr} .h3-etc .r{padding:22px!important;border-radius:18px}
+}
