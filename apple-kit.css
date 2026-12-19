@@ -101,6 +101,46 @@ html body .h3-track .h3-punch{font-size:17px!important;margin-top:16px!important
 html body .h3-see{border-top-color:var(--ap-ln)!important}
 html body .h3-see small{color:var(--ap-g)!important}
 html body .h3-see li{background:var(--ap-bg)!important;border:0!important;color:var(--ap-ink)!important}
+/* 12/19 "글씨체도 너무 궁서체?" → 추천안: 명조는 각 쪽 맨 위 큰 제목(h1)·철학 문장·한자·서명만, 나머지는 고딕 */
+html body :where(*:not(svg *)),html body :where(*:not(svg *))::before,html body :where(*:not(svg *))::after{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif!important}
+html body :is(h2,h3){font-weight:700!important;letter-spacing:-.02em!important}
+html body :is(.h3-story li b,.h3-track li b,.h3-case .big,.case-num,.h3-nums b,.h3-nums strong,.h3-ar i,.h3-st i,.h3-st b){font-weight:700!important;letter-spacing:-.02em}
+html body :is(h1,h1 *,.vs-phil h2,.vs-phil h2 *,.ab-txt h2,.ab-txt h2 *,[lang="zh-Hant"],[lang="zh-Hant"] *,.ab-chain .nd,.ab-chain .nd *,.ab-sign b){font-family:'Nanum Myeongjo',serif!important}
+/* 12/19 소제목 = PC 40px · 휴대폰 30px 로 통일 */
+@media (min-width:1000px){html body :is(.h3-sec,.sec) h2{font-size:40px!important;line-height:1.25!important}}
+@media (max-width:640px){html body :is(.h3-sec,.sec) h2{font-size:30px!important;line-height:1.3!important}}
+/* 12/19 상담 쪽 상담 신청 칸: 검정 사진 → 옅은 회색 판 */
+html body #contact.contact.dk{background:var(--ap-bg)!important;color:var(--ap-ink)!important;margin-left:0!important;margin-right:0!important;border-radius:0!important;min-height:0!important;padding-top:96px!important;padding-bottom:96px!important}
+html body #contact.contact.dk::before,html body #contact.contact.dk::after{display:none!important}
+html body .contact.dk h2{color:var(--ap-ink)!important}
+html body #contact.contact.dk :is(.eyebrow,.muted,.lead){color:var(--ap-g)!important}
+html body .contact.dk .rows span.lb{color:var(--ap-ac)!important}
+html body .contact.dk :is(.ceasy a,.cinfo a,.cinfo,.rows){color:var(--ap-ink)!important}
+html body .contact.dk .btn.line{border-color:var(--ap-ln)!important;color:var(--ap-ink)!important;background:#fff!important}
+html body .contact.dk .btn.solid{background:var(--ap-ac)!important;border-color:var(--ap-ac)!important;color:#fff!important}
+html body .contact.dk :is(.cf-l,.cf-agree label){color:var(--ap-ink)!important}
+html body .contact.dk .cf-l small{color:var(--ap-g)!important}
+html body .contact.dk .cf-in{background-color:#fff!important;border:1px solid var(--ap-ln)!important;border-radius:12px!important;color:var(--ap-ink)!important}
+html body .contact.dk .cf-pv{background:#fff!important;border-color:var(--ap-ln)!important;border-radius:12px!important}
+html body .contact.dk .cf-msg.ok{color:var(--ap-ac)!important}html body .contact.dk .cf-msg.err{color:#C62E36!important}
+/* 12/19 비전 五連 판: 검정 → 옅은 회색 판(화면 끝까지) */
+html body .vs-five{background:var(--ap-bg)!important;color:var(--ap-ink)!important;margin-left:0!important;margin-right:0!important;border-radius:0!important}
+html body .vs-five .hd5 .eb2{color:var(--ap-g)!important}
+html body .vs-five .hd5 :is(.hj,h3){color:var(--ap-ink)!important}
+html body .vs-five .hd5 p{color:var(--ap-g)!important}
+html body .vs-rows li{border-top-color:var(--ap-ln)!important}html body .vs-rows li:last-child{border-bottom-color:var(--ap-ln)!important}
+html body .vs-rows :is(.n,.en,.hj i){color:var(--ap-ac)!important}
+html body .vs-rows .hj span{color:var(--ap-g)!important}
+html body .vs-rows .h{color:var(--ap-ink)!important}
+html body .vs-rows p{color:var(--ap-g)!important}
+/* 12/19 경영 브리핑 쪽: 맨 위 제목과 '이음파트너스 브리핑' 제목이 두 번 → 아래 것 숨기고 출처·글 수만 한 줄로 */
+html body .v3ph + #insights{padding-top:12px!important;min-height:0!important}
+html body .v3ph + #insights .ins-h .io-l,html body .v3ph + #insights .ins-h .io-r .muted{display:none!important}
+html body .v3ph + #insights .ins-h{display:block!important;margin-bottom:18px!important}
+html body .v3ph + #insights .ins-h .io-r{display:flex!important;flex-wrap:wrap;gap:6px 18px;align-items:center;max-width:none!important}
+html body .v3ph + #insights .ins-h .io-r p{margin:0!important}
+/* 12/19 브리핑 글: 제목 바로 아래 같은 제목 그림 카드는 화면에서만 숨김(공유 미리보기 그림은 그대로) */
+html body article>img.hero{display:none!important}
 @media (max-width:900px){.h3-areas{grid-template-columns:1fr 1fr!important}}
 @media (max-width:640px){
  .h3-sec{padding-top:64px!important;padding-bottom:64px!important}
