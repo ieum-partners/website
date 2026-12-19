@@ -76,6 +76,31 @@ article .hero{border-radius:20px!important;overflow:hidden}
 .v2bar a{border-radius:12px!important;border:0!important}
 .v2bar a:first-child{background:var(--ap-ac)!important;color:#fff!important}
 .v2bar .r,.v2bar a:last-child{background:var(--ap-ink)!important;color:#fff!important}
+/* 12/19 "이 검정부분도 다른방법 없나? 통일감이 없는데" → B안: 분야 쪽 숫자 칸 = 숫자마다 회색 타일 */
+html body .h3-story{background:transparent!important;color:var(--ap-ink)!important;padding:0!important;border-radius:0!important}
+html body .h3-story ol{gap:12px!important}
+html body .h3-story li{background:var(--ap-bg)!important;border:0!important;border-radius:20px!important;padding:24px 22px 22px!important}
+html body .h3-story li:before{display:none!important}
+html body .h3-story li small{color:var(--ap-g)!important}
+html body .h3-story li b{color:var(--ap-ink)!important;margin-top:10px!important}
+html body .h3-story li.hot b{color:#C62E36!important}
+html body .h3-story li span{color:var(--ap-g)!important;margin-top:10px!important}
+html body .h3-punch{border-top:0!important;padding:0!important;margin-top:22px!important;color:var(--ap-ink)!important;font-size:20px!important}
+html body .h3-snote{color:#86868B!important}
+html body .h3-snote a{color:var(--ap-ac)!important}
+/* 사업 리스크 쪽 두 칸(TRACK 1·2)도 같은 회색 카드로 */
+html body .h3-track{background:var(--ap-bg)!important;color:var(--ap-ink)!important;border-radius:20px!important}
+html body .h3-track .h3-tl2{color:var(--ap-ac)!important}
+html body .h3-track li{border-top-color:var(--ap-ln)!important}
+html body .h3-track li small{color:var(--ap-g)!important}
+html body .h3-track li b{color:var(--ap-ink)!important}
+html body .h3-track li.hot b{color:#C62E36!important}
+html body .h3-track li span{color:var(--ap-g)!important}
+html body .h3-track .h3-punch{font-size:17px!important;margin-top:16px!important}
+/* 분야 쪽 '이음이 함께 보는 것' 칩 = 테두리 없는 회색 */
+html body .h3-see{border-top-color:var(--ap-ln)!important}
+html body .h3-see small{color:var(--ap-g)!important}
+html body .h3-see li{background:var(--ap-bg)!important;border:0!important;color:var(--ap-ink)!important}
 @media (max-width:900px){.h3-areas{grid-template-columns:1fr 1fr!important}}
 @media (max-width:640px){
  .h3-sec{padding-top:64px!important;padding-bottom:64px!important}
