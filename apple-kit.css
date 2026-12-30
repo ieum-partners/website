@@ -1,10 +1,10 @@
 /* 이음파트너스 × 애플 스타일 층 — 12/19 시안
-   원칙: 흰 바탕 · 옅은 회색 판(#F5F7FA, 화면 끝까지) · 회색 판 위 흰 카드 / 흰 바탕 위 회색 카드
-   글자 = 검정 #1A1A1A · 보조 회색 #5F6875 · 강조 파랑 #14294B 은 단추·숫자·선 그림에만 */
-:root{--ap-ink:#1A1A1A;--ap-g:#5F6875;--ap-g2:#6B7482;--ap-ln:#DDE2EA;--ap-bg:#F5F7FA;--ap-ac:#14294B}
+   원칙: 흰 바탕 · 옅은 회색 판(#F5F5F7, 화면 끝까지) · 회색 판 위 흰 카드 / 흰 바탕 위 회색 카드
+   글자 = 검정 #1A1A1A · 보조 회색 #6E6E73 · 강조 파랑 #14294B 은 단추·숫자·선 그림에만 */
+:root{--ap-ink:#1A1A1A;--ap-g:#6E6E73;--ap-g2:#76767B;--ap-ln:#D2D2D7;--ap-bg:#F5F5F7;--ap-ac:#14294B}
 html{-webkit-font-smoothing:antialiased}
 body,.h3,.wrap,article,.v2ft,.hd{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif!important}
-.h3{color:var(--ap-ink)!important;--ink:#1A1A1A;--g:#5F6875;--ln:#E9EDF3}
+.h3{color:var(--ap-ink)!important;--ink:#1A1A1A;--g:#6E6E73;--ln:#E8E8ED}
 /* 머리 띠: 반투명 유리 */
 .hd{background:rgba(255,255,255,.72)!important;-webkit-backdrop-filter:saturate(180%) blur(20px)!important;backdrop-filter:saturate(180%) blur(20px)!important;border-bottom:1px solid rgba(0,0,0,.08)!important;box-shadow:none!important}
 .hd.tr{background:transparent!important;border-bottom-color:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
@@ -31,7 +31,7 @@ html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body sect
 .h3-areas{gap:20px!important}
 .h3-ar{display:grid!important;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto 1fr;column-gap:8px;align-content:stretch;padding:34px 32px!important;min-height:300px;position:relative;color:var(--ap-ink)!important}
 .h3-ar::before{content:"";grid-column:1/-1;grid-row:1;width:56px;height:56px;margin:0 0 20px;background-repeat:no-repeat;background-size:56px 56px}
-.h3-ar i{grid-column:1;grid-row:2;align-self:baseline;font-size:16px!important;color:var(--ap-ac)!important}
+.h3-ar i{grid-column:1;grid-row:2;align-self:baseline;font-size:16px!important;color:#1A1A1A!important}
 .h3-ar b{grid-column:2;grid-row:2;align-self:baseline;margin:0!important;font-size:14px!important;font-weight:700!important;color:var(--ap-ink)!important}
 .h3-ar em{grid-column:1/-1;grid-row:3;display:block!important;margin:10px 0 0!important;padding:0!important;font-style:normal;font-size:24px!important;line-height:1.32!important;font-weight:700!important;letter-spacing:-.025em;color:var(--ap-ink)!important}
 .h3-ar span{grid-column:1/-1;grid-row:4;align-self:end;margin:0!important;padding-top:20px;font-size:14.5px!important;line-height:1.6!important;color:var(--ap-g)!important}
@@ -50,7 +50,7 @@ html body .h3-who .h3-faces a{background:#fff!important}
 .h3-nums a b,.h3-nums b{color:var(--ap-ink)!important;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif!important;font-weight:600!important;letter-spacing:-.03em}
 /* 단추: 모서리 12px 유지, 진한 단추 = 파랑 */
 .h3-btn,.btns a.btn,.v2b{border-radius:12px!important}
-.h3-shuf,.h3-ln{background:var(--ap-bg)!important;border:0!important;color:var(--ap-ac)!important;font-weight:600}
+.h3-shuf,.h3-ln{background:var(--ap-bg)!important;border:0!important;color:#1A1A1A!important;font-weight:600}
 :is(html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body section#net,html body section#process,html body .sec.soft,html body .sec.navy,html body section.h3-sec:not(#what):has(.h3-areas)) :is(.h3-shuf,.h3-ln){background:#fff!important}
 .nf button,.cf button,.cnf button,.sr-k button{background:var(--ap-bg)!important;border:0!important;color:var(--ap-ink)!important}
 .nf button.on,.cf button.on,.cnf button.on{background:var(--ap-ink)!important;color:#fff!important}
@@ -58,7 +58,7 @@ html body .h3-who .h3-faces a{background:#fff!important}
 .h3-gall .gk{background:none!important;color:var(--ap-g)!important;padding:0 6px 0 0!important}
 .h3-gall a{background:var(--ap-bg)!important;border:0!important;color:var(--ap-ink)!important}
 :is(html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body section#net,html body section#process,html body .sec.soft,html body .sec.navy,html body section.h3-sec:not(#what):has(.h3-areas)) .h3-gall a{background:#fff!important}
-.h3-gall a:hover{color:var(--ap-ac)!important}
+.h3-gall a:hover{color:#1A1A1A!important}
 /* 글 쪽 */
 article .body{color:var(--ap-ink)}
 article .keysum,article .ctabox,article .srcbox,article .chk{background:var(--ap-bg)!important;border:0!important;border-radius:20px!important;box-shadow:none!important}
@@ -86,11 +86,11 @@ html body .h3-story li b{color:var(--ap-ink)!important;margin-top:10px!important
 html body .h3-story li.hot b{color:#C62E36!important}
 html body .h3-story li span{color:var(--ap-g)!important;margin-top:10px!important}
 html body .h3-punch{border-top:0!important;padding:0!important;margin-top:22px!important;color:var(--ap-ink)!important;font-size:20px!important}
-html body .h3-snote{color:#6B7482!important}
-html body .h3-snote a{color:var(--ap-ac)!important}
+html body .h3-snote{color:#76767B!important}
+html body .h3-snote a{color:#1A1A1A!important}
 /* 사업 리스크 쪽 두 칸(TRACK 1·2)도 같은 회색 카드로 */
 html body .h3-track{background:var(--ap-bg)!important;color:var(--ap-ink)!important;border-radius:20px!important}
-html body .h3-track .h3-tl2{color:var(--ap-ac)!important}
+html body .h3-track .h3-tl2{color:#1A1A1A!important}
 html body .h3-track li{border-top-color:var(--ap-ln)!important}
 html body .h3-track li small{color:var(--ap-g)!important}
 html body .h3-track li b{color:var(--ap-ink)!important}
@@ -114,7 +114,7 @@ html body #contact.contact.dk{background:var(--ap-bg)!important;color:var(--ap-i
 html body #contact.contact.dk::before,html body #contact.contact.dk::after{display:none!important}
 html body .contact.dk h2{color:var(--ap-ink)!important}
 html body #contact.contact.dk :is(.eyebrow,.muted,.lead){color:var(--ap-g)!important}
-html body .contact.dk .rows span.lb{color:var(--ap-ac)!important}
+html body .contact.dk .rows span.lb{color:#1A1A1A!important}
 html body .contact.dk :is(.ceasy a,.cinfo a,.cinfo,.rows){color:var(--ap-ink)!important}
 html body .contact.dk .btn.line{border-color:var(--ap-ln)!important;color:var(--ap-ink)!important;background:#fff!important}
 html body .contact.dk .btn.solid{background:var(--ap-ac)!important;border-color:var(--ap-ac)!important;color:#fff!important}
@@ -122,28 +122,28 @@ html body .contact.dk :is(.cf-l,.cf-agree label){color:var(--ap-ink)!important}
 html body .contact.dk .cf-l small{color:var(--ap-g)!important}
 html body .contact.dk .cf-in{background-color:#fff!important;border:1px solid var(--ap-ln)!important;border-radius:12px!important;color:var(--ap-ink)!important}
 html body .contact.dk .cf-pv{background:#fff!important;border-color:var(--ap-ln)!important;border-radius:12px!important}
-html body .contact.dk .cf-msg.ok{color:var(--ap-ac)!important}html body .contact.dk .cf-msg.err{color:#C62E36!important}
+html body .contact.dk .cf-msg.ok{color:#1A1A1A!important}html body .contact.dk .cf-msg.err{color:#C62E36!important}
 /* 12/19 상담 쪽 자가진단 결과 칸: 원래 검정 판용 흰 글씨였음 → 회색 판에 맞는 글자색으로 */
 html body #check .ck-res{border:0!important;box-shadow:none!important}
 html body #check .ck-i input:checked+.ck-b{background:var(--ap-ac)!important;border-color:var(--ap-ac)!important}
 html body #check .ck-i input:checked+.ck-b:after{border-color:#fff!important}
 html body #check .ck-res:has(.ck-top){background:var(--ap-bg)!important;border:0!important;box-shadow:none!important}
 html body #check .ck-res:has(.ck-top) .ck-n{color:var(--ap-ink)!important}
-html body #check .ck-res:has(.ck-top) .ck-n b{color:var(--ap-ac)!important}
+html body #check .ck-res:has(.ck-top) .ck-n b{color:#1A1A1A!important}
 html body #check .ck-res:has(.ck-top) .ck-msg{color:var(--ap-g)!important}
 html body #check .ck-res:has(.ck-top) .ck-f li{background:#fff!important;border:0!important;border-radius:12px!important;color:var(--ap-ink)!important}
 html body #check .ck-res:has(.ck-top) .ck-rl a{color:var(--ap-ink)!important;border-bottom-color:var(--ap-ln)!important}
-html body #check .ck-res:has(.ck-top) .ck-rl a:hover{color:var(--ap-ac)!important}
+html body #check .ck-res:has(.ck-top) .ck-rl a:hover{color:#1A1A1A!important}
 html body #check .ck-res:has(.ck-top) .ck-rl small{color:var(--ap-g2)!important}
 html body #check .ck-res:has(.ck-top) .ck-cta span{color:var(--ap-g)!important}
 html body #check .ck-res:has(.ck-top) .ck-go{background:var(--ap-ac)!important;color:#fff!important;border-radius:12px!important}
 html body #check .ck-res:has(.ck-top) .ck-go:hover{background:#0E1F3A!important}
-html body #contact .cf-full{color:var(--ap-ac)!important}
+html body #contact .cf-full{color:#1A1A1A!important}
 html body .sr-k span{color:var(--ap-g)!important}
 /* 12/19 마우스 올림: 브리핑 쪽 채널 카드(원래 검정으로 바뀌던 것) = 회색 그대로, 글자는 진하게 */
 html body a.chc:hover,html body a.chc:hover .chn{color:var(--ap-ink)!important}
 html body a.chc:hover .chd{color:var(--ap-g)!important}
-html body a.chc:hover .chi{color:var(--ap-ac)!important}
+html body a.chc:hover .chi{color:#1A1A1A!important}
 html body #channels a.chc:hover{border-color:var(--ap-ln)!important}
 /* 사례·만화 '영상 보기' 단추: 검정으로 바뀔 때 ▶ 가 파랑이라 안 보임 → 흰색 */
 html body :is(.tn-v,.vb):hover i{color:#fff!important}
@@ -158,7 +158,7 @@ html body .vs-five .hd5 .eb2{color:var(--ap-g)!important}
 html body .vs-five .hd5 :is(.hj,h3){color:var(--ap-ink)!important}
 html body .vs-five .hd5 p{color:var(--ap-g)!important}
 html body .vs-rows li{border-top-color:var(--ap-ln)!important}html body .vs-rows li:last-child{border-bottom-color:var(--ap-ln)!important}
-html body .vs-rows :is(.n,.en,.hj i){color:var(--ap-ac)!important}
+html body .vs-rows :is(.n,.en,.hj i){color:#1A1A1A!important}
 html body .vs-rows .hj span{color:var(--ap-g)!important}
 html body .vs-rows .h{color:var(--ap-ink)!important}
 html body .vs-rows p{color:var(--ap-g)!important}
@@ -210,5 +210,5 @@ html body .mnav .mn-sl a.tp1{margin-top:6px;padding-top:15px;border-top:1px soli
 .nf button::before,.cf button::before{width:7px;height:7px;margin-right:6px}
 .nf button.on::before,.cf button.on::before{box-shadow:0 0 0 1.5px #fff}
 .idot{display:inline-block;flex:none;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:middle;position:relative;top:-1px;background:var(--dc)}
-.idot-key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:16px 0 0;font-size:13.5px;color:#5F6875}
+.idot-key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:16px 0 0;font-size:13.5px;color:#6E6E73}
 .idot-key span{display:inline-flex;align-items:center}
