@@ -1,13 +1,13 @@
-/* 12/30: 명함 색(먹 #1A1A1A · 회색 #767676 · 옅은 회색 #F1F1F1/#E9E9E9) + 제목 크게·크기 여섯 가지. 빨강은 손해 숫자만 */
-:root{--cd-k:#1A1A1A;--cd-g:#6B6B6B;--cd-p:#F1F1F1;--cd-bar:#E9E9E9;--cd-w:#fff;--cd-red:#C62E36;
---ap-ink:#1A1A1A;--ap-g:#6B6B6B;--ap-g2:#6B6B6B;--ap-ln:#DEDEDE;--ap-bg:#F1F1F1;--ap-ac:#1A1A1A;
+/* 12/30 저녁: 깊은 남색 #14294B(단추·큰 숫자·제목·어두운 칸) + 명함의 먹·옅은 회색 판·도장 + 제목 크게·크기 여섯 가지. 빨강은 손해 숫자만 */
+:root{--cd-k:#1A1A1A;--cd-nv:#14294B;--cd-g:#5F6875;--cd-p:#F5F7FA;--cd-bar:#E9EDF3;--cd-w:#fff;--cd-red:#C62E36;
+--ap-ink:#1A1A1A;--ap-g:#5F6875;--ap-g2:#5F6875;--ap-ln:#DDE2EA;--ap-bg:#F5F7FA;--ap-ac:#14294B;
 --cd-t1:64px;--cd-t2:48px;--cd-t3:24px;--cd-t4:17px;--cd-t5:14px;--cd-n:104px}
 @media(max-width:820px){:root{--cd-t1:40px;--cd-t2:34px;--cd-t3:21px;--cd-t4:16px;--cd-t5:14px;--cd-n:72px}}
 html body main.h3{background:var(--cd-w)!important;color:var(--cd-k)!important}
 html body main.h3 .h3-w{max-width:1180px!important}
 html body main.h3 section.h3-sec{position:relative!important;overflow:hidden!important;padding:136px 0!important;border:0!important;background:var(--cd-w)!important}
 html body main.h3 section.h3-sec>.h3-w{position:relative!important;z-index:1}
-html body main.h3 section#real,html body main.h3 section#h3contact{background:var(--cd-k)!important}
+html body main.h3 section#real,html body main.h3 section#h3contact{background:var(--cd-nv)!important}
 html body main.h3 section#how,html body main.h3 section.h3-soft,html body main.h3 section.h3-dk:not(#real):not(#h3contact){background:var(--cd-p)!important}
 /* 제목: 옅은 첫 줄 + 굵은 둘째 줄 */
 html body main.h3 .h3-eb{font-size:var(--cd-t5)!important;letter-spacing:.22em!important;font-weight:600!important;color:var(--cd-g)!important;margin:0 0 22px!important}
@@ -18,11 +18,11 @@ html body main.h3 .h3-head{display:block!important}
 html body main.h3 .h3-c,html body main.h3 .h3-c *{text-align:left!important}
 /* 어두운 칸 */
 html body main.h3 :is(#real,#h3contact) h2{color:#fff!important}
-html body main.h3 :is(#real,#h3contact) h2 .k1{color:#9A9A9A!important}
+html body main.h3 :is(#real,#h3contact) h2 .k1{color:#858E9C!important}
 html body main.h3 :is(#real,#h3contact) :is(.h3-eb,.h3-lead,.h3-note){color:#A6A6A6!important}
 /* 명함의 큰 도장(그림은 CSS 안에) */
 html body main#main.h3 section#what::before,html body main#main.h3 section#h3contact::before{content:""!important;display:block!important;position:absolute!important;z-index:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%23F1F1F1%22/%3E%3Cg fill=%22none%22 stroke=%22%23FFFFFF%22 stroke-width=%223.6%22%3E%3Ccircle cx=%2266%22 cy=%2236%22 r=%2211%22/%3E%3Ccircle cx=%2222%22 cy=%2272%22 r=%2210%22/%3E%3Cpath d=%22M42 54H102M42 14V88M54 66H82V86H54Z%22/%3E%3C/g%3E%3C/svg%3E") no-repeat center/contain!important;width:620px;height:620px;right:-150px;top:-190px;left:auto;bottom:auto;opacity:1!important;border:0!important;border-radius:0!important}
-html body main#main.h3 section#h3contact::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%23232323%22/%3E%3Cg fill=%22none%22 stroke=%22%231A1A1A%22 stroke-width=%223.6%22%3E%3Ccircle cx=%2266%22 cy=%2236%22 r=%2211%22/%3E%3Ccircle cx=%2222%22 cy=%2272%22 r=%2210%22/%3E%3Cpath d=%22M42 54H102M42 14V88M54 66H82V86H54Z%22/%3E%3C/g%3E%3C/svg%3E")!important;width:760px;height:760px;right:-250px;top:-150px}
+html body main#main.h3 section#h3contact::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%231D3660%22/%3E%3Cg fill=%22none%22 stroke=%22%2314294B%22 stroke-width=%223.6%22%3E%3Ccircle cx=%2266%22 cy=%2236%22 r=%2211%22/%3E%3Ccircle cx=%2222%22 cy=%2272%22 r=%2210%22/%3E%3Cpath d=%22M42 54H102M42 14V88M54 66H82V86H54Z%22/%3E%3C/g%3E%3C/svg%3E")!important;width:760px;height:760px;right:-250px;top:-150px}
 @media(max-width:820px){html body main#main.h3 section#what::before{width:300px;height:300px;right:-120px;top:-90px}html body main#main.h3 section#h3contact::before{width:420px;height:420px;right:-170px;top:-130px}}
 /* 첫 화면 */
 html body #v2hero .v2h-bg{filter:saturate(.25) brightness(.92)!important}
@@ -42,7 +42,7 @@ html body main.h3 a.h3-ar>i{grid-column:1!important;border-radius:12px 0 0 12px!
 html body main.h3 a.h3-ar>b{grid-column:2!important;border-radius:0 12px 12px 0!important;padding:0 18px 0 4px!important;color:var(--cd-k)!important;font-weight:700!important;letter-spacing:-.02em!important}
 html body main.h3 a.h3-ar>em{display:block!important;min-height:0!important;align-self:start!important;order:0!important;grid-row:2!important;grid-column:1/-1!important;margin:24px 0 0!important;padding:0 18px!important;font-size:var(--cd-t3)!important;line-height:1.42!important;font-weight:700!important;letter-spacing:-.03em!important;color:var(--cd-k)!important;font-style:normal!important;border:0!important;background:none!important;word-break:keep-all}
 html body main.h3 a.h3-ar>span{display:block!important;min-height:0!important;align-self:start!important;order:0!important;grid-row:3!important;grid-column:1/-1!important;margin:14px 0 0!important;padding:0 18px!important;font-size:var(--cd-t5)!important;line-height:1.75!important;color:var(--cd-g)!important;border:0!important;word-break:keep-all}
-html body main.h3 a.h3-ar:hover>i,html body main.h3 a.h3-ar:hover>b{background:var(--cd-k)!important;color:#fff!important}
+html body main.h3 a.h3-ar:hover>i,html body main.h3 a.h3-ar:hover>b{background:var(--cd-nv)!important;color:#fff!important}
 html body main.h3 .idot-key{display:none!important}
 html body main.h3 .h3-base{margin:104px 0 0!important;padding:0!important;border:0!important}
 html body main.h3 .h3-bh{font-size:var(--cd-t3)!important;font-weight:700!important;letter-spacing:-.03em!important;color:var(--cd-k)!important;margin:0 0 24px!important}
@@ -111,16 +111,16 @@ html body main#main.h3 .h3-nw{background:#fff!important;border:0!important;borde
 html body main.h3 .h3-nw small{font-size:var(--cd-t5)!important;color:var(--cd-g)!important;font-weight:500!important}
 html body main.h3 .h3-nw b{font-size:var(--cd-t4)!important;line-height:1.6!important;color:var(--cd-k)!important;margin-top:12px!important;word-break:keep-all;display:-webkit-box!important;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 html body main.h3 .h3-btn{font-size:var(--cd-t4)!important}
-html body main.h3 .h3-ch{background:var(--cd-k)!important;color:#fff!important}
+html body main.h3 .h3-ch{background:var(--cd-nv)!important;color:#fff!important}
 html body main.h3 .h3-ln{background:#fff!important;color:var(--cd-k)!important}
 /* 상담 */
 html body main.h3 .h3-note{font-size:var(--cd-t5)!important;line-height:1.7!important}
 html body main.h3 .h3-cta3 a{font-size:var(--cd-t4)!important;font-weight:700!important;border:0!important;border-radius:12px!important;box-shadow:none!important}
 html body main.h3 .h3-cta3 a.a1{background:#fff!important;color:var(--cd-k)!important}
-html body main.h3 .h3-cta3 a.a2,html body main.h3 .h3-cta3 a.a3{background:#333!important;color:#fff!important}
+html body main.h3 .h3-cta3 a.a2,html body main.h3 .h3-cta3 a.a3{background:rgba(255,255,255,.13)!important;color:#fff!important}
 /* 아래 고정 띠 · 바닥 */
-html body .v2bar a.l{background:var(--cd-k)!important;color:#fff!important}
-html body .v2bar a.r{background:#fff!important;color:var(--cd-k)!important;box-shadow:inset 0 0 0 1px #DEDEDE!important}
+html body .v2bar a.l{background:var(--cd-nv)!important;color:#fff!important}
+html body .v2bar a.r{background:#fff!important;color:var(--cd-k)!important;box-shadow:inset 0 0 0 1px #DDE2EA!important}
 html body .v2bar a.r *{color:var(--cd-k)!important}
 html body .v2ft{background:var(--cd-w)!important;border:0!important}
 @media(max-width:820px){
@@ -155,7 +155,7 @@ html body main#main.h3 section#real .h3-case .big.sm{font-size:34px!important}
 }
 @media(min-width:1000px){html body main#main.h3 section#real .h3-toon img{height:210px!important}}
 html body main#main.h3 section#real .swd,html body main#main.h3 section#real .swd *{background-color:transparent}
-html body main#main.h3 section#real .swd i{background:#6B6B6B!important}
+html body main#main.h3 section#real .swd i{background:#5F6875!important}
 html body main#main.h3 section#real .swd i.on{background:#fff!important}
 @media(min-width:1000px) and (max-width:1239px){html body main#main.h3 section#real .h3-rail>.h3-case:first-child>.big.sm{font-size:80px!important}}
 @media(max-width:380px){html body main#main.h3 section#real .h3-case .big.sm{font-size:30px!important}}
@@ -190,7 +190,7 @@ html body main.h3:not(#main) section:not(.h3-dk):not(.h3-soft) .h3-ln{background
 html body main.h3:not(#main) .h3-aq{font-size:24px!important;letter-spacing:-.03em!important;color:var(--cd-k)!important}
 @media(max-width:820px){html body main.h3:not(#main) .h3-aq{font-size:20px!important}}
 /* 브리핑·사례·상담 */
-html body section#dart#dart{background:#F5F5F5!important;border-radius:0!important;margin:0!important;max-width:none!important}
+html body section#dart#dart{background:var(--cd-p)!important;border-radius:0!important;margin:0!important;max-width:none!important}
 html body #dart#dart .dt-kind span{background:var(--cd-bar)!important;color:var(--cd-k)!important;border-color:transparent!important}
 html body #dart#dart .dt-card{border:0!important;box-shadow:none!important;border-radius:20px!important}
 html body #dart#dart .dt-fig{background:#fff!important}
@@ -209,10 +209,51 @@ html body footer.ft{clear:both}
 html body .gall a:not(#_),html body .tn-v:not(#_),html body .n-cards:not(#_),html body .nguide .gb:not(#_){background:var(--cd-p)!important;color:var(--cd-k)!important;border-color:transparent!important;box-shadow:none!important}
 html body #dart#dart .gall a:not(#_),html body .nguide .gb:not(#_){background:#fff!important}
 html body .gall .gk:not(#_){background:none!important;color:var(--cd-g)!important;padding-left:0!important;font-weight:600!important}
-@media(hover:hover){html body .gall a:hover:not(#_),html body .tn-v:hover:not(#_),html body .n-cards:hover:not(#_),html body .nguide:hover .gb:not(#_){background:var(--cd-k)!important;color:#fff!important}}
+@media(hover:hover){html body .gall a:hover:not(#_),html body .tn-v:hover:not(#_),html body .n-cards:hover:not(#_),html body .nguide:hover .gb:not(#_){background:var(--cd-nv)!important;color:#fff!important}}
 /* 흐린 작은 글씨 */
 html body :is(.h3-snote,.gf-n,.p-src,p.src,p.src a,.gf-stair-x small,.gf-gift .m,.what small,.ln .tx small):not(#_){color:var(--cd-g)!important}
-html body #srch mark{background:#E9E9E9!important;color:var(--cd-k)!important}
+html body #srch mark{background:var(--cd-bar)!important;color:var(--cd-k)!important}
 html body #srch#srch a{border-left-color:transparent!important}
 /* 첫 화면에서 펼친 메뉴: 뒤 제목이 비치지 않게 */
-html body .hd.mega.trm:not(#_)::after{background:rgba(20,20,20,.95)!important}
+html body .hd.mega.trm:not(#_)::after{background:rgba(13,25,47,.97)!important}
+/* ===== 밝게 (12/30 저녁 "너무 칙칙한건 아니야?") ===== */
+/* 첫 화면: 야경 색 되살리고 덮개를 옅게 */
+html body #v2hero :is(.v2h-q,.v2h-txt):not(#_){color:rgba(255,255,255,.92)!important}
+/* 실제 사례: 검은 칸 → 밝은 칸 */
+html body main#main.h3 section#real:not(#_){background:var(--cd-p)!important}
+html body main#main.h3 section#real:not(#_) h2{color:var(--cd-k)!important}
+html body main#main.h3 section#real:not(#_) h2 .k1{color:#858E9C!important}
+html body main#main.h3 section#real:not(#_) :is(.h3-eb,.h3-lead,.h3-note){color:var(--cd-g)!important}
+html body main#main.h3 section#real:not(#_) .h3-case{background:#fff!important;color:var(--cd-k)!important}
+html body main#main.h3 section#real:not(#_) .h3-case .big{color:var(--cd-red)!important}
+html body main#main.h3 section#real:not(#_) .h3-case .t{color:var(--cd-k)!important}
+html body main#main.h3 section#real:not(#_) .h3-case :is(.tag,.bs,.q){color:var(--cd-g)!important}
+html body main#main.h3 section#real:not(#_) .h3-shuf{background:var(--cd-nv)!important;color:#fff!important}
+html body main#main.h3 section#real:not(#_) .h3-tl{color:var(--cd-k)!important}
+html body main#main.h3 section#real:not(#_) .swd i{background:#CFCFCF!important}
+html body main#main.h3 section#real:not(#_) .swd i.on{background:var(--cd-nv)!important}
+@media(min-width:821px){html body main#main.h3 section#real:not(#_) .h3-rail>.h3-case:first-child{background:none!important}}
+/* ===== 깊은 남색 (12/30 저녁 "고급스러운 느낌과 신뢰가 가는 느낌") ===== */
+html body main.h3 a.h3-ar:not(#_)>i{color:var(--cd-nv)!important}
+html body main.h3 a.h3-ar:not(#_):hover>i,html body main.h3 a.h3-ar:not(#_):hover>b{background:var(--cd-nv)!important;color:#fff!important}
+html body main#main.h3 section#h3contact:not(#_){background:var(--cd-nv)!important}
+html body main#main.h3 section#real:not(#_) .h3-shuf{background:var(--cd-nv)!important}
+html body main.h3 :is(.h3-nums b,.h3-st>b):not(#_){color:var(--cd-nv)!important}
+html body main.h3:not(#main) h1:not(#_),html body .v3ph h1:not(#_){color:var(--cd-nv)!important}
+html body :is(.h3-eb,.eyebrow,.v3ph .eb):not(#_){color:#5A6B86!important}
+html body #h3contact#h3contact .h3-eb:not(#_){color:#A9B7CD!important}
+html body :is(.nf button.on,.cf button.on,.cnf button.on,.nf .on,.cf .on,.dt-more,.dt-btns a,.btn.solid,.cc-more,.toon-all,.ck-go):not(#_){background:var(--cd-nv)!important;border-color:var(--cd-nv)!important;color:#fff!important}
+html body .v2bar a.l:not(#_){background:var(--cd-nv)!important}
+html body #v2hero .v2h-bg:not(#_){filter:saturate(1) brightness(1.06)!important}
+html body #v2hero .v2h-ov:not(#_){background:linear-gradient(90deg,rgba(11,20,38,.72) 0%,rgba(11,20,38,.38) 50%,rgba(11,20,38,.05) 100%),linear-gradient(0deg,rgba(11,20,38,.5),rgba(11,20,38,0) 46%)!important}
+html body article a:has(>div>.t):not(#_),html body .body a:has(>div>.t):not(#_){background:var(--cd-nv)!important}
+html body main.h3:not(#main) :is(.h3-track,.h3-story li,.h3-gg,.h3-tp,.h3-see li):not(#_){background:var(--cd-p)!important}
+html body section#dart#dart:not(#_){background:var(--cd-p)!important}
+html body main.h3:not(#main) a[href*="pf.kakao"]:not(#_){background:var(--cd-nv)!important}
+html body .mnav .mn-g ul:not(#_),html body .mnav .mn-g[open]>:not(summary):not(#_){background:var(--cd-p)!important}
+html body .hd.mega.trm:not(#_){background:rgba(13,25,47,.97)!important}
+html body .ex .bar .f.g:not(#_){color:var(--cd-nv)!important}
+html body article p small:not(#_){color:var(--cd-g)!important}
+
+html body main#main.h3 section#h3contact:not(#_) h2 .k1{color:#AEBBD0!important}
+html body main#main.h3 section#h3contact:not(#_) :is(.h3-eb,.h3-lead,.h3-note){color:#B4C0D4!important}
