@@ -344,3 +344,5 @@ html body article .body:not(#_)>table th{color:#6E6E73!important}
 html body article .body:not(#_) .keysum p.kt{color:#8F6226!important}html body article .body:not(#_) .keysum p::before{color:#BD8D4B!important}
 html body article .body:not(#_) .chk li::before{border-color:#BD8D4B!important}
 html body article .body:not(#_)>:is(p,ul,ol,table) a{color:inherit!important;text-decoration-color:#BD8D4B!important}
+/* 1/1 글 속 빨강 = 한 편에 한 곳, 실형·벌금·추징만(loss_red.py) */
+html body article .ls:not(#_):not(#_):not(#_){font-style:normal;color:#C62E36!important}
