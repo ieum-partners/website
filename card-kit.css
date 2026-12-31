@@ -1,6 +1,6 @@
-/* 12/30 밤: 색표 = 바탕 #F5F5F7 · 칸 흰색 · 글씨 먹 #1A1A1A/회색 #6E6E73 · 남색 #14294B 단추만 · 빨강 손해만 + 명함의 먹·옅은 회색 판·도장 + 제목 크게·크기 여섯 가지. 빨강은 손해 숫자만 */
-:root{--cd-k:#1A1A1A;--cd-nv:#14294B;--cd-g:#6E6E73;--cd-p:#F5F5F7;--cd-bar:#EBEBEE;--cd-w:#fff;--cd-red:#C62E36;
---ap-ink:#1A1A1A;--ap-g:#6E6E73;--ap-g2:#6E6E73;--ap-ln:#DEDEE2;--ap-bg:#F5F5F7;--ap-ac:#14294B;
+/* 12/30 밤: 색표 = 바탕 #F5F5F7 · 칸 흰색 · 글씨 먹 #1A1A1A/회색 #6E6E73 · 차콜 #2A2A2A(명함 뒷면) 단추·맨 아래 · 빨강 손해만 + 명함의 먹·옅은 회색 판·도장 + 제목 크게·크기 여섯 가지. 빨강은 손해 숫자만 */
+:root{--cd-k:#1A1A1A;--cd-nv:#2A2A2A;--cd-g:#6E6E73;--cd-p:#F5F5F7;--cd-bar:#EBEBEE;--cd-w:#fff;--cd-red:#C62E36;
+--ap-ink:#1A1A1A;--ap-g:#6E6E73;--ap-g2:#6E6E73;--ap-ln:#DEDEE2;--ap-bg:#F5F5F7;--ap-ac:#2A2A2A;
 --cd-t1:64px;--cd-t2:48px;--cd-t3:24px;--cd-t4:17px;--cd-t5:14px;--cd-n:104px}
 @media(max-width:820px){:root{--cd-t1:40px;--cd-t2:34px;--cd-t3:21px;--cd-t4:16px;--cd-t5:14px;--cd-n:72px}}
 html body main.h3{background:var(--cd-w)!important;color:var(--cd-k)!important}
@@ -22,7 +22,7 @@ html body main.h3 :is(#real,#h3contact) h2 .k1{color:#8E8E93!important}
 html body main.h3 :is(#real,#h3contact) :is(.h3-eb,.h3-lead,.h3-note){color:#A6A6A6!important}
 /* 명함의 큰 도장(그림은 CSS 안에) */
 html body main#main.h3 section#what::before,html body main#main.h3 section#h3contact::before{content:""!important;display:block!important;position:absolute!important;z-index:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%23F1F1F1%22/%3E%3Cg fill=%22none%22 stroke=%22%23FFFFFF%22 stroke-width=%223.6%22%3E%3Ccircle cx=%2266%22 cy=%2236%22 r=%2211%22/%3E%3Ccircle cx=%2222%22 cy=%2272%22 r=%2210%22/%3E%3Cpath d=%22M42 54H102M42 14V88M54 66H82V86H54Z%22/%3E%3C/g%3E%3C/svg%3E") no-repeat center/contain!important;width:620px;height:620px;right:-150px;top:-190px;left:auto;bottom:auto;opacity:1!important;border:0!important;border-radius:0!important}
-html body main#main.h3 section#h3contact::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%231D3660%22/%3E%3Cg fill=%22none%22 stroke=%22%2314294B%22 stroke-width=%223.6%22%3E%3Ccircle cx=%2266%22 cy=%2236%22 r=%2211%22/%3E%3Ccircle cx=%2222%22 cy=%2272%22 r=%2210%22/%3E%3Cpath d=%22M42 54H102M42 14V88M54 66H82V86H54Z%22/%3E%3C/g%3E%3C/svg%3E")!important;width:760px;height:760px;right:-250px;top:-150px}
+html body main#main.h3 section#h3contact::before{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%23343434%22/%3E%3Cg fill=%22none%22 stroke=%22%232A2A2A%22 stroke-width=%223.6%22%3E%3Ccircle cx=%2266%22 cy=%2236%22 r=%2211%22/%3E%3Ccircle cx=%2222%22 cy=%2272%22 r=%2210%22/%3E%3Cpath d=%22M42 54H102M42 14V88M54 66H82V86H54Z%22/%3E%3C/g%3E%3C/svg%3E")!important;width:760px;height:760px;right:-250px;top:-150px}
 @media(max-width:820px){html body main#main.h3 section#what::before{width:300px;height:300px;right:-120px;top:-90px}html body main#main.h3 section#h3contact::before{width:420px;height:420px;right:-170px;top:-130px}}
 /* 첫 화면 */
 html body #v2hero .v2h-bg{filter:saturate(.25) brightness(.92)!important}
@@ -291,3 +291,12 @@ html body .h3-case:not(#_):not(#_) .big.nk,html body .ax-c:not(#_) strong.nk{col
 /* 12/31 "여기도 3개만 나오게 하고 화살표는 유지" → 사례 칸은 세 장이 딱 맞게, 화살표는 세 장씩 */
 @media(min-width:821px){.ax-r{margin:0 calc(var(--p) - 12px);padding:4px 12px 24px;scroll-padding-left:12px}.ax-r .ax-c,.ax-r .ax-d,.ax-r .ax-t{flex:0 0 calc((100% - 44px)/3)}.ax-r .ax-c strong{white-space:nowrap}}
 @media(min-width:821px) and (max-width:1259px){.ax-r .ax-c{padding:26px 22px 0}.ax-r .ax-c>img{width:calc(100% + 44px);margin-inline:-22px}.ax-r .ax-c strong{font-size:clamp(25px,3.45vw,44px)}.ax-r .ax-c b{font-size:clamp(18px,1.85vw,22px)}}
+/* 1/1 명함 맞춤: 맨 아래 = 명함 뒷면(차콜 + 흐린 큰 로고), 첫 화면 오른쪽 위 = 명함 앞면 자리의 큰 로고 */
+#v2hero:after{content:"";position:absolute;z-index:1;pointer-events:none;right:-7vw;top:10px;width:min(39vw,620px);aspect-ratio:1;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cmask%20id%3D%22m%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22%23fff%22/%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223.6%22%3E%3Ccircle%20cx%3D%2266%22%20cy%3D%2236%22%20r%3D%2211%22/%3E%3Cpath%20d%3D%22M42%2054%20H102%20M42%2014%20V88%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2272%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M54%2066%20H82%20V86%20H54%20Z%22/%3E%3C/g%3E%3C/mask%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2250%22%20fill%3D%22%23fff%22%20fill-opacity%3D%220.075%22%20mask%3D%22url%28%23m%29%22/%3E%3C/svg%3E") center/contain no-repeat}
+#v2hero .v2h-in{z-index:2}
+footer.ft.v2ft{background:#2A2A2A!important;position:relative;overflow:hidden}
+.v2ft:before{content:"";position:absolute;pointer-events:none;right:-60px;top:-40px;width:440px;height:440px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cmask%20id%3D%22m%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22%23fff%22/%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223.6%22%3E%3Ccircle%20cx%3D%2266%22%20cy%3D%2236%22%20r%3D%2211%22/%3E%3Cpath%20d%3D%22M42%2054%20H102%20M42%2014%20V88%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2272%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M54%2066%20H82%20V86%20H54%20Z%22/%3E%3C/g%3E%3C/mask%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2250%22%20fill%3D%22%23343434%22%20fill-opacity%3D%221%22%20mask%3D%22url%28%23m%29%22/%3E%3C/svg%3E") center/contain no-repeat}
+.v2ft .wrap{position:relative}
+.v2ft *{color:rgba(255,255,255,.72)!important}.v2ft b,.v2ft .v2ft-tel,.v2ft .lk,.v2ft .lk *,.ft .lk.lk.lk .wm .en,.v2ft-lk a{color:#fff!important}.v2ft-top{border-color:rgba(255,255,255,.16)!important}
+@media(max-width:760px){#v2hero:after{width:62vw;right:-20vw;top:8px}.v2ft:before{width:270px;height:270px;right:-90px;top:-40px}}
+html body .v2bar:not(#_){background:#fff!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}

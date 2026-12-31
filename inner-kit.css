@@ -46,7 +46,7 @@ html body.apx:not(#_):not(#_):not(#_) .ax .ax-sn{margin:10px var(--p) 0!importan
 html body.apx:not(#_):not(#_):not(#_) .ax-sg{margin-top:22px!important}
 html body.apx:not(#_):not(#_):not(#_) .ax-see ul{list-style:none!important;margin:16px 0 0!important;padding:0!important;display:flex!important;flex-wrap:wrap!important;gap:10px!important}
 html body.apx:not(#_):not(#_):not(#_) .ax-see li{background:#F5F5F7!important;border-radius:12px!important;padding:11px 16px!important;font-size:15.5px!important;font-weight:600!important;margin:0!important}
-html body.apx:not(#_):not(#_):not(#_) .ax-gd .ax-bt{align-self:flex-start!important;margin-top:20px!important;background:#14294B!important;color:#fff!important;border-radius:12px!important;padding:12px 20px!important;font-size:15px!important;font-weight:700!important}
+html body.apx:not(#_):not(#_):not(#_) .ax-gd .ax-bt{align-self:flex-start!important;margin-top:20px!important;background:#2A2A2A!important;color:#fff!important;border-radius:12px!important;padding:12px 20px!important;font-size:15px!important;font-weight:700!important}
 html body.apx:not(#_):not(#_):not(#_) .ax-cs .ax-c b{font-size:21px!important;margin-top:16px!important}
 html body.apx:not(#_):not(#_):not(#_) .ax-cs .ax-c .ax-qs{color:#1A1A1A!important;font-weight:600!important;margin-top:16px!important}
 html body.apx:not(#_):not(#_):not(#_) .ax-cs .ax-c .ax-src{margin-top:12px!important}
@@ -63,7 +63,7 @@ html body.apx:not(#_):not(#_):not(#_) .ax-ck .ax-t>img{height:220px!important;ob
 html body.apx:not(#_):not(#_):not(#_) .ax-pn{margin-top:22px!important}
 html body.apx:not(#_):not(#_):not(#_) .case-sub,html body.apx:not(#_):not(#_):not(#_) .case-meta{color:#6E6E73!important}
 html body.apx:not(#_):not(#_):not(#_) .cf button,html body.apx:not(#_):not(#_):not(#_) .nf button,html body.apx:not(#_):not(#_):not(#_) .cnf button{background:#fff!important;border:0!important;border-radius:12px!important;padding:11px 17px!important;color:#1A1A1A!important;font-weight:600!important;box-shadow:0 1px 3px rgba(0,0,0,.05)!important}
-html body.apx:not(#_):not(#_):not(#_) .cf button.on,html body.apx:not(#_):not(#_):not(#_) .nf button.on,html body.apx:not(#_):not(#_):not(#_) .cnf button.on{background:#14294B!important;color:#fff!important}
+html body.apx:not(#_):not(#_):not(#_) .cf button.on,html body.apx:not(#_):not(#_):not(#_) .nf button.on,html body.apx:not(#_):not(#_):not(#_) .cnf button.on{background:#2A2A2A!important;color:#fff!important}
 html body.apx:not(#_):not(#_):not(#_) .case-grid{gap:20px!important;padding:6px 4px 26px!important}
 html body.apx:not(#_):not(#_):not(#_) .case{background:#fff!important;border:0!important;border-radius:28px!important;padding:28px 26px 0!important;box-shadow:2px 4px 14px rgba(0,0,0,.06)!important;flex-direction:column!important;overflow:hidden!important}
 html body.apx:not(#_):not(#_):not(#_) .case::before{position:static!important;order:9!important;display:block!important;width:auto!important;height:150px!important;margin:auto -26px 0!important;border-radius:0!important;background-size:cover!important;background-position:50% 50%!important;opacity:1!important;filter:none!important;flex:none!important}
@@ -115,8 +115,8 @@ html body.apx:not(#_):not(#_):not(#_) article .cat{background:#F5F5F7!important;
 html body.apx:not(#_):not(#_):not(#_) .ck-list{gap:16px!important}
 html body.apx:not(#_):not(#_):not(#_) .ck-i{background:#fff!important;border:0!important;border-radius:22px!important;padding:24px 26px!important;box-shadow:2px 4px 14px rgba(0,0,0,.05)!important}
 html body.apx:not(#_):not(#_):not(#_) .ck-b{border:2px solid #C7C7CC!important;border-radius:6px!important;background:#fff!important}
-html body.apx:not(#_):not(#_):not(#_) .ck-i input:checked+.ck-b{background:#14294B!important;border-color:#14294B!important}
-html body.apx:not(#_):not(#_):not(#_) .cf-in:focus{background:#fff!important;outline:2px solid #14294B!important;outline-offset:0!important}
+html body.apx:not(#_):not(#_):not(#_) .ck-i input:checked+.ck-b{background:#2A2A2A!important;border-color:#2A2A2A!important}
+html body.apx:not(#_):not(#_):not(#_) .cf-in:focus{background:#fff!important;outline:2px solid #2A2A2A!important;outline-offset:0!important}
 html body.apx:not(#_):not(#_):not(#_) .ck-res{background:#fff!important;border:0!important;border-radius:28px!important;box-shadow:2px 4px 14px rgba(0,0,0,.05)!important}
 html body.apx:not(#_):not(#_):not(#_) .cform{background:#fff!important;border:0!important;border-radius:28px!important;padding:38px 40px!important;box-shadow:2px 4px 14px rgba(0,0,0,.06)!important}
 html body.apx:not(#_):not(#_):not(#_) .cf-in{background:#F5F5F7!important;border:0!important;border-radius:12px!important}
@@ -125,7 +125,7 @@ html body.apx:not(#_):not(#_):not(#_) .pg-top{border:0!important;background:#F5F
 html body.apx:not(#_):not(#_):not(#_) .pg-top .in{border:0!important}
 html body.apx:not(#_):not(#_):not(#_) .pg-top h1{font-size:46px!important}
 html body.apx:not(#_):not(#_):not(#_) .ab-tabs a{background:#fff!important;border:0!important;border-radius:12px!important;box-shadow:0 1px 3px rgba(0,0,0,.05)!important}
-html body.apx:not(#_):not(#_):not(#_) .ab-tabs a.on{background:#14294B!important}
+html body.apx:not(#_):not(#_):not(#_) .ab-tabs a.on{background:#2A2A2A!important}
 html body.apx:not(#_):not(#_):not(#_) .ab-ceo{background:#fff!important;border-radius:32px!important;overflow:hidden!important;box-shadow:2px 4px 14px rgba(0,0,0,.06)!important}
 html body.apx:not(#_):not(#_):not(#_) .vs-mv>div{background:#fff!important;border-radius:28px!important;padding:40px 38px!important;box-shadow:2px 4px 14px rgba(0,0,0,.06)!important}
 html body.apx:not(#_):not(#_):not(#_) .vs-five{background:#F5F5F7!important}
