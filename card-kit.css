@@ -285,3 +285,9 @@ html body main.h3{background:#F5F5F7!important}
 html body .ax .swd{margin:20px 0 0}html body .ax .swd i{background:#CFCFD4!important}html body .ax .swd i.on{background:#1A1A1A!important}@media(min-width:761px){html body .ax .swd{display:none!important}}
 html body .swd:not(.dk):not(#_) .swd-c i.on{background:#1A1A1A!important}
 html body .h3-case:not(#_):not(#_) .big.nk,html body .ax-c:not(#_) strong.nk{color:#1A1A1A!important}html body .ax-d:not(#_) strong.nk{color:#fff!important}
+
+/* 12/31 좁은 PC·가로 아이패드(1100~1259px): 메뉴가 넘쳐 오른쪽 단추가 잘리던 것 */
+@media(min-width:1100px) and (max-width:1259px){html body .hd .wrap{column-gap:16px!important}html body .v2gnb .g{min-width:129px!important}html body .v2gnb .t{padding:0 10px!important}html body .v2gnb ul,html body .hd.mega .v2gnb ul{padding-left:4px!important;padding-right:4px!important}html body .v2gnb li a{font-size:13.5px!important}}
+/* 12/31 "여기도 3개만 나오게 하고 화살표는 유지" → 사례 칸은 세 장이 딱 맞게, 화살표는 세 장씩 */
+@media(min-width:821px){.ax-r{margin:0 calc(var(--p) - 12px);padding:4px 12px 24px;scroll-padding-left:12px}.ax-r .ax-c,.ax-r .ax-d,.ax-r .ax-t{flex:0 0 calc((100% - 44px)/3)}.ax-r .ax-c strong{white-space:nowrap}}
+@media(min-width:821px) and (max-width:1259px){.ax-r .ax-c{padding:26px 22px 0}.ax-r .ax-c>img{width:calc(100% + 44px);margin-inline:-22px}.ax-r .ax-c strong{font-size:clamp(25px,3.45vw,44px)}.ax-r .ax-c b{font-size:clamp(18px,1.85vw,22px)}}
