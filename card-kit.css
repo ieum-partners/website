@@ -291,12 +291,45 @@ html body .h3-case:not(#_):not(#_) .big.nk,html body .ax-c:not(#_) strong.nk{col
 /* 12/31 "여기도 3개만 나오게 하고 화살표는 유지" → 사례 칸은 세 장이 딱 맞게, 화살표는 세 장씩 */
 @media(min-width:821px){.ax-r{margin:0 calc(var(--p) - 12px);padding:4px 12px 24px;scroll-padding-left:12px}.ax-r .ax-c,.ax-r .ax-d,.ax-r .ax-t{flex:0 0 calc((100% - 44px)/3)}.ax-r .ax-c strong{white-space:nowrap}}
 @media(min-width:821px) and (max-width:1259px){.ax-r .ax-c{padding:26px 22px 0}.ax-r .ax-c>img{width:calc(100% + 44px);margin-inline:-22px}.ax-r .ax-c strong{font-size:clamp(25px,3.45vw,44px)}.ax-r .ax-c b{font-size:clamp(18px,1.85vw,22px)}}
-/* 1/1 명함 맞춤: 맨 아래 = 명함 뒷면(차콜 + 흐린 큰 로고), 첫 화면 오른쪽 위 = 명함 앞면 자리의 큰 로고 */
-#v2hero:after{content:"";position:absolute;z-index:1;pointer-events:none;right:-7vw;top:10px;width:min(39vw,620px);aspect-ratio:1;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cmask%20id%3D%22m%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22%23fff%22/%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223.6%22%3E%3Ccircle%20cx%3D%2266%22%20cy%3D%2236%22%20r%3D%2211%22/%3E%3Cpath%20d%3D%22M42%2054%20H102%20M42%2014%20V88%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2272%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M54%2066%20H82%20V86%20H54%20Z%22/%3E%3C/g%3E%3C/mask%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2250%22%20fill%3D%22%23fff%22%20fill-opacity%3D%220.075%22%20mask%3D%22url%28%23m%29%22/%3E%3C/svg%3E") center/contain no-repeat}
-#v2hero .v2h-in{z-index:2}
+/* 1/1 명함 맞춤: 맨 아래 = 명함 뒷면(차콜 + 흐린 큰 로고) (첫 화면 큰 로고는 1/1 "이건 빼자"로 뺌) */
 footer.ft.v2ft{background:#2A2A2A!important;position:relative;overflow:hidden}
 .v2ft:before{content:"";position:absolute;pointer-events:none;right:-60px;top:-40px;width:440px;height:440px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cmask%20id%3D%22m%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20fill%3D%22%23fff%22/%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223.6%22%3E%3Ccircle%20cx%3D%2266%22%20cy%3D%2236%22%20r%3D%2211%22/%3E%3Cpath%20d%3D%22M42%2054%20H102%20M42%2014%20V88%22/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2272%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M54%2066%20H82%20V86%20H54%20Z%22/%3E%3C/g%3E%3C/mask%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2250%22%20fill%3D%22%23343434%22%20fill-opacity%3D%221%22%20mask%3D%22url%28%23m%29%22/%3E%3C/svg%3E") center/contain no-repeat}
 .v2ft .wrap{position:relative}
 .v2ft *{color:rgba(255,255,255,.72)!important}.v2ft b,.v2ft .v2ft-tel,.v2ft .lk,.v2ft .lk *,.ft .lk.lk.lk .wm .en,.v2ft-lk a{color:#fff!important}.v2ft-top{border-color:rgba(255,255,255,.16)!important}
-@media(max-width:760px){#v2hero:after{width:62vw;right:-20vw;top:8px}.v2ft:before{width:270px;height:270px;right:-90px;top:-40px}}
+@media(max-width:760px){.v2ft:before{width:270px;height:270px;right:-90px;top:-40px}}
 html body .v2bar:not(#_){background:#fff!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+/* 1/1 오른쪽 아래 이음 로고 = 카톡 문의 */
+.kfab.kfab{position:fixed;right:24px;bottom:calc(98px + env(safe-area-inset-bottom,0px));z-index:24;display:flex;flex-direction:column;align-items:center;text-decoration:none!important;transition:transform .2s ease}
+.kfab svg{display:block;width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 8px 24px rgba(0,0,0,.24)}
+.kfab span{margin-top:7px;background:#fff;color:#1A1A1A!important;font-size:13px;font-weight:700;letter-spacing:-.02em;line-height:1;padding:7px 10px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.16);white-space:nowrap}
+.kfab:focus-visible{outline:2px solid #2A2A2A;outline-offset:6px;border-radius:12px}
+@media(hover:hover){.kfab:hover{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.kfab{transition:none}}
+@media print{.kfab{display:none!important}}
+.v2bar .k{display:none!important}.v2bar b i{font-style:normal}
+@media(max-width:900px),(max-aspect-ratio:1/1){.kfab.kfab{display:none}
+.v2bar.v2bar{grid-template-columns:1fr 1fr 1fr!important}html body .v2bar .k.k:not(#_){display:flex!important;background:#fff!important;color:#1A1A1A!important;box-shadow:inset 0 0 0 1px #DEDEE2!important;text-decoration:none!important}html body .v2bar .k b:not(#_){color:#1A1A1A!important}
+.v2bar .k svg{width:22px;height:22px;display:block}}
+@media(max-width:640px){.v2bar b i{display:none}}
+/* 1/1 세로 화면(휴대폰·아이패드 세로) 첫 화면: 위 야경, 아래에서 위로 옅어지는 밤하늘 색(--hb = 화면에 보이는 하늘색을 어둡게 한 #101B2F). 글을 불빛 위에 겹치지 않는다 */
+@media(max-width:900px),(max-aspect-ratio:1/1){
+html body #v2hero:not(#_){--hb:16,27,47;background:rgb(var(--hb))!important;justify-content:flex-end!important;overflow:hidden!important}
+html body #v2hero .v2h-bg:not(#_){position:absolute!important;inset:-130px 0 auto 0!important;width:100%!important;height:calc(100% - 70px)!important;object-fit:cover;object-position:80% 60%}
+html body #v2hero .v2h-ov:not(#_){display:none!important}
+html body #v2hero .v2h-in:not(#_){padding-top:10px!important;padding-bottom:36px!important;flex:none;position:relative;z-index:2;isolation:isolate}
+#v2hero .v2h-in:before{content:"";position:absolute;z-index:-1;left:-100vw;right:-100vw;top:-220px;bottom:0;background:linear-gradient(180deg,rgba(var(--hb),0) 0,rgba(var(--hb),.07) 12%,rgba(var(--hb),.24) 26%,rgba(var(--hb),.47) 40%,rgba(var(--hb),.7) 54%,rgba(var(--hb),.86) 68%,rgba(var(--hb),.96) 84%,rgb(var(--hb)) 100%) 0 0/100% 380px no-repeat,linear-gradient(rgb(var(--hb)),rgb(var(--hb))) 0 379px/100% 100% no-repeat;pointer-events:none}
+#v2hero .v2h-txt:before{content:none!important}
+html body #v2hero h1:not(#_){font-size:clamp(38px,5.5vw,54px)!important;line-height:1.34!important;margin-top:10px!important;text-shadow:none!important}html body #v2hero h1 .k1,html body #v2hero h1 .k2{display:block;white-space:nowrap}
+html body #v2hero .v2h-q:not(#_){font-size:20px!important;text-shadow:0 0 10px rgba(var(--hb),.9)!important;color:rgba(255,255,255,.9)!important}
+html body #v2hero .v2h-txt:not(#_){font-size:18px!important;line-height:1.7!important;margin-top:16px!important;text-shadow:none!important;color:rgba(255,255,255,.72)!important}
+html body #v2hero .v2h-btns:not(#_){display:grid!important;grid-template-columns:1fr 2fr;gap:12px!important;margin-top:28px!important;width:100%}html body #v2hero .v2h-pair:not(#_){display:grid!important;grid-template-columns:1fr 1fr;gap:12px!important;width:100%}
+html body #v2hero .v2h-btns .v2b:not(#_){padding:0 8px!important;height:58px;min-width:0;min-height:0!important;width:100%;display:flex;align-items:center;justify-content:center;box-sizing:border-box;white-space:nowrap}}
+@media(max-width:900px){html body #v2hero:not(#_){min-height:calc(100vh - 141px - var(--hdh,62px))!important;min-height:calc(100svh - 141px - var(--hdh,62px))!important}}
+@media(max-width:640px){
+html body #v2hero .v2h-bg:not(#_){inset:-70px 0 auto 0!important;height:calc(100% - 105px)!important;object-position:66% 60%}
+html body #v2hero .v2h-in:not(#_){padding-top:4px!important;padding-bottom:18px!important}#v2hero .v2h-in:before{top:-110px;background-size:100% 204px,100% 100%;background-position:0 0,0 203px}#v2hero .v2h-w{display:none}
+html body #v2hero h1:not(#_){font-size:clamp(22px,6.7vw,28px)!important;line-height:1.38!important;margin-top:5px!important}
+html body #v2hero .v2h-q:not(#_){font-size:15px!important;line-height:1.5!important}
+html body #v2hero .v2h-txt:not(#_){font-size:15px!important;line-height:1.6!important;margin-top:7px!important}
+html body #v2hero .v2h-btns:not(#_){grid-template-columns:1fr;gap:8px!important;margin-top:16px!important}html body #v2hero .v2h-pair:not(#_){gap:8px!important}html body #v2hero .v2h-btns .v2b:not(#_){height:48px}html body #v2hero .v2h-pair .v2b:not(#_){height:44px}}
+@media(min-width:901px) and (max-aspect-ratio:1/1){.v2bar small{display:none!important}.v2bar b{white-space:nowrap}}
