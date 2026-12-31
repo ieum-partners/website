@@ -333,3 +333,6 @@ html body #v2hero .v2h-q:not(#_){font-size:15px!important;line-height:1.5!import
 html body #v2hero .v2h-txt:not(#_){font-size:15px!important;line-height:1.6!important;margin-top:7px!important}
 html body #v2hero .v2h-btns:not(#_){grid-template-columns:1fr;gap:8px!important;margin-top:16px!important}html body #v2hero .v2h-pair:not(#_){gap:8px!important}html body #v2hero .v2h-btns .v2b:not(#_){height:48px}html body #v2hero .v2h-pair .v2b:not(#_){height:44px}}
 @media(min-width:901px) and (max-aspect-ratio:1/1){.v2bar small{display:none!important}.v2bar b{white-space:nowrap}}
+/* 1/1 포인트 = 야경 불빛색. 이 네 곳만: 카드 작은 제목 · 계산기 막대(calc.css) · 협업 그림(card_kit.py point) · 맨 위 띠 밑줄 */
+html body main .ax-c small:not(#_){color:#8F6226!important}html body main .ax-c.ax-d small:not(#_){color:#EBCB96!important}
+html body a.nb span:not(#_){text-decoration-color:#EBCB96!important}
