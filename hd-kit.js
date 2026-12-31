@@ -15,7 +15,7 @@ addEventListener('scroll',tr,{passive:true});addEventListener('resize',function(
 (function(){
 var btn=document.querySelector('.srch-btn'),ov=document.getElementById('srch');if(!btn||!ov)return;
 var inp=ov.querySelector('input'),list=ov.querySelector('.sr-list'),info=ov.querySelector('.sr-info'),data=null,tm;
-var C={safety:'#9A3B32',labor:'#2E6B66',grant:'#5E7A8A',nts:'#5B6E3A',inherit:'#6B4A8A',fund:'#9A5B2C',navy:'#232220'};
+var C={navy:'#1A1A1A'};
 function load(){if(data)return Promise.resolve(data);return fetch('/search.json').then(function(r){return r.json()}).then(function(j){data=j.map(function(o){o.L=(o.t+' '+o.d+' '+o.c+' '+o.x).toLowerCase();return o});return data})}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function hi(s,ws){s=esc(s);ws.forEach(function(w){var e=esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');if(e)s=s.replace(new RegExp(e,'gi'),function(m){return'<mark>'+m+'</mark>'})});return s}
