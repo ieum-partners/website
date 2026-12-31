@@ -1779,21 +1779,21 @@ var lastPick=[];window.ieumCheckPick=function(ks){lastPick.forEach(function(k){i
 <script id="net-anim-js">(function(){
 var w=document.querySelector('.net .nhubw'),svg=w&&w.querySelector('svg');if(!svg)return;
 var RM=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var NS='http://www.w3.org/2000/svg',GOLD='#14294B',NAVY='#1A1A1A',HAIR='#E6E1D6',C=220,R=160,NR=47,CR=74;
+var NS='http://www.w3.org/2000/svg',GOLD='#14294B',NAVY='#1A1A1A',HAIR='#E3E3E8',C=220,R=160,NR=47,CR=74;
 var NODES=[['세무사','세금·신고'],['회계사','재무·가치평가'],['노무사','사람·근로'],['변호사','법률·계약'],['행정사','인허가'],['변리사','특허·인증'],['경영학 박사','경영 5대 분야']];   /* 11/30 사용자 "경영학 박사도 추가, 박사님들도 같이 참여" */
 var BASE=NODES.map(function(_,i){return (-90+i*360/NODES.length)*Math.PI/180});   /* 일곱 명 고르게 */
 var SCN=[{n:'사업 리스크 관리',ids:[2, 3, 0]},{n:'CEO 퇴직준비',ids:[0, 1, 3]},{n:'비상장주식 평가',ids:[1, 0, 6]},{n:'상속 · 증여',ids:[0, 1, 3]},{n:'가업승계',ids:[0, 1, 3, 6]},{n:'기업 보안',ids:[3, 5, 4]}];
 function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
 while(svg.firstChild)svg.removeChild(svg.firstChild);
-var ring=el('circle',{cx:C,cy:C,r:R,fill:'none',stroke:GOLD,'stroke-width':1,'stroke-dasharray':'2 6',opacity:.8},svg);
+var ring=el('circle',{cx:C,cy:C,r:R,pathLength:1003,fill:'none',stroke:GOLD,'stroke-width':1.2,'stroke-dasharray':'1.5 7','stroke-linecap':'round',opacity:.5},svg);
 var sp=NODES.map(function(){return el('path',{fill:'none',stroke:GOLD,'stroke-width':1.2,'stroke-linecap':'round'},svg)});
-var fl=NODES.map(function(){return el('path',{fill:'none',stroke:GOLD,'stroke-width':2.4,'stroke-dasharray':'3 8','stroke-linecap':'round',opacity:0},svg)});
+var fl=NODES.map(function(){return el('path',{fill:'none',stroke:GOLD,'stroke-width':2,'stroke-dasharray':'3 8','stroke-linecap':'round',opacity:0},svg)});
 var nd=NODES.map(function(n){var g=el('g',{},svg),c=el('circle',{cx:0,cy:0,r:NR,fill:'#fff',stroke:HAIR,'stroke-width':1.2},g);
   el('text',{x:0,y:-2,'text-anchor':'middle','font-size':15,'font-weight':500,fill:NAVY},g).textContent=n[0];
   el('text',{x:0,y:17,'text-anchor':'middle','font-size':13,fill:'#1A1A1A'},g).textContent=n[1];return {g:g,c:c}});
 var pt=NODES.map(function(){return el('circle',{r:3.6,fill:GOLD,opacity:0},svg)});
 var pulse=el('circle',{cx:C,cy:C,r:CR,fill:'none',stroke:GOLD,'stroke-width':1.4,opacity:0},svg);
-var halo=el('circle',{cx:C,cy:C,r:CR+11,fill:'none',stroke:GOLD,'stroke-width':1.1,'stroke-dasharray':'14 10',opacity:.75},svg);
+var halo=el('circle',{cx:C,cy:C,r:CR+11,pathLength:528,fill:'none',stroke:GOLD,'stroke-width':1,'stroke-dasharray':'14 10',opacity:.8},svg);
 el('circle',{cx:C,cy:C,r:CR,fill:GOLD},svg);   /* 11/30 차콜 바탕 칸: 가운데 원 = 브론즈 */
 var em=el('g',{transform:'translate('+(C-12)+' 176) scale(.24)'},svg);   /* 11/30 새 엠블럼(옛 원+네모 대신) */
 el('circle',{cx:50,cy:50,r:50,fill:'#fff'},em);
@@ -1811,13 +1811,13 @@ function draw(t){
   if(k!==lastK){lastK=k;cap.innerHTML='<b>'+s.n+'</b>'+s.ids.map(function(j){return NODES[j][0]}).join(' · ')}
   cap.style.opacity=(0.25+0.75*e).toFixed(2);
   var pr=cl(u/1.1);pulse.setAttribute('r',(CR+34*pr).toFixed(1));pulse.setAttribute('opacity',(u<1.1?0.7*(1-pr):0).toFixed(2));
-  halo.setAttribute('transform','rotate('+(t*12).toFixed(2)+' '+C+' '+C+')');
+  halo.setAttribute('transform','rotate('+(t*12).toFixed(2)+' '+C+' '+C+')');ring.setAttribute('transform','rotate('+(-t*6).toFixed(2)+' '+C+' '+C+')');
   for(var i=0;i<NODES.length;i++){
     var o=s.ids.indexOf(i),sel=o>=0,a=BASE[i]+0.075*Math.sin(t*0.45+i*1.7),rad=R+7*Math.sin(t*0.62+i*2.3),x=C+rad*Math.cos(a),y=C+rad*Math.sin(a);
     var t0=0.35+0.28*Math.max(o,0),arr=sel?ez((u-t0-0.55)/0.25)*(1-ez((u-4.05)/0.6)):0,sc=1+0.022*Math.sin(t*0.8+i*1.3)+0.06*arr;
     nd[i].g.setAttribute('transform','translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+sc.toFixed(3)+')');
-    nd[i].g.setAttribute('opacity',(sel?1:1-0.42*e).toFixed(2));
-    nd[i].c.setAttribute('stroke',arr>0.02?GOLD:HAIR);nd[i].c.setAttribute('stroke-width',(1.2+1.5*arr).toFixed(2));
+    for(var h=nd[i].c.nextSibling;h;h=h.nextSibling)h.setAttribute('opacity',(sel?1:1-0.42*e).toFixed(2));
+    nd[i].c.setAttribute('stroke',arr>0.02?GOLD:HAIR);nd[i].c.setAttribute('stroke-width',(1+.8*arr).toFixed(2));
     var q=spoke(a,rad,10*Math.sin(t*0.9+i*1.1));
     sp[i].setAttribute('d',q.d);sp[i].setAttribute('opacity',(sel?1:1-0.5*e).toFixed(2));
     fl[i].setAttribute('d',q.d);fl[i].setAttribute('stroke-dashoffset',(-t*22).toFixed(1));fl[i].setAttribute('opacity',(sel?arr:0).toFixed(2));
