@@ -336,3 +336,11 @@ html body #v2hero .v2h-btns:not(#_){grid-template-columns:1fr;gap:8px!important;
 /* 1/1 포인트 = 야경 불빛색. 이 네 곳만: 카드 작은 제목 · 계산기 막대(calc.css) · 협업 그림(card_kit.py point) · 맨 위 띠 밑줄 */
 html body main .ax-c small:not(#_){color:#8F6226!important}html body main .ax-c.ax-d small:not(#_){color:#EBCB96!important}
 html body a.nb span:not(#_){text-decoration-color:#EBCB96!important}
+
+/* 1/1 글 안쪽 색 섞기("이런글 말한거야" + "너무 많이 쓰면 촌스러워 한정적으로"): 본문 = 밝은 차콜, 소제목·굵은 글씨·표 첫 칸 = 차콜, 불빛색은 핵심 정리 이름과 점 · 확인 칸 네모 · 링크 밑줄 세 곳만. 첫 화면·다른 쪽 제목은 손대지 않는다 */
+html body article .body:not(#_)>:is(p,ul,ol,table),html body article .body:not(#_) :is(.keysum,.chk) :is(p,li){color:#585858!important}
+html body article .body:not(#_)>:is(p,ul,ol,table) :is(strong,b):not([style]),html body article .body:not(#_) :is(.keysum,.chk) :is(strong,b),html body article .body:not(#_)>table td:first-child{color:#1A1A1A!important}
+html body article .body:not(#_)>table th{color:#6E6E73!important}
+html body article .body:not(#_) .keysum p.kt{color:#8F6226!important}html body article .body:not(#_) .keysum p::before{color:#BD8D4B!important}
+html body article .body:not(#_) .chk li::before{border-color:#BD8D4B!important}
+html body article .body:not(#_)>:is(p,ul,ol,table) a{color:inherit!important;text-decoration-color:#BD8D4B!important}
