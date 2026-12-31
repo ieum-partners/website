@@ -313,7 +313,7 @@ html body .v2bar:not(#_){background:#fff!important;-webkit-backdrop-filter:none!
 @media(max-width:640px){.v2bar b i{display:none}}
 /* 1/1 세로 화면(휴대폰·아이패드 세로) 첫 화면: 위 야경, 아래에서 위로 옅어지는 밤하늘 색(--hb = 화면에 보이는 하늘색을 어둡게 한 #101B2F). 글을 불빛 위에 겹치지 않는다 */
 @media(max-width:900px),(max-aspect-ratio:1/1){
-html body #v2hero:not(#_){--hb:16,27,47;background:rgb(var(--hb))!important;justify-content:flex-end!important;overflow:hidden!important}
+html body #v2hero:not(#_){--hb:26,26,26;background:rgb(var(--hb))!important;justify-content:flex-end!important;overflow:hidden!important}
 html body #v2hero .v2h-bg:not(#_){position:absolute!important;inset:-130px 0 auto 0!important;width:100%!important;height:calc(100% - 70px)!important;object-fit:cover;object-position:80% 60%}
 html body #v2hero .v2h-ov:not(#_){display:none!important}
 html body #v2hero .v2h-in:not(#_){padding-top:10px!important;padding-bottom:36px!important;flex:none;position:relative;z-index:2;isolation:isolate}
