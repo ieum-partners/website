@@ -14,8 +14,11 @@ if(typeof document==='undefined')return;
 var all=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
 function copy(t,ok){var x=document.createElement('textarea'),y=false;x.value=t;x.readOnly=true;x.style.cssText='position:fixed;left:0;top:0;width:1px;height:1px;opacity:0;font-size:16px';document.body.appendChild(x);x.focus({preventScroll:true});x.select();x.setSelectionRange(0,t.length);try{y=document.execCommand('copy')}catch(e){}x.remove();if(y)ok.hidden=false;else if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){ok.hidden=false},function(){})}
 function press(L,b){L.forEach(function(x){x.setAttribute('aria-pressed',x===b)})}
-all('[data-gw=pick]').forEach(function(q){var L=all('.gw-o button',q),h=q.querySelector('.gw-ch');L.forEach(function(b){b.addEventListener('click',function(){press(L,b);h.className='gw-ch gw-3';all('.gw-o em',q).forEach(function(e){e.hidden=false});h.setAttribute('aria-label',h.getAttribute('data-l'));all('b[data-v]',h).forEach(function(x){x.textContent=x.getAttribute('data-v')});
-  all('.gw-a',q).forEach(function(a){var k=a.getAttribute('data-a');a.hidden=k!=='all'&&k!==b.getAttribute('data-a')})})})});
+all('[data-gw=pick]').forEach(function(q){var L=all('.gw-o button',q),h=q.querySelector('.gw-ch'),n=h.querySelector('.n'),x=q.querySelectorAll('.gw-x span')[1],seen={};
+  L.forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-a'),l=b.getAttribute('data-l'),v=b.getAttribute('data-v'),both;
+    press(L,b);seen[k]=1;both=seen.guest&&seen.price;b.querySelector('em').hidden=false;h.className='gw-ch gw-3';
+    n.children[0].textContent=v;n.children[1].style.setProperty('--h',b.getAttribute('data-h'));x.textContent=l;h.setAttribute('aria-label','한 달에 남는 돈. 지금 1,000만원, '+l+' '+v+'만원입니다.');
+    all('.gw-a',q).forEach(function(a){var e=a.querySelector('.gw-more');a.hidden=a.getAttribute('data-a')!==k;e.textContent=both?'값을 올리는 쪽이 200만원 더 남습니다.':e.getAttribute('data-more')})})})});
 all('[data-gw=price]').forEach(function(q){
   var S=[1000,2000,3000,5000,7000,10000,15000,20000,30000,50000,70000,100000,200000,300000],$=function(s){return q.querySelector(s)},I=all('input',q),msg='';
   function run(){var a=S[+I[0].value],c=+I[1].value,g1=+I[2].value,p=+I[3].value,r=pick(a,c,g1,p),d=Math.round(r.price)-Math.round(r.guest),T=[won(a),c+'원',g1+'%',p+'%'],C=all('.gw-t>div',q),v;
