@@ -22,7 +22,7 @@ html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body sect
 #h3contact .h3-lead{color:rgba(255,255,255,.72)!important}
 /* 카드 공통: 테두리 없이, 둥근 모서리 20px, 올리면 살짝 커짐 */
 .h3-ar,.h3-case,.h3-nw,.h3-nums a,.h3-faces a,.ncard,.case,.crcard,.chc,.h3-atoon,.ab-card,.ck-i,.ck-res,article.pc,li.pf-it,.vs-mv>div,.h3-guide{border:0!important;border-radius:20px!important;box-shadow:none!important;transition:transform .3s ease,box-shadow .3s ease!important}
-.h3-ar:hover,.h3-case:hover,.h3-nw:hover,.h3-nums a:hover,.h3-faces a:hover,.ncard:hover,.case:hover,.crcard:hover,.chc:hover{transform:scale(1.015)!important;box-shadow:0 10px 34px rgba(0,0,0,.08)!important}
+.h3-ar:hover,.h3-case:hover,.h3-nw:hover,.h3-nums a:hover,.h3-faces a:hover,.ncard:hover,.case:hover,.crcard:hover,.chc:hover{transform:scale(1.025)!important;box-shadow:0 10px 34px rgba(0,0,0,.08)!important}
 /* 흰 바탕 위 카드 = 회색, 회색 판 위 카드 = 흰색 */
 .h3-ar,.h3-nums a,.h3-faces a,.ncard,.case,.chc,.ck-i,.ck-res,article.pc,li.pf-it,.vs-mv>div,.h3-guide,.h3-nw,.h3-atoon{background:var(--ap-bg)!important}
 :is(html body section.h3-dk:not(#h3contact),html body section.h3-soft,html body section#net,html body section#process,html body .sec.soft,html body .sec.navy,html body section.h3-sec:not(#what):has(.h3-areas)) :is(.h3-ar,.h3-case,.h3-nw,.h3-nums a,.h3-faces a,.ncard,.case,.crcard,.chc,.ck-i,article.pc,li.pf-it,.h3-guide,.h3-atoon){background:#fff!important}
