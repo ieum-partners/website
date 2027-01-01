@@ -14,28 +14,28 @@ if(typeof document==='undefined')return;
 var all=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
 function copy(t,ok){var x=document.createElement('textarea'),y=false;x.value=t;x.readOnly=true;x.style.cssText='position:fixed;left:0;top:0;width:1px;height:1px;opacity:0;font-size:16px';document.body.appendChild(x);x.focus({preventScroll:true});x.select();x.setSelectionRange(0,t.length);try{y=document.execCommand('copy')}catch(e){}x.remove();if(y)ok.hidden=false;else if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){ok.hidden=false},function(){})}
 function press(L,b){L.forEach(function(x){x.setAttribute('aria-pressed',x===b)})}
-all('[data-gw=pick]').forEach(function(q){var L=all('.gw-o button',q),h=q.querySelector('.gw-ch'),n=h.querySelector('.n'),x=q.querySelectorAll('.gw-x span')[1],seen={};
-  L.forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-a'),l=b.getAttribute('data-l'),v=b.getAttribute('data-v'),both;
+all('[data-gw=pick]').forEach(function(q){var L=all('.gw-o button',q),h=q.querySelector('.gw-ch'),n=h.querySelector('.n'),x=q.querySelectorAll('.gw-tb thead th')[1],T=all('.gw-tb tbody td:last-child',q),seen={};
+  L.forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-a'),r=b.getAttribute('data-r').split('|'),both;
     press(L,b);seen[k]=1;both=seen.guest&&seen.price;b.querySelector('em').hidden=false;h.className='gw-ch gw-3';
-    n.children[0].textContent=v;n.children[1].style.setProperty('--h',b.getAttribute('data-h'));x.textContent=l;h.setAttribute('aria-label','한 달에 남는 돈. 지금 1,000만원, '+l+' '+v+'만원입니다.');
-    all('.gw-a',q).forEach(function(a){var e=a.querySelector('.gw-more');a.hidden=a.getAttribute('data-a')!==k;e.textContent=both?'값을 올리는 쪽이 200만원 더 남습니다.':e.getAttribute('data-more')})})})});
+    n.children[0].textContent=r[2];n.children[1].style.setProperty('--h',b.getAttribute('data-h'));x.textContent=b.getAttribute('data-l');T.forEach(function(t,i){t.textContent=r[i]});
+    all('.gw-a',q).forEach(function(a){var e=a.querySelector('.gw-more');a.hidden=a.getAttribute('data-a')!==k;e.textContent=both?'가격 인상의 이익이 200만원 더 큽니다.':e.getAttribute('data-more')})})})});
 all('[data-gw=price]').forEach(function(q){
   var S=[1000,2000,3000,5000,7000,10000,15000,20000,30000,50000,70000,100000,200000,300000],$=function(s){return q.querySelector(s)},I=all('input',q),msg='';
-  function run(){var a=S[+I[0].value],c=+I[1].value,g1=+I[2].value,p=+I[3].value,r=pick(a,c,g1,p),d=Math.round(r.price)-Math.round(r.guest),T=[won(a),c+'원',g1+'%',p+'%'],C=all('.gw-t>div',q),v;
+  function run(){var a=S[+I[0].value],c=+I[1].value,g1=+I[2].value,p=+I[3].value,r=pick(a,c,g1,p),d=Math.round(r.price)-Math.round(r.guest),T=[won(a),c+'%',g1+'%',p+'%'],C=all('.gw-t>div',q),v;
     I.forEach(function(i,k){i.style.setProperty('--v',((i.value-i.min)/(i.max-i.min)*100)+'%');i.parentNode.querySelector('output').textContent=T[k];i.setAttribute('aria-valuetext',T[k])});
     $('.gw-now').textContent=won(r.now);
-    [[g1,'손님을 ','% 늘리면',r.guest,d<0],[p,'값을 ','% 올리면',r.price,d>0]].forEach(function(x,k){var e=C[k].children;e[0].textContent=x[1]+x[0]+x[2];e[1].textContent=won(r.now+x[3]);e[1].className=x[4]?'a':'';e[2].textContent=won(x[3])+' 더'});
-    v=d>0?'값을 올리는 쪽이 '+won(d)+' 더 남습니다. 손님이 약 '+r.drop+'%까지 줄어도 지금만큼은 남습니다.':d<0?'손님을 늘리는 쪽이 '+won(-d)+' 더 남습니다. '+(c<=65?'재료비가 적어 손님 한 명이 남기는 돈이 크기 때문입니다.':'손님을 '+g1+'% 늘리는 일과 값을 '+p+'% 올리는 일, 어느 쪽이 쉬운지도 함께 보셔야 합니다.'):'두 쪽이 똑같습니다. 하기 쉬운 쪽부터 시작하면 됩니다.';
-    $('.gw-v').textContent=v;msg='회사 성장 계산: 한 달 매출 '+T[0]+', 100원 팔 때 재료비와 외주비 '+T[1]+'. 손님 '+T[2]+' 늘리면 '+won(r.guest)+' 더, 값 '+T[3]+' 올리면 '+won(r.price)+' 더 남음 (예시 계산이며 상황에 따라 다를 수 있음)'}
+    [[g1,'고객 ','% 증가',r.guest,d<0],[p,'가격 ','% 인상',r.price,d>0]].forEach(function(x,k){var e=C[k].children;e[0].textContent=x[1]+x[0]+x[2];e[1].textContent=won(r.now+x[3]);e[1].className=x[4]?'a':'';e[2].textContent='+'+won(x[3])});
+    v=d>0?'가격 인상의 이익이 '+won(d)+' 더 큽니다. 고객이 약 '+r.drop+'%까지 줄어도 현재 이익이 유지됩니다.':d<0?'고객 증가의 이익이 '+won(-d)+' 더 큽니다. '+(c<=65?'재료비 비중이 낮아 고객 한 명당 이익이 크기 때문입니다.':'고객 '+g1+'% 증가와 가격 '+p+'% 인상 중 어느 쪽이 현실적인지도 함께 검토하셔야 합니다.'):'두 방법의 이익이 같습니다. 실행하기 쉬운 쪽부터 시작하시면 됩니다.';
+    $('.gw-v').textContent=v;msg='회사 성장 계산: 월 매출 '+T[0]+', 재료비·외주비 비율 '+T[1]+'. 고객 '+T[2]+' 증가 시 이익 +'+won(r.guest)+', 가격 '+T[3]+' 인상 시 이익 +'+won(r.price)+' (예시 계산이며 상황에 따라 다를 수 있음)'}
   I.forEach(function(i){i.addEventListener('input',run)});$('.gw-b').addEventListener('click',function(){copy(msg,$('.gw-k'))});run()});
 all('[data-gw=calc]').forEach(function(q){
   var S=[1000,2000,3000,5000,7000,10000,15000,20000,30000,50000,70000,100000,200000,300000],$=function(s){return q.querySelector(s)},I=all('input',q),msg='';
-  function cell(c,d,r){c.children[0].textContent=when(d);c.children[1].textContent=won(r.drop);c.children[2].textContent=r.drop?(r.back>36?'회복까지 3년 넘게':nth(r.back)+' 회복'):'통장이 줄지 않습니다'}
+  function cell(c,d,r){c.children[0].textContent=when(d);c.children[1].textContent=won(r.drop);c.children[2].textContent=r.drop?(r.back>36?'회복까지 3년 넘게':nth(r.back)+' 회복'):'잔액이 줄지 않습니다'}
   function run(){
-    var a=S[+I[0].value],u=+I[1].value,c=+I[2].value,d=+I[3].value,x=cash(a,u,c,d),T=[won(a),u+'%',c+'원',d?['','한','두','세','네'][d]+' 달 뒤':'바로'];
+    var a=S[+I[0].value],u=+I[1].value,c=+I[2].value,d=+I[3].value,x=cash(a,u,c,d),T=[won(a),u+'%',c+'%',d?['','한','두','세','네'][d]+' 달 뒤':'바로'];
     I.forEach(function(i,k){i.style.setProperty('--v',((i.value-i.min)/(i.max-i.min)*100)+'%');i.parentNode.querySelector('output').textContent=T[k];i.setAttribute('aria-valuetext',T[k])});
     var C=all('.gw-t>div',q);cell(C[0],d,x);C[1].hidden=!d;C[0].parentNode.style.gridTemplateColumns=d?'':'1fr';if(d)cell(C[1],d-1,cash(a,u,c,d-1));
-    msg='회사 성장 계산: 한 달 매출 '+T[0]+', 늘어날 매출 '+T[1]+', 100원 팔 때 나가는 돈 '+T[2]+', 대금은 '+(d?T[3]+'에':'바로')+' 받음. 통장에서 먼저 줄어드는 돈 '+(x.drop?won(x.drop)+', '+nth(x.back)+' 회복':'없음')+' (예시 계산이며 상황에 따라 다를 수 있음)'}
+    msg='회사 성장 계산: 월 매출 '+T[0]+', 매출 증가율 '+T[1]+', 매출 대비 지출 비율 '+T[2]+', 대금 회수 '+T[3]+'. 통장 잔액이 줄어드는 금액 '+(x.drop?won(x.drop)+', '+nth(x.back)+' 회복':'없음')+' (예시 계산이며 상황에 따라 다를 수 있음)'}
   I.forEach(function(i){i.addEventListener('input',run)});$('.gw-b').addEventListener('click',function(){copy(msg,$('.gw-k'))});run()});
 all('[data-gw=five]').forEach(function(q){
   var D=JSON.parse(q.querySelector('script').textContent),f=q.querySelector('.gw-q0'),r=q.querySelector('.gw-d'),$=function(s){return q.querySelector(s)},k=0,A=[],O=['첫','두','세','네','다섯'],H=['','한','두','세','네','다섯'];

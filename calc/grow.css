@@ -59,5 +59,12 @@ html body main .gw .gw-o button{font-size:16.5px;padding:16px 17px}.gw-t b{font-
 .gw-c{grid-template-columns:minmax(0,1fr)}.gw-c>div{padding:26px 22px 8px}.gw-c>div+div{border-left:0;border-top:1px solid #EBEBEE;padding:24px 22px 26px}.gw-c label{padding-bottom:10px}.gw-c label span{font-size:16px}.gw-c output{font-size:21px}
 .gw-q{padding:28px 22px 24px}.gw-p{margin-bottom:22px}html body main .gw.gw-q0 h3{font-size:24px}html body main .gw.gw-d:not(#_):not(#_):not(#_):not(#_):not(#_) h3{font-size:23px}.gw-r{grid-template-columns:1fr;grid-template-rows:none;gap:18px}.gw-r>.gw-e{grid-column:auto;grid-row:auto}.gw-e div{font-size:15.5px;padding:12px 0}.gw-y{gap:10px;margin-top:20px}
 }
+/* 막대 아래 표: 판 돈 - 재료비·외주비 = 남는 돈 (막대와 칸을 맞춤) */
+html body main .gw .gw-tb{width:100%;table-layout:fixed;border-collapse:collapse;border:0;border-top:1px solid #C9C9CE;margin:0;background:none}
+html body main .gw .gw-tb th,html body main .gw .gw-tb td{width:36%;padding:9px 0;border:0;background:none;text-align:center;font-size:16px;line-height:1.4;font-weight:500;color:#1A1A1A;white-space:nowrap;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+html body main .gw .gw-tb thead th{font-size:15px;color:#6E6E73}html body main .gw .gw-tb tr>:first-child{width:28%;text-align:left;color:#6E6E73}
+html body main .gw .gw-tb tbody tr:last-child>*{border-top:1px solid #EBEBEE;font-weight:700;color:#1A1A1A}
+html body main .gw .gw-3{padding-left:28%;gap:0;height:236px}
+@media(max-width:700px){html body main .gw .gw-3{height:190px}html body main .gw .gw-tb th,html body main .gw .gw-tb td{font-size:15px;letter-spacing:-.055em}html body main .gw .gw-tb thead th{font-size:14px}}
 /* 첫 화면 영상 위를 지날 때 윗줄: 뒤 글자가 비치지 않게 */
 html body header.hd.ovh:not(.tr):not(#_):not(#_){background:#fff!important}
