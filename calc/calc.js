@@ -34,7 +34,7 @@ document.querySelectorAll('.cq').forEach(function(q){
     if(matchMedia('(prefers-reduced-motion: reduce)').matches){cur=r;return paint(r)}
     (function f(t){if(t0===null&&t)t0=t;var k=t?Math.min(1,(t-t0)/ms):0,e=1-Math.pow(1-k,3),m={};['with_','without','diff','taxDiff'].forEach(function(x){m[x]=a[x]+(r[x]-a[x])*e});paint(k<1?m:r);cur=k<1?m:r;if(k<1)raf=requestAnimationFrame(f)})()}
   [S,F,O].forEach(function(i){i.addEventListener('input',function(){run()})});
-  $('.cq-doc').addEventListener('click',function(){var d=$('.cq-docs'),o=d.hidden;d.hidden=!o;this.setAttribute('aria-expanded',o);this.textContent=o?'서류 세 가지 접기':'챙길 서류 세 가지 보기'});
+  $('.cq-doc').addEventListener('click',function(){var d=$('.cq-docs'),o=d.hidden;d.hidden=!o;this.setAttribute('aria-expanded',o);this.textContent=o?'서류 세 가지 접기':'필요 서류 세 가지 보기'});
   $('.cq-ka').addEventListener('click',function(){var m=$('.cq-ok'),t=document.createElement('textarea'),ok=false;t.value=q.dataset.msg;t.readOnly=true;t.style.cssText='position:fixed;left:0;top:0;width:1px;height:1px;opacity:0;font-size:16px';document.body.appendChild(t);t.focus({preventScroll:true});t.select();t.setSelectionRange(0,t.value.length);try{ok=document.execCommand('copy')}catch(e){}t.remove();if(ok)m.hidden=false;else if(navigator.clipboard)navigator.clipboard.writeText(q.dataset.msg).then(function(){m.hidden=false},function(){})});
   var done;if('IntersectionObserver'in window){new IntersectionObserver(function(e,o){if(e[0].isIntersecting&&!done){done=1;run(true);o.disconnect()}},{threshold:.25}).observe(q)}else run(true);
   run();
