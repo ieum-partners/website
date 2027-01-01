@@ -1,0 +1,60 @@
+/* 회사 성장(1/1): 첫 화면 #grow 칸 + /areas/growth/ . 바탕 #F5F5F7 · 칸 흰색 · 먹 글씨 · 누른 것 차콜 · 불빛색은 가장 적은 달 막대, 비교 숫자 하나, 미는 막대(퇴직금 계산과 같게) */
+.gw,.gw *{box-sizing:border-box}
+html body main .gw{margin:0 var(--p);background:#fff;border-radius:28px;box-shadow:0 2px 12px rgba(0,0,0,.05);color:#1A1A1A;word-break:keep-all;letter-spacing:-.02em;text-align:left}
+html body main .gw small{display:block;font-size:15px;line-height:1.5;font-weight:500;color:#6E6E73;margin:0}
+html body main .gw h3{font-size:22px;line-height:1.42;font-weight:700;color:#1A1A1A;margin:0;letter-spacing:-.025em}
+html body main .gw p{font-size:17px;line-height:1.66;color:#6E6E73;margin:0}
+html body main .gw button{font:inherit;color:inherit;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+html body main .gw button:focus-visible,html body main .gw a:focus-visible{outline:2px solid #2A2A2A;outline-offset:3px}
+html body main .gw [hidden]{display:none!important}
+html body main .gw .gw-b{display:block;width:100%;background:#2A2A2A!important;color:#fff!important;border-radius:12px;text-align:center;font-size:17px!important;font-weight:600!important;line-height:1.3;padding:17px 12px;margin-top:22px;text-decoration:none!important}
+html body main .gw .gw-k{margin-top:12px;font-size:14px;line-height:1.6}
+/* 첫 화면 칸 */
+.gw-2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.gw-2>div{padding:40px 44px 44px}.gw-2>div+div{padding-left:0}
+.gw-ch{display:flex;align-items:flex-end;gap:10px;height:276px;margin-top:26px}
+.gw-ch div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;min-width:0}
+.gw-ch b{font-size:14.5px;font-weight:600;margin-bottom:6px;white-space:nowrap;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.gw-ch i{display:block;width:100%;border-radius:7px 7px 0 0;background:#D2D2D7;height:calc((100% - 30px)*var(--h))}
+.gw-ch .n i{background:#BD8D4B}.gw-ch .n b{font-size:17px;font-weight:800}
+.gw-x{display:flex;gap:10px;border-top:1px solid #C9C9CE;padding-top:8px}.gw-x span{flex:1;min-width:0;text-align:center;font-size:14px;color:#6E6E73;white-space:nowrap}
+.gw-o{display:grid;gap:10px;margin-top:18px}
+html body main .gw .gw-o button{background:#F5F5F7;border-radius:14px;padding:17px 18px;font-size:17px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left}
+html body main .gw .gw-o button[aria-pressed=true]{background:#2A2A2A;color:#fff}.gw-o em{font-style:normal;font-size:15px;font-weight:500;opacity:.9;white-space:nowrap}
+html body main .gw .gw-a{margin-top:20px}html body main .gw .gw-a h3{font-size:17px;margin-top:20px}
+.gw-t{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.gw-t>div{background:#F5F5F7;border-radius:14px;padding:17px 16px;min-width:0}
+.gw-t b{display:block;font-size:23px;line-height:1.35;font-weight:800;letter-spacing:-.045em;margin:3px 0 2px;white-space:nowrap;font-variant-numeric:tabular-nums}html body main .gw .gw-t .a{color:#8F6226}
+html body main .gw .gw-t small{font-size:14.5px}
+/* 손님과 값: 고르기 전에는 물음표, 고르면 막대가 올라감 */
+.gw-3{gap:22px}.gw-3+.gw-x{gap:22px}.gw-3 b,html body main .gw .gw-3 .n b{font-size:22px;font-weight:800}.gw-3 i{border-radius:10px 10px 0 0;transition:height .6s cubic-bezier(.2,.7,.2,1),background .4s}.gw-3+.gw-x span{font-size:15.5px}
+.gw-3.w [data-v]{color:#6E6E73}.gw-3.w div:not(:first-child) i{--h:.769!important;background:#EBEBEE}
+@media(prefers-reduced-motion:reduce){.gw-3 i{transition:none}}
+html body main .gw .gw-a p+p{margin-top:10px}html body main .gw .gw-v{margin-top:16px;color:#1A1A1A;font-weight:500}html body main .gw .gw-now{display:inline;font-size:inherit;font-weight:700}
+html body main .gw+.gw{margin-top:16px}
+/* 작은 글 */
+.gw-m2>div+div{align-self:center}
+html body main .ax .gw-n{margin:16px var(--p) 0!important;font-size:14px!important;line-height:1.65!important;color:#6E6E73!important}.gw-n a{text-decoration:underline;text-underline-offset:3px}
+/* 계산 */
+.gw-c{display:grid;grid-template-columns:1fr 1fr}.gw-c>div{padding:42px 44px 44px}.gw-c>div+div{border-left:1px solid #EBEBEE;display:flex;flex-direction:column;justify-content:center}
+.gw-c label{display:block;padding-bottom:18px}.gw-c label span{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:17px;color:#6E6E73}.gw-c output{font-size:23px;font-weight:800;color:#1A1A1A;letter-spacing:-.035em;word-spacing:.1em;white-space:nowrap}
+.gw-c input{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:2px 0 0;cursor:pointer;display:block}
+.gw-c input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#BD8D4B var(--v,50%),#E3E3E7 var(--v,50%))}
+.gw-c input::-moz-range-track{height:6px;border-radius:3px;background:#E3E3E7}.gw-c input::-moz-range-progress{height:6px;border-radius:3px;background:#BD8D4B}
+.gw-c input::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-12px;border-radius:50%;background:#fff;border:0;box-shadow:0 1px 8px rgba(0,0,0,.24)}
+.gw-c input::-moz-range-thumb{width:30px;height:30px;border-radius:50%;background:#fff;border:0;box-shadow:0 1px 8px rgba(0,0,0,.24)}
+.gw-c input:focus-visible{outline:2px solid #2A2A2A;outline-offset:2px;border-radius:8px}
+/* 다섯 가지 점검 */
+.gw-q h3 u{text-decoration:none;white-space:nowrap}
+.gw-q{padding:44px}.gw-p{display:flex;gap:6px;margin-bottom:28px}.gw-p i{flex:1;height:5px;border-radius:3px;background:#E3E3E7}.gw-p .d{background:#2A2A2A}
+html body main .gw.gw-q0 h3{font-size:30px;margin-top:8px;min-height:2.84em}
+.gw-y{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px;max-width:560px}html body main .gw .gw-y button{background:#F5F5F7;border-radius:14px;font-size:18px;font-weight:700;padding:20px 0}html body main .gw .gw-y button[aria-pressed=true],html body main .gw .gw-y button:active{background:#2A2A2A;color:#fff}
+html body main .gw .gw-z{background:none;padding:12px 0;margin-top:12px;font-size:15.5px;font-weight:600;color:#6E6E73;text-decoration:underline;text-underline-offset:4px}
+html body main .gw.gw-d:not(#_):not(#_):not(#_):not(#_):not(#_){background:#2A2A2A;color:#fff}html body main .gw.gw-d:not(#_):not(#_):not(#_):not(#_):not(#_) small{color:#EBCB96!important}html body main .gw.gw-d:not(#_):not(#_):not(#_):not(#_):not(#_) h3{color:#fff!important;font-size:30px;margin-top:6px}html body main .gw.gw-d:not(#_):not(#_):not(#_):not(#_):not(#_) p{color:#D2D2D7!important}html body main .gw.gw-d:not(#_):not(#_):not(#_):not(#_):not(#_) .gw-b{background:#fff!important;color:#1A1A1A!important}html body main .gw.gw-d:not(#_):not(#_):not(#_):not(#_):not(#_) .gw-z{color:#D2D2D7}html body main .gw.gw-d:not(#_):not(#_):not(#_):not(#_):not(#_) .gw-k{color:#D2D2D7}
+.gw-r{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px;align-items:start;grid-template-rows:auto 1fr}.gw-r>.gw-e{grid-column:2;grid-row:1/3}.gw-e{border-top:1px solid #515151}.gw-e div{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid #515151;font-size:16.5px;color:#D2D2D7}.gw-e b{color:#fff;font-weight:700;white-space:nowrap}
+@media(max-width:900px){
+html body main .gw{border-radius:24px}html body main .gw h3{font-size:20px}html body main .gw p{font-size:16px}html body main .gw .gw-b{font-size:16px!important}
+.gw-2{grid-template-columns:minmax(0,1fr)}.gw-2>div{padding:26px 22px 0}.gw-2>div+div{padding:30px 22px 26px}.gw-ch{height:204px;gap:6px;margin-top:16px}.gw-ch b{font-size:12.5px;margin-bottom:5px}.gw-ch i{height:calc((100% - 26px)*var(--h));border-radius:6px 6px 0 0}.gw-ch .n b{font-size:13.5px}.gw-x{gap:6px}.gw-x span{font-size:12.5px;letter-spacing:-.05em}.gw-3,.gw-3+.gw-x{gap:14px}.gw-3 b,html body main .gw .gw-3 .n b{font-size:19px}.gw-3+.gw-x span{font-size:14.5px}
+html body main .gw .gw-o button{font-size:16.5px;padding:16px 17px}.gw-t b{font-size:clamp(18px,5.3vw,22px)}.gw-t>div{padding:15px 13px}html body main .gw .gw-t small{font-size:13.5px}
+.gw-c{grid-template-columns:minmax(0,1fr)}.gw-c>div{padding:26px 22px 8px}.gw-c>div+div{border-left:0;border-top:1px solid #EBEBEE;padding:24px 22px 26px}.gw-c label{padding-bottom:10px}.gw-c label span{font-size:16px}.gw-c output{font-size:21px}
+.gw-q{padding:28px 22px 24px}.gw-p{margin-bottom:22px}html body main .gw.gw-q0 h3{font-size:24px}html body main .gw.gw-d:not(#_):not(#_):not(#_):not(#_):not(#_) h3{font-size:23px}.gw-r{grid-template-columns:1fr;grid-template-rows:none;gap:18px}.gw-r>.gw-e{grid-column:auto;grid-row:auto}.gw-e div{font-size:15.5px;padding:12px 0}.gw-y{gap:10px;margin-top:20px}
+}
