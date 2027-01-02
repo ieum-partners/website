@@ -23,7 +23,7 @@ html body main .gw .gw-o button{background:#F5F5F7;border-radius:14px;padding:17
 html body main .gw .gw-o button[aria-pressed=true]{background:#2A2A2A;color:#fff}.gw-o em{font-style:normal;font-size:15px;font-weight:500;opacity:.9;white-space:nowrap}
 html body main .gw .gw-a{margin-top:20px}html body main .gw .gw-a h3{font-size:17px;margin-top:20px}
 .gw-t{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.gw-t>div{background:#F5F5F7;border-radius:14px;padding:17px 16px;min-width:0}
-.gw-t b{display:block;font-size:23px;line-height:1.35;font-weight:800;letter-spacing:-.045em;margin:3px 0 2px;white-space:nowrap;font-variant-numeric:tabular-nums}html body main .gw .gw-t .a{color:#8F6226}
+.gw-t b{display:block;font-size:23px;line-height:1.35;font-weight:800;letter-spacing:-.045em;margin:3px 0 2px;white-space:nowrap;font-variant-numeric:tabular-nums}html body main .gw .gw-t .a{color:#BD8D4B}
 html body main .gw .gw-t small{font-size:14.5px}
 /* 손님과 값: 고르기 전에는 물음표, 고르면 막대가 올라감 */
 .gw-3{gap:22px}.gw-3+.gw-x{gap:22px}.gw-3 b,html body main .gw .gw-3 .n b{font-size:22px;font-weight:800}.gw-3 i{border-radius:10px 10px 0 0;transition:height .6s cubic-bezier(.2,.7,.2,1),background .4s}.gw-3+.gw-x span{font-size:15.5px}

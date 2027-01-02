@@ -59,7 +59,7 @@ var P={
    on:{low:v.rent?['no','적용 안 됨']:['on','적용']},msg:'법인세 계산: 과세표준 '+won(v.profit)+(v.rent?', 임대업 중심 소규모 법인':'')+' → '+about(r.tax)}}};
 function run(p){var n=p.dataset.p,v={};if(n==='gift')p.querySelector('.tx-up').hidden=p.querySelector('[name=who]:checked').value!=='up';p.querySelectorAll('.cq input').forEach(function(i){if(i.type==='range'){v[i.name]=+i.value;i.style.setProperty('--p',((i.value-i.min)/(i.max-i.min)*100)+'%');var o=p.querySelector('.o-'+i.name),t=SC[i.name]?won(SC[i.name][i.value]):i.value+'명';if(o)o.textContent=t;i.setAttribute('aria-valuetext',t)}else if(i.type==='checkbox')v[i.name]=i.checked&&!i.closest('.tx-up[hidden]');else if(i.checked)v[i.name]=i.value});
  
- var r=P[n](v);p.querySelector('.tx-big').textContent=about(r.big);p.querySelector('.tx-sub').textContent=r.sub;p.querySelector('.tx-st').innerHTML=rows(r.steps);p.dataset.msg=r.msg;
+ var r=P[n](v);p.querySelector('.tx-big').textContent=about(r.big);p.querySelector('.tx-sub').innerHTML=r.sub.replace(/\d[\d.]*%/,'<b>$&</b>');p.classList.toggle('red',r.big>0);p.querySelector('.tx-st').innerHTML=rows(r.steps);p.dataset.msg=r.msg;
  p.querySelectorAll('.tx-rt').forEach(function(t){if(r.tb)t.hidden=t.dataset.t!==r.tb;t.querySelectorAll('li').forEach(function(l,k){var on=k===r.b;l.classList.toggle('on',on);if(on)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')})});
  Object.keys(r.on).forEach(function(k){var e=p.querySelector('[data-on='+k+']');e.className='tx-c '+r.on[k][0];e.textContent=r.on[k][1]})}
 Q.querySelectorAll('.tx-p').forEach(function(p){
