@@ -346,3 +346,11 @@ html body article .body:not(#_) .chk li::before{border-color:#BD8D4B!important}
 html body article .body:not(#_)>:is(p,ul,ol,table) a{color:inherit!important;text-decoration-color:#BD8D4B!important}
 /* 1/1 글 속 빨강 = 한 편에 한 곳, 실형·벌금·추징만(loss_red.py) */
 html body article .ls:not(#_):not(#_):not(#_){font-style:normal;color:#C62E36!important}
+/* 1/2 채널 아이콘 한 줄(channel_row.py): 아이폰 앱 아이콘 모양 그대로, 맨 아래 어두운 칸 바로 위 */
+.chrow{display:flex;justify-content:center;gap:36px;padding:52px 20px 54px;background:#F5F5F7}.chrow+footer.ft.v2ft{margin-top:0!important}html body .ax-last.ax-last{padding-bottom:0!important}
+.chrow a{display:flex;flex-direction:column;align-items:center;width:84px;text-decoration:none!important}.chrow i{display:block;width:60px;height:60px;border-radius:22.5%;overflow:hidden;box-shadow:0 5px 16px rgba(0,0,0,.13);transition:transform .25s}
+.chrow i img{display:block;width:100%;height:100%;margin:0;border-radius:0}.chrow a span{margin-top:11px;font-size:14px;font-weight:600;line-height:1.3;color:#6E6E73!important;white-space:nowrap}.chrow a:focus-visible{outline:2px solid #2A2A2A;outline-offset:6px;border-radius:12px}
+@media(hover:hover){.chrow a:hover i{transform:scale(1.07)}}@media(prefers-reduced-motion:reduce){.chrow i{transition:none}}@media print{.chrow{display:none!important}}
+@media(max-width:760px){.chrow{gap:0;justify-content:space-between;padding:36px 24px 40px}.chrow a{width:78px}.chrow i{width:56px;height:56px}.chrow a span{font-size:13px}}
+/* 아이콘 위 간격 고르게: 바로 앞 칸의 아래 여백을 줄인다(아이콘 줄 자체 여백 52px) */
+html body :is(section,main):not(#_):not(#_):not(#_):not(#_):has(+.chrow),html body section:not(#_):not(#_):not(#_):not(#_):has(+.yv-pop){padding-bottom:0!important;margin-bottom:0!important}html body article:not(#_):not(#_):not(#_):not(#_):has(+.chrow){margin-bottom:0!important}
